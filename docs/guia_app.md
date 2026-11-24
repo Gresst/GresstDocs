@@ -52,7 +52,7 @@ Cada tarjeta de parada muestra el tercero/instalación, la dirección y un resum
 
 ### Cuándo se cierra una parada por plazo
 
-Una parada que no se resuelve a tiempo la cierra el sistema al terminar el día siguiente al de la operación, y la ruta se cierra con ella. Si lo que falta por cerrar está cerca de su plazo, la tarjeta de la ruta y la parada muestran **"Se cerrará el {fecha y hora}"**: ahí tienes hasta ese momento para recoger o entregar lo pendiente. Cuando el sistema ya la cerró, el encabezado dice **"Cerrada por el sistema · Vencida el {fecha}"**, o **"Completada"** si la ruta terminó con todas sus paradas resueltas. Lo que no alcanzaste a recoger queda como **No recogido**, y lo que ya llevas a bordo no se toca. Las reglas completas, con los plazos de tu cuenta, están en [Cierres y vencimientos](guia_cierres.md#paradas-y-rutas-de-transporte).
+Una parada que no se resuelve a tiempo la cierra el sistema al terminar el día siguiente al de la operación, y la ruta se cierra con ella. Si lo que falta por cerrar está cerca de su plazo, la tarjeta de la ruta y la parada muestran **"Se cerrará el {fecha y hora}"**: ahí tienes hasta ese momento para recoger o entregar lo pendiente. Cuando el sistema ya la cerró, el encabezado dice **"Cerrada por el sistema · Vencida el {fecha}"**, o **"Completada"** si la ruta terminó con todas sus paradas resueltas. Lo que no alcanzaste a recoger queda como **Sin hacer**, y lo que ya llevas a bordo no se toca. Las reglas completas, con los plazos de tu cuenta, están en [Cierres y vencimientos](guia_cierres.md#paradas-y-rutas-de-transporte).
 
 ---
 

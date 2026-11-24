@@ -65,7 +65,7 @@ Una ruta planeada para un día futuro nunca vence antes de su día, aunque se ha
 
 **Qué pasa con lo que había en la parada al vencer.** La parada se cierra como *Vencida* y por *Sistema*.
 
-- **Lo que no se recogió** se marca como no ejecutado (**No recogido**) y no mueve inventario. Una solicitud es la intención de un servicio, que se hace efectiva al recoger: por defecto, lo no recogido **no pasa a otra solicitud**; si el servicio todavía hace falta, se pide de nuevo. La cuenta puede elegir que pase a una **solicitud nueva por programar**: es una por cada solicitud afectada en cada cierre, con todo lo que esa solicitud dejó sin recoger en las paradas de la ruta que vencen juntas. Si la solicitud original no está activa, lo no recogido no genera otra. Detalle de cómo nace y se enlaza: [Qué pasa con lo no ejecutado](#qué-pasa-con-lo-no-ejecutado).
+- **Lo que no se recogió** se marca como no ejecutado (**Sin hacer**) y no mueve inventario. Una solicitud es la intención de un servicio, que se hace efectiva al recoger: por defecto, lo no recogido **no pasa a otra solicitud**; si el servicio todavía hace falta, se pide de nuevo. La cuenta puede elegir que pase a una **solicitud nueva por programar**: es una por cada solicitud afectada en cada cierre, con todo lo que esa solicitud dejó sin recoger en las paradas de la ruta que vencen juntas. Si la solicitud original no está activa, lo no recogido no genera otra. Detalle de cómo nace y se enlaza: [Qué pasa con lo no ejecutado](#qué-pasa-con-lo-no-ejecutado).
 - **Lo ya cargado y no entregado no se toca.** Sigue en el inventario del vehículo y su solicitud sigue activa; se entrega donde corresponda (en la recepción de la planta propia o reabriendo la parada, si la entrega es a un tercero).
 - **Una parada de carga con residuos recogidos** emite su manifiesto de carga al vencer, igual que cuando el conductor la cierra (cuando la cierra una persona, esa persona recibe el aviso del manifiesto en la campana; cuando vence sola, no hay aviso, solo el correo). Lo no recogido aparece con la cantidad solicitada y sin cantidad transportada; si pasó a una solicitud nueva, no aparece en él.
 - **Una parada de entrega en una instalación propia** no vence por sí sola ni se anuncia: el conductor no captura esa descarga (la hace Recepción). Se cierra, como *Completada*, junto con su ruta.
@@ -97,7 +97,7 @@ Una ruta sin paradas no se cierra por tiempo, y una ruta que ya tiene alguna par
 Un usuario con permiso para **supervisar** el módulo puede cerrar una parada, una ruta, un cliente o una recepción **aunque tenga residuos pendientes**, desde el menú ⋮ → **Cerrar (supervisor)**. El motivo es obligatorio.
 
 - Cerrar una ruta o una recepción cierra también sus paradas o clientes abiertos.
-- Los residuos pendientes quedan **no ejecutados**: se muestran como **No recogido** (transporte), **No recibido** (recepción) o **No ejecutado** (solicitud). No se reciben ni se rechazan, y no mueven inventario. No ejecutado no es lo mismo que rechazado: un rechazo lo hace quien carga o recibe, con un motivo, por ejemplo un residuo no conforme.
+- Los residuos pendientes quedan **no ejecutados**: se muestran como **Sin hacer** (transporte), **No recibido** (recepción) o **No ejecutado** (solicitud). No se reciben ni se rechazan, y no mueven inventario. No ejecutado no es lo mismo que rechazado: un rechazo lo hace quien carga o recibe, con un motivo, por ejemplo un residuo no conforme.
 - Por defecto, lo no ejecutado **se queda en su solicitud** y no pasa a otra. En una parada de transporte, si la cuenta eligió pasar lo no recogido a una solicitud nueva ([plazos](#paradas-y-rutas-de-transporte)), el cierre del supervisor también la crea. En recepción, el cierre del supervisor nunca crea una solicitud nueva.
 
 ### Qué pasa con lo no ejecutado
@@ -125,7 +125,7 @@ Lo cerrado se puede reabrir mientras **no esté consolidado**. La reapertura que
 - Primero se reabre la ruta o la recepción, y luego la parada o el cliente. Reabrir la ruta no reabre sus paradas.
 - Una parada o ruta que **venció sin haberse iniciado** vuelve a quedar **programada**, no en curso. Una captura tardía, en cambio, la deja en curso.
 - Si una ruta cerrada por plazo tenía una parada que el conductor cerró como *Completada*, para reabrirla primero hay que reabrir la ruta (con motivo y permiso de supervisión); con la ruta abierta, el conductor reabre su parada sin motivo.
-- Si un supervisor reabre una parada o un cliente de recepción, lo que su cierre dejó **no ejecutado** (*No recogido*, *No recibido*) vuelve a quedar pendiente y se puede capturar.
+- Si un supervisor reabre una parada o un cliente de recepción, lo que su cierre dejó **no ejecutado** (*Sin hacer*, *No recibido*) vuelve a quedar pendiente y se puede capturar.
 - Si un supervisor reabre algo cuya continuación **aún no se ha programado**, los residuos vuelven a la solicitud original y la continuación se anula. Si ya se programó, los residuos siguen en la continuación.
 - Si al reabrir una solicitud a un proveedor conectado el saldo de algún residuo no alcanza, la reapertura no se hace y Gresst dice cuál falta.
 
@@ -150,7 +150,7 @@ La App funciona sin conexión y envía lo capturado al recuperar la señal (ver 
 
 La hora que cuenta es la de la captura en el teléfono, no la de envío.
 
-En la App, una parada cerrada muestra su motivo, y los residuos no ejecutados se ven como **No recogido**: no se pueden capturar ni cuentan como pendientes.
+En la App, una parada cerrada muestra su motivo, y los residuos no ejecutados se ven como **Sin hacer**: no se pueden capturar ni cuentan como pendientes.
 
 ---
 
