@@ -125,6 +125,7 @@ Lo cerrado se puede reabrir mientras **no esté consolidado**. La reapertura que
 - Primero se reabre la ruta o la recepción, y luego la parada o el cliente. Reabrir la ruta no reabre sus paradas.
 - Una parada o ruta que **venció sin haberse iniciado** vuelve a quedar **programada**, no en curso. Una captura tardía, en cambio, la deja en curso.
 - Si una ruta cerrada por plazo tenía una parada que el conductor cerró como *Completada*, para reabrirla primero hay que reabrir la ruta (con motivo y permiso de supervisión); con la ruta abierta, el conductor reabre su parada sin motivo.
+- Si un supervisor reabre una parada o un cliente de recepción, lo que su cierre dejó **no ejecutado** (*No recogido*, *No recibido*) vuelve a quedar pendiente y se puede capturar.
 - Si un supervisor reabre algo cuya continuación **aún no se ha programado**, los residuos vuelven a la solicitud original y la continuación se anula. Si ya se programó, los residuos siguen en la continuación.
 - Si al reabrir una solicitud a un proveedor conectado el saldo de algún residuo no alcanza, la reapertura no se hace y Gresst dice cuál falta.
 
