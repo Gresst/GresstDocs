@@ -1,6 +1,6 @@
 # GresstDocs
 
-Documentación de **producto** del software de logística de residuos (Docsify): casos de negocio, guías de usuario y cómo funciona Gresst. Qué vive aquí y qué no: [docs/ownership.md](docs/ownership.md).
+Documentación de **producto** de Gresst, la plataforma de residuos y materiales aprovechables (Docsify): casos de negocio, guías de usuario y cómo funciona Gresst. Qué vive aquí y qué no: [docs/ownership.md](docs/ownership.md).
 
 Contratos y onboarding de ingeniería: [API/docs/SOLUTION.md](https://github.com/Gresst/GresstAPI/blob/main/docs/SOLUTION.md).
 

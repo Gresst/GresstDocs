@@ -1,6 +1,6 @@
 # Documentación Gresst
 
-Gresst es una plataforma para gestionar y trazar residuos: lo que se genera, se recoge, se transporta, se recibe, se trata y se dispone, con sus certificados.
+Gresst ayuda a cada empresa a saber qué residuos y materiales aprovechables tiene, dónde están y qué pasó con ellos. Registra lo que se genera y lo que se hace con cada residuo —guardarlo, tratarlo, aprovecharlo, entregarlo o disponerlo, y también recogerlo y transportarlo— con sus certificados y su trazabilidad.
 
 Cada empresa trabaja en su propia **cuenta**. Las cuentas que trabajan juntas —quien contrata un servicio y quien lo presta— se **conectan** y se envían solicitudes, entregas y certificados sin volver a digitar nada. Un proveedor también puede crear y administrar la cuenta de un cliente como **subcuenta**, que usa su catálogo.
 
