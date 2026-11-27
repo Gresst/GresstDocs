@@ -1,6 +1,6 @@
 # Certificados y documentos
 
-Gresst emite en PDF los certificados y manifiestos que respaldan cada operación. Se generan en **Control → Certificados**.
+Gresst emite en PDF los certificados y manifiestos que respaldan cada operación. Se generan en **Documentos → Certificados**.
 
 ## Tipos
 
@@ -37,7 +37,7 @@ Al emitir se pueden agregar notas, responsable, **licencias** vigentes y soporte
 
 ### Emitidos
 
-- **Publicar:** el certificado queda visible para el cliente conectado en su cuenta (Tercerización → Certificados).
+- **Publicar:** el certificado queda visible para el cliente conectado en su cuenta (Documentos → Certificados recibidos).
 - **Ver residuos:** abre, en un panel a la derecha de alto completo, los residuos que cubre el certificado.
 - **Reemitir:** vuelve a generar el PDF. Toma un rato: aparece **En curso** en la campana de notificaciones y, al terminar, la campana te avisa con el enlace al documento o con el motivo si falló. Puedes seguir trabajando mientras tanto. Si lo pides otra vez mientras sigue en curso, no se duplica.
 - **Anular:** el certificado queda anulado, a la vista del cliente. Un certificado publicado nunca se modifica ni se borra. El residuo del cliente sigue dispuesto y queda marcado *certificado anulado, pendiente de reemplazo*.
@@ -52,4 +52,4 @@ Cada PDF lleva un **código QR**. Al escanearlo, cualquiera puede comprobar en G
 
 ## Certificados recibidos
 
-Si tus proveedores están conectados contigo, los certificados que te publican aparecen en **Tercerización → Certificados**, con filtro por tipo y enlace al PDF. Ver [Trabajar conectados](guia_conexiones.md#certificados).
+Si tus proveedores están conectados contigo, los certificados que te publican aparecen en **Documentos**, en los certificados recibidos, con filtro por tipo y enlace al PDF. Ver [Trabajar conectados](guia_conexiones.md#certificados).

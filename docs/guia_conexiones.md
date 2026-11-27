@@ -43,11 +43,11 @@ Si una de las dos empresas no tiene cuenta, o no están conectadas, todo sigue f
 
 ## Si contratas servicios
 
-Trabajas en la vista **Tercerización**.
+Trabajas en las secciones **Solicitudes** (pestaña **Enviadas**), **Documentos** y **Red**.
 
 ### Pedir un servicio
 
-1. **Tercerización → Solicitudes a proveedores → Nueva solicitud.**
+1. **Solicitudes → Enviadas → Nueva solicitud.**
 2. **Proveedor (destinatario):** elige tu proveedor (aparece con el nombre de su cuenta).
 3. **Punto de recolección:** una sede tuya. Gresst propone la sede que el proveedor tiene de ti si coinciden la dirección y la ubicación. Si no tiene ninguna, él crea su registro con tu nombre, dirección y ubicación. También puedes tomar una sede que él ya tiene de ti: se copia como sede tuya y, si tienes una cerca, Gresst pregunta si es la misma.
 4. **Punto de recepción:** una planta del proveedor, de su lista. En transporte es **opcional**; él elige la planta cuando programa la recolección. En recepción (tú llevas el residuo) es obligatorio.
@@ -89,11 +89,11 @@ No ves las notas del cierre ni quién del proveedor lo hizo. Al cerrarse, lo que
 
 ### Lo que tu proveedor tiene de ti
 
-**Tercerización → Lo que mis proveedores tienen de mí.** Eliges el proveedor y ves, en modo lectura, lo que él tiene registrado de tu empresa: **Sedes**, **Residuos**, **Materiales**, **Vehículos** y **Contactos**. Eso aparece en el selector como *Del catálogo de [proveedor]* y puedes adoptarlo como tipo o sede propios. Los puntos de recepción salen de su lista de plantas.
+**Red → Terceros →** ficha de tu proveedor. Ves, en modo lectura, lo que él tiene registrado de tu empresa: **Sedes**, **Residuos**, **Materiales**, **Vehículos** y **Contactos**. Eso aparece en el selector como *Del catálogo de [proveedor]* y puedes adoptarlo como tipo o sede propios. Los puntos de recepción salen de su lista de plantas.
 
 ### Certificados
 
-**Tercerización → Certificados:** los certificados que tus proveedores te publicaron, con enlace al PDF. Un certificado publicado no se modifica; si el proveedor lo anula, lo verás como *Anulado*.
+**Documentos →** certificados recibidos: los certificados que tus proveedores te publicaron, con enlace al PDF. Un certificado publicado no se modifica; si el proveedor lo anula, lo verás como *Anulado*.
 
 Si el ítem salió de un tipo tuyo, el certificado trae la columna **Tu referencia**, con el nombre que tenía tu tipo al pedir. En tu cuenta queda ligado a **tu residuo**: el inventario lo muestra dispuesto, con el certificado. Si lo anulan, el residuo sigue dispuesto y queda marcado *certificado anulado, pendiente de reemplazo*.
 
@@ -113,7 +113,7 @@ Con clientes **sin cuenta** o no conectados, la solicitud queda activa al confir
 
 ### Publicar certificados
 
-En **Control → Certificados → Emitidos**, **Publicar** deja el certificado visible en la cuenta de tu cliente conectado.
+En **Documentos → Certificados → Emitidos**, **Publicar** deja el certificado visible en la cuenta de tu cliente conectado.
 
 ---
 
@@ -135,7 +135,7 @@ Si la otra empresa no tiene cuenta o no están conectadas, la Transferencia saca
 
 ### Ver el recorrido de un residuo
 
-En **Control → Reportes → Trazabilidad**, al elegir un residuo que pasó por cuentas conectadas aparece **Recorrido entre empresas**: *de dónde vino* y *a dónde fue*, con la empresa, el tipo de residuo, las fechas, las operaciones, la planta y las cantidades de cada paso. Nunca se muestran precios ni notas internas. Si tu residuo se consolidó con el de otros clientes, ves el resultado y lo que pasó después, pero no los residuos de los otros clientes.
+En **Indicadores → Reportes → Trazabilidad**, al elegir un residuo que pasó por cuentas conectadas aparece **Recorrido entre empresas**: *de dónde vino* y *a dónde fue*, con la empresa, el tipo de residuo, las fechas, las operaciones, la planta y las cantidades de cada paso. Nunca se muestran precios ni notas internas. Si tu residuo se consolidó con el de otros clientes, ves el resultado y lo que pasó después, pero no los residuos de los otros clientes.
 
 ---
 

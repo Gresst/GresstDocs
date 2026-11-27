@@ -10,8 +10,8 @@ Cada empresa trabaja en su propia **cuenta**. Las cuentas que trabajan juntas 鈥
 
 | Superficie | Para qui茅n | Gu铆a |
 |------------|------------|------|
-| **WebApp** | Coordinaci贸n, planta, administraci贸n y clientes que contratan servicios | [Gu铆a WebApp](guia_webapp.md) |
-| **App m贸vil** | Conductores y personal de campo (iOS / Android) | [Gu铆a App](guia_app.md) |
+| **WebApp** | Quien ve lo que la cuenta tiene, coordina, opera la planta, administra o contrata servicios | [Gu铆a WebApp](guia_webapp.md) |
+| **App m贸vil** | Quien registra residuos en una sede, conductores y personal de campo (iOS / Android) | [Gu铆a App](guia_app.md) |
 
 ---
 
@@ -38,4 +38,4 @@ Cada empresa trabaja en su propia **cuenta**. Las cuentas que trabajan juntas 鈥
 - [Soporte](procesos_operativos.md)
 
 ---
-**脷ltima actualizaci贸n:** septiembre 2026
+**脷ltima actualizaci贸n:** noviembre 2026

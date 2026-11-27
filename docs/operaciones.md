@@ -12,7 +12,7 @@ Cada cuenta habilita las operaciones que realmente presta (Configuración → Op
 
 ## Las 18 operaciones
 
-Se agrupan por fase. En el WebApp todas están en la vista **Operaciones**, en este mismo orden.
+Se agrupan por fase. En el WebApp se agrupan por **verbo** en la sección **Operaciones**; la Generación se registra desde **Residuos**.
 
 ### Entrada — el residuo entra a tu cuenta
 
@@ -57,7 +57,21 @@ Se agrupan por fase. En el WebApp todas están en la vista **Operaciones**, en e
 | **Disposición** | Eliminación definitiva en un sitio autorizado. | Deja de existir operativamente. | WebApp · App |
 | **Confinamiento** | Encierro permanente de lo que no se puede tratar ni disponer (relleno de seguridad, celda). | Queda confinado; no se volverá a mover. | WebApp |
 
-Con **"App"** se indica que el conductor o el personal de planta también la capturan en el teléfono ([Guía App](guia_app.md)): Transporte y Recolección en *Jornada*; Recepción, Transferencia, Disposición, Tratamiento y Procesamiento (clasificación) en *En instalación*; Generación desde el menú.
+Con **"App"** se indica que el conductor o el personal de planta también la capturan en el teléfono ([Guía App](guia_app.md)): Transporte y Recolección desde *Inicio* (lo programado para hoy) y *Más → Operaciones*; Recepción, Transferencia, Disposición, Tratamiento y Procesamiento (clasificación) en *Más → Planta*; Generación en la pestaña *Registrar*.
+
+### Cómo se agrupan en el WebApp
+
+El menú de Operaciones las agrupa por lo que haces con el residuo:
+
+| Verbo | Operaciones |
+|-------|-------------|
+| **Recoger y transportar** | Recolección · Transporte · Retorno |
+| **Recibir** | Recepción |
+| **Transformar** | Procesamiento · Tratamiento · Segregación · Consolidación · Refinación · Digestión |
+| **Guardar** | Acopio · Ajuste |
+| **Dar salida** | Transferencia · Donación · Aprovechamiento · Disposición · Confinamiento |
+
+**Transformar** es una sola opción: ves en una lista los trabajos de transformación, filtras por tipo y creas uno nuevo eligiendo el tipo y el residuo. Desde **Residuos**, el menú *¿Qué hago con esto?* lleva a la operación que corresponde a un residuo concreto.
 
 ---
 

@@ -12,7 +12,7 @@ Gresst guarda la historia completa de cada residuo: de dónde salió, por qué m
 
 ## Dónde se consulta
 
-- **Control → Inventario:** en el menú **⋮** de un residuo, **Ver trazabilidad**.
+- **Residuos:** en el menú **⋮** de un residuo, **Ver trazabilidad**.
 - **Control → Reportes → Trazabilidad:** eliges el residuo y ves, en orden, cada acción con su documento, persona, responsables, fecha, cantidad, peso, volumen y usuario.
 
 ## Entre cuentas conectadas
@@ -25,7 +25,7 @@ Cada cuenta conoce un residuo por **su propio identificador**, con su tipo, sus 
 
 Lo que une las dos historias es la **entrega**: cada línea de una entrega recibida enlaza el residuo de quien envía con el residuo nuevo de quien recibe. Con esos enlaces, y con las divisiones, uniones y transformaciones dentro de cada cuenta, Gresst arma el recorrido completo. Por ejemplo: quien generó → primer gestor → segundo gestor → certificado de disposición final.
 
-En **Control → Reportes → Trazabilidad**, un residuo que pasó por cuentas conectadas muestra además **Recorrido entre empresas**, en dos partes:
+En **Indicadores → Reportes → Trazabilidad**, un residuo que pasó por cuentas conectadas muestra además **Recorrido entre empresas**, en dos partes:
 
 - **De dónde vino:** los pasos anteriores, aunque hayan ocurrido en otras cuentas.
 - **A dónde fue:** lo que pasó después, aunque ocurra en otras cuentas.

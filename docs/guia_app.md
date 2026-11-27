@@ -1,6 +1,6 @@
 # Guía App móvil
 
-> Esta guía describe la app móvil de Gresst para conductores y personal de campo (iOS/Android).
+> Esta guía describe la app móvil de Gresst para conductores, personal de campo y quien registra residuos en una sede (iOS/Android).
 
 ## Acceso al sistema
 
@@ -8,20 +8,88 @@ La pantalla de inicio de sesión pide **correo** y **contraseña**. Si olvidaste
 
 ---
 
-## Navegación principal
+## Pestañas
 
-Al abrir la app con sesión iniciada, verás dos pestañas en la parte inferior:
+Al abrir la app con sesión iniciada, verás abajo estas pestañas. Nadie te pregunta un rol: salen de lo que tu cuenta y tu usuario pueden hacer.
 
-- **Jornada** — tus operaciones del día (con selector de fecha).
-- **Inventarios** — el inventario actual de tu camión.
+- **Inicio** — lo que te toca hoy y tu sede.
+- **Lo que tengo** — lo que hay en tu sede y en tu vehículo.
+- **Registrar** (al centro) — anotar lo que se generó. Solo aparece si puedes registrar generación en alguna sede.
+- **Actividad** — lo que registraste y si ya se envió.
+- **Más** — tu cuenta, operaciones, catálogos y ayuda.
 
 La App muestra solo lo que tu rol permite: un **Operario o conductor** ve y ejecuta su trabajo; planear, reabrir una ruta o una recepción y cancelar aparecen solo si tu rol lo permite ([qué permite cada rol](guia_webapp.md#qué-permite-cada-rol)). Si algo que capturaste sin conexión se rechaza por permisos, queda como **no aceptado** con el motivo (ver más abajo).
 
-Desde **Jornada** navegas hacia el detalle de tu trabajo:
+### Selector de sede
+
+Si tienes varias sedes asignadas, eliges la sede en el encabezado al registrar o consultar. Con una sola sede, viene fija y no hay selector.
+
+---
+
+## Inicio
+
+Inicio se arma con bloques, en este orden y solo los que te aplican:
+
+1. **Programado para hoy:** tus operaciones de hoy y las atrasadas que siguen abiertas, de cualquier tipo (ruta, recepción, planta). Primero las que están en curso y las atrasadas; cada una muestra su estado y te lleva a su flujo de trabajo. Si solo tienes una, por ejemplo tu ruta, aparece desplegada con su avance y su siguiente paso. Quien supervisa puede alternar entre **Mío** y **Todo**; los demás ven lo suyo. Si no hay nada, el bloque no aparece.
+2. **Tu sede:** botones para **Registrar** y **Escanear etiqueta**, y un resumen de **lo que tienes aquí** (total aproximado, lo más antiguo y si pasó el umbral de días de la cuenta), con **Ver todo**.
+3. **En el vehículo:** cuántos residuos llevas cargados, con **Ver la carga**. Solo si tienes un vehículo con carga.
+
+Si todavía no tienes rutas, sede ni vehículo asignados, Inicio te lo dice: se llena con lo que te asignen.
+
+Desde una operación del día navegas hacia el detalle de tu trabajo:
 
 ```
-Jornada → Operación → Paradas → Residuos de la parada → Confirmar/Rechazar residuo
+Inicio → Operación → Paradas → Residuos de la parada → Confirmar/Rechazar residuo
 ```
+
+La lista simple de tus rutas también está en **Más → Operaciones**.
+
+---
+
+## Registrar residuos
+
+La pestaña **Registrar** sirve para anotar lo que se generó sin escribir casi nada.
+
+1. **Sede y fecha** vienen puestas: tu sede y hoy. La fecha nunca puede ser futura.
+2. **Lo que registras siempre:** hasta 6 tarjetas con los tipos de residuo de la sede: primero los que el administrador fijó y luego los que más se registraron en los últimos 90 días. Sin historial, buscas en el catálogo de la cuenta. **Otro residuo…** abre la búsqueda para cualquier tipo.
+3. En cada tarjeta, **+** y **−** cambian la cantidad en la unidad del tipo. Si el catálogo conoce el peso por unidad, el **peso** se calcula (marcado como **estimado**) y puedes corregirlo.
+4. Si el tipo es **peligroso**, ves solo los datos que ese tipo pide, prellenados.
+5. Puedes **tomar una foto** de cada tipo (opcional).
+6. Puedes registrar **varios tipos a la vez**: **Guardar** los registra todos juntos, con un solo mensaje.
+
+### Sin señal y "por enviar"
+
+Si no hay señal, el registro se guarda en el teléfono, dice **"Sin señal: se envía solo cuando vuelva"** y se marca **por enviar** mientras tanto. Al volver la conexión se envía solo, y un reintento nunca lo duplica.
+
+### Escanear una etiqueta
+
+**Escanear etiqueta** (en Registrar y en Inicio) lee el código QR de una paca con etiqueta. Si no hay permiso de cámara, o la etiqueta está dañada, puedes escribir su código de 9 caracteres.
+
+- Si la etiqueta es **nueva**, eliges qué es la paca, confirmas el peso sugerido y la agregas a la tanda; **Confirmar** registra todas las de la tanda.
+- Si la etiqueta **ya tiene un residuo** o está **anulada**, la App lo dice y no registra nada.
+- Si no la reconoce, revisa el código o prueba con otra.
+
+---
+
+## Lo que tengo
+
+Lo que hay en tu sede y, si llevas carga, en tu vehículo. Tiene dos pestañas, **Residuos** y **Materiales**, y agrupa por tipo y antigüedad. Cada línea muestra la cantidad, lo **disponible** y lo **comprometido** en solicitudes, y las marcas **Peligroso** y **Más de N días**. Lo que registraste sin señal aparece como **por enviar**.
+
+---
+
+## Actividad
+
+**Lo que registraste:** tus registros de generación recientes con su estado: **Por enviar**, **Enviada** o **No aceptada**. Una registración no aceptada se toca para reenviarla o descartarla (ver [Capturas no aceptadas](#capturas-no-aceptadas)). Sin conexión, solo se muestra lo registrado en ese teléfono.
+
+---
+
+## Más
+
+Tu perfil, las **capturas no aceptadas**, **Operaciones** (tus rutas) y **Planta** si tu cuenta la tiene ([En instalación](#en-instalación-planta)), los catálogos (instalaciones, tipos de residuo, terceros y embalajes), y la ayuda: sincronizar ahora, idioma, enviar diagnóstico a soporte y cerrar sesión.
+
+### Lo que se hace desde la web
+
+Algunas operaciones se administran desde el [WebApp](guia_webapp.md): planear, transformar (segregar, consolidar, refinar, digerir), guardar y dar salida (acopio, ajuste, donación, aprovechamiento, confinamiento), la importación de registros desde un archivo, los certificados y los indicadores. La App se concentra en registrar, consultar lo que tienes y ejecutar tu ruta o tu planta.
 
 ---
 
@@ -79,7 +147,7 @@ El mapa muestra cada parada como un pin (con color según su estado) y la ruta c
 
 ## Inventario del camión
 
-La pestaña **Inventarios** muestra lo que llevas cargado: tipo de residuo, tercero/instalación de origen y cantidades. Tiene buscador y puedes deslizar hacia abajo para actualizar ("pull to refresh").
+En **Lo que tengo** y en el bloque **En el vehículo** de Inicio ves lo que llevas cargado: tipo de residuo, tercero/instalación de origen y cantidades. Tiene buscador y puedes deslizar hacia abajo para actualizar ("pull to refresh").
 
 ---
 
@@ -108,26 +176,26 @@ En planta pasa lo mismo: al **Ejecutar**, la pantalla se cierra al instante y vu
 
 ## Otras pantallas útiles
 
-- **Catálogos** (desde el menú del encabezado): instalaciones, tipos de residuo, terceros y empaques, con buscador.
+- **Catálogos** (desde **Más**): instalaciones, tipos de residuo, terceros y empaques, con buscador.
 - **Tareas:** lista de tareas asignadas, con detalle y opción de actualizar.
 - **Buscar:** búsqueda de certificados por texto.
 - **Perfil:** tu nombre, correo y rol (solo lectura).
-- El mismo menú: sincronización manual, idioma, cierre de sesión y **En instalación**.
+- En **Más**: sincronización manual, idioma, cierre de sesión y **En instalación**.
 
 ---
 
 ## En instalación (planta)
 
-Ese nombre **solo existe en la App** (`En instalación` / `At facility`). En el WebApp las mismas operaciones están en la vista **Operaciones**.
+Ese nombre **solo existe en la App** (`En instalación` / `At facility`). En el WebApp las mismas operaciones están en la sección **Operaciones**.
 
-Desde el menú del encabezado abres recepción, transferencia, disposición, tratamiento (y clasificación si tu cuenta la tiene). No es una ruta con paradas:
+Desde **Más → Planta** abres recepción, transferencia, disposición, tratamiento (y clasificación si tu cuenta la tiene). No es una ruta con paradas:
 
 1. Ves las **órdenes** de ese proceso (planta + fecha).
 2. Si hace falta, **planeas** líneas sueltas a una planta y un día.
 3. **Capturas** cantidades (y composición en tratamiento/clasificación) en el teléfono, también **sin red**.
 4. **Cierras** la orden de una vez (todas las líneas capturadas); no se cierra residuo a residuo como el transporte. Al tocar **Ejecutar** la pantalla se cierra al instante; la orden dice **"Enviando…"** hasta que Gresst la recibe (ver [Capturas no aceptadas](#capturas-no-aceptadas) si algo no se acepta).
 
-La descarga en un depósito propio **no** se hace aquí ni en Jornada: la cierra **Recepción** de planta en WebApp ([§1.2.a](casos_entrada_salida_residuos.md)).
+La descarga en un depósito propio **no** se hace aquí ni en tus rutas: la cierra **Recepción** de planta en WebApp ([§1.2.a](casos_entrada_salida_residuos.md)).
 
 ---
 

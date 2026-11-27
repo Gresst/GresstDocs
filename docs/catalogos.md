@@ -1,13 +1,13 @@
 # Instalaciones, vehículos y catálogos
 
-Los catálogos están en la vista **Configuración** del WebApp. Cada cuenta tiene los suyos; de un [tercero](identidad.md) se registran sus instalaciones, vehículos y los residuos con los que trabaja contigo.
+Los catálogos están en la sección **Configuración** del WebApp. Cada cuenta tiene los suyos; de un [tercero](identidad.md) se registran sus instalaciones, vehículos y los residuos con los que trabaja contigo.
 
 | Grupo | Catálogos |
 |-------|-----------|
 | Red operativa | Empleados · Instalaciones · Vehículos |
 | Residuos | Residuos · Materiales · Embalajes · Insumos |
 | Servicios | Operaciones · Tratamientos · Licencias |
-| Relaciones | Terceros |
+| Relaciones | Terceros (en la sección **Red**) |
 
 Los registros no se borran: se **desactivan** y quedan en la pestaña de eliminados, para no romper la historia de los residuos.
 
@@ -26,7 +26,8 @@ Cada instalación declara qué se puede hacer en ella. Las operaciones solo ofre
 
 | Capacidad | Qué significa | La usan |
 |-----------|---------------|---------|
-| **Acopio** | Guardar temporalmente antes de que el residuo siga su camino | Generación, Recolección, Acopio |
+| **Genera** | Registrar en la sede lo que se genera. Se activa por sede | Generación |
+| **Acopio** | Guardar temporalmente antes de que el residuo siga su camino | Recolección, Acopio |
 | **Recepción** | Recibir residuos de terceros | Recepción, Retorno |
 | **Tratamiento** | Transformar residuos | Procesamiento, Tratamiento, Segregación, Consolidación, Refinación, Digestión, Aprovechamiento |
 | **Disposición** | Eliminación definitiva | Disposición |
@@ -36,6 +37,16 @@ Cada instalación declara qué se puede hacer en ella. Las operaciones solo ofre
 - Una instalación **sin ninguna capacidad** es **administrativa** (oficinas, bodega de insumos): no aparece en ninguna operación con residuos.
 - El **Transporte** y el **Ajuste** no necesitan capacidad: el transporte mueve entre dos sitios que ya la tienen y el ajuste corrige donde el residuo ya está.
 - En la instalación de un **tercero** solo importan dos capacidades, vistas desde tu lado: donde él **entrega** es para ti un punto de **recolección**; donde él **recibe** es para ti un punto de **recepción**.
+
+### Sedes que generan
+
+Para registrar generación en una sede, la sede tiene que ser de tu cuenta y tener activa la capacidad **Genera**. El administrador la activa o desactiva en la ficha de la sede; las sedes que ya tenían **Acopio** empiezan con **Genera** activa. Con **Genera** (con o sin **Acopio**) también se pueden pedir etiquetas para las pacas de esa sede. Registrar en una sede sin **Genera**, o que no es de la cuenta, se rechaza sin registrar nada.
+
+**Tipos fijados por sede.** En la ficha de una sede con **Genera**, el administrador puede fijar hasta **6 tipos de residuo**. Son los primeros atajos que ve quien registra en la App y en el WebApp; después aparecen los que la sede más registró en los últimos 90 días, hasta completar 6.
+
+### Sedes de cada usuario
+
+A cada usuario se le pueden asignar las sedes en las que trabaja (**Administración → Usuarios**). Con sedes asignadas, solo ve y usa esas: inventario, operaciones, solicitudes y registro de generación. Sin sedes asignadas, ve todas las de la cuenta. No hay ningún ajuste de cuenta que cambie esto.
 
 ### Sedes entre cuentas conectadas
 
@@ -135,6 +146,12 @@ Una [subcuenta](guia_subcuentas.md) ve los tratamientos de su proveedor y no los
 ## Licencias
 
 Las **licencias ambientales** de la cuenta: número, descripción, texto, vigencia (inicio y fin), instalación y tratamiento que autorizan. Las licencias vigentes se pueden incluir en los certificados, y el tablero avisa cuando una está por vencer.
+
+---
+
+## Parámetros de la cuenta
+
+En **Administración → Parámetros**, el propietario define el **umbral de antigüedad**: los días a partir de los cuales una sede sin entregar residuos, o un residuo que sigue en inventario, se marca para atender. Son 15 días si no se cambia. El cambio se usa de inmediato en Inicio y en Residuos, tanto en el WebApp como en la App.
 
 ---
 

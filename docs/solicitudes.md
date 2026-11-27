@@ -4,12 +4,16 @@ Una **solicitud** es el pedido de un servicio sobre uno o varios residuos: recog
 
 ## Dónde se ven
 
-| Vista | Qué solicitudes | Menú |
-|-------|-----------------|------|
-| **Operaciones** | Las que te piden tus clientes | **Solicitudes recibidas** → Transporte · Recepción |
-| **Tercerización** | Las que tú pides a tus proveedores | **Solicitudes enviadas** → Transporte · Recepción |
+En **Solicitudes** hay una sola lista con dos pestañas:
 
-Todas las listas tienen pestañas **Abiertas / Cerradas**. Cada solicitud aparece en una sola:
+| Pestaña | Qué solicitudes |
+|---------|-----------------|
+| **Recibidas** | Las que te piden tus clientes. Muestra cuántas están sin confirmar |
+| **Enviadas** | Las que tú pides a tus proveedores |
+
+El **tipo de servicio** (Transporte o Recepción) es un filtro de la lista. Desde **Residuos**, **¿Qué hago con esto? → Programar recogida** te lleva a pedir la recogida de un residuo, con tu propia operación o con un proveedor.
+
+Cada pestaña tiene sus propias subpestañas **Abiertas / Cerradas**. Cada solicitud aparece en una sola:
 
 | Pestaña | Qué trae |
 |---------|----------|

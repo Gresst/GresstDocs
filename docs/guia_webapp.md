@@ -1,6 +1,6 @@
 # Guía WebApp
 
-El **WebApp** es donde se coordina, se opera la planta, se administra la cuenta y se contratan servicios a otras cuentas. Los conductores trabajan en la [App móvil](guia_app.md).
+El **WebApp** es donde ves lo que tu cuenta tiene, lo que te toca hoy y cómo vas: registras residuos, coordinas y operas, pides servicios a otras cuentas y administras la cuenta. Los conductores trabajan en la [App móvil](guia_app.md).
 
 Reglas de negocio de cada operación (quién firma, cuándo cambia el dueño del residuo): [Casos por operación](casos_entrada_salida_residuos.md).
 
@@ -8,7 +8,7 @@ Reglas de negocio de cada operación (quién firma, cuándo cambia el dueño del
 
 La pantalla de inicio pide **usuario o correo** y **clave**. Hay **¿Olvidó su clave?** y **Regístrese ahora** si tu empresa aún no tiene cuenta.
 
-Lo que ves depende de las **operaciones habilitadas** en tu cuenta y de los **permisos** de tu rol.
+Lo que ves depende de las **operaciones habilitadas** en tu cuenta, de los **permisos** de tu rol y de las **sedes** que te asignaron. Nadie elige un tipo de cuenta ni un perfil al entrar: el menú se arma solo con lo que puedes usar.
 
 ![Pantalla de ingreso a Gresst](img/webapp-login.png)
 
@@ -27,31 +27,89 @@ En cada operación (Recepción, Transporte, Tratamiento, Disposición…) un rol
 - **Ejecutar:** capturar lo que pasa (recibir, cargar, tratar, cerrar lo que tú hiciste) y reabrir una ruta o una recepción que cerraste tú.
 - **Supervisar:** corregir, cancelar, reabrir lo que cerró otro o el sistema, y **Cerrar (supervisor)** con pendientes ([Cierres y vencimientos](guia_cierres.md)).
 - Sin permiso para ver una operación, sus listas aparecen vacías.
+- Si te asignaron **sedes**, solo ves y usas esas sedes (residuos, operaciones, solicitudes y registro). Sin sedes asignadas ves todas las de la cuenta.
 - Todo usuario nuevo empieza como **Operario**. El propietario cambia los roles en **Administración → Roles** (abajo).
 
 ---
 
-## Vistas
+## El menú
 
-Arriba eliges la **vista** con la que trabajas. Cada una tiene su propio menú lateral; la búsqueda (**Ctrl/⌘ + K**) encuentra opciones de todas las vistas.
+A la izquierda hay una columna de **secciones**; al elegir una se abren sus opciones. Solo aparecen las secciones que tienen al menos una opción para ti: una operación que tu cuenta no tiene habilitada, o que tu rol no permite, no se muestra en ningún menú. La búsqueda (**Ctrl/⌘ + K**) encuentra opciones de todas las secciones.
 
-| Vista | Para qué | Menú |
-|-------|----------|------|
+| Sección | Para qué | Opciones |
+|---------|----------|----------|
+| **Inicio** | Lo que te toca hoy y cómo vas | Una sola página con bloques |
+| **Residuos** | Lo que tu cuenta tiene | Residuos y materiales · Generación · Trazabilidad |
+| **Operaciones** | Lo que haces con los residuos, agrupado por verbo | Recoger y transportar · Recibir · Transformar · Guardar · Dar salida |
+| **Solicitudes** | Los servicios que te piden y los que tú pides | Recibidas · Enviadas |
+| **Documentos** | Certificados y manifiestos | Los que emites y los que te publican tus proveedores |
+| **Indicadores** | Cómo vas | Tableros · Reportes |
+| **Red** | Las empresas con las que trabajas | Terceros |
+| **Configuración** | Catálogos de la cuenta | Empleados · Instalaciones · Vehículos · Residuos · Materiales · Embalajes · Insumos · Tratamientos · Licencias · Enviar a otros sistemas |
 | **Administración** | Solo el propietario de la cuenta | Cuenta · Propietario · Usuarios · Roles · Parámetros · Operaciones · Integraciones |
-| **Configuración** | Catálogos de la cuenta | Empleados · Instalaciones · Vehículos · Residuos · Materiales · Embalajes · Insumos · Operaciones · Tratamientos · Licencias · Terceros |
-| **Operaciones** | El trabajo del día | Solicitudes recibidas (Transporte · Recepción) · Generación · Recepción · Recolección · Transporte · Tratamiento · Transferencia · Disposición · … |
-| **Control** | Seguimiento de lo operado | Inventario (Residuos · Materiales) · Certificados · Enviar (integraciones) · Tableros · Reportes |
-| **Tercerización** | Lo que pasa con tus residuos fuera de tu cuenta | Solicitudes enviadas (Transporte · Recepción) · Lo que mis proveedores tienen de mí · Inventario · Certificados · Reportes |
 
-La vista **Tercerización** aparece si tu cuenta tiene habilitada la Transferencia. Si solo tienes acceso a una vista, el selector no se muestra.
+Si solo tienes acceso a Inicio, la columna de secciones no se muestra. Puedes dejar el menú abierto junto al contenido con el botón de anclar, o dejar que se abra y se cierre al elegir una opción.
 
-![Inicio con las cinco vistas arriba y los accesos rápidos](img/webapp-inicio.png)
+### Selector de área
+
+Si puedes ver más de una sede, arriba aparece el **selector de área**: **Toda la cuenta**, o un departamento, un municipio o una sede (cada grupo tiene búsqueda, útil con cientos de sedes). Lo que elijas filtra Inicio y Residuos, y se recuerda la próxima vez que entres. Solo ofrece sedes que puedes ver. Si solo ves una sede, no hay selector.
+
+---
+
+## Inicio
+
+Inicio es una página de bloques; cada bloque aparece solo si tiene algo para ti.
+
+- **Programado para hoy:** todo lo planeado para hoy, y lo atrasado que sigue sin cerrar, de cualquier tipo de operación (ruta, recepción, transformación, guardado, salida). Primero lo que está en ejecución y lo atrasado (marcado), luego por hora. Cada fila muestra el estado, el lugar y el responsable, y **Ver** abre la operación para trabajarla. Con **Mío / Todo** eliges entre lo tuyo (de lo que eres responsable, más lo programado en tus sedes o tu vehículo sin responsable) y todo lo del área; **Todo** es para quien supervisa y es su vista de entrada. Si una operación atrasada no tiene responsable, quien supervisa ve **Asignar**. Al pie, una línea anuncia lo que hay para mañana. Si no hay nada para hoy ni atrasado, el bloque no aparece.
+- **Registrar residuos:** el botón principal del encabezado, para quien puede registrar generación ([más abajo](#registrar-residuos)).
+- **Mi situación:** lo que tienes (kilos, sedes y tipos), lo aprovechado en el mes, las sedes que llevan sin entregar residuos más días que el umbral y los residuos que llevan más de ese tiempo, con la lista de sedes para entrar a cada una. Todo según el área elegida.
+- **Lo que me espera:** contadores con enlace a lo que puedes atender: solicitudes sin confirmar, entregas por recibir, equivalencias por revisar y cierres por vencer.
+- **Cumplimiento:** las alertas que Gresst ya calcula, como una licencia propia por vencer. Si no hay, el bloque no aparece.
+
+---
+
+## Residuos
+
+Aquí está lo que tu cuenta tiene.
+
+- **Residuos y Materiales** son dos pestañas sobre el mismo inventario. Para pasar un tipo de un lado al otro usa el menú de la fila (**Convertir a material / residuo**).
+- **Agrupar por** sede, tipo o antigüedad. Cada grupo muestra cantidad, kilos, lo más antiguo, lo **comprometido** en solicitudes abiertas y lo **disponible**. Los totales cuentan toda el área elegida; la lista de detalle se pagina sin alterarlos.
+- **Marcas:** un residuo peligroso, o que lleva más días que el umbral de la cuenta, aparece marcado (**Peligroso**, **Más de N días**). El umbral lo define el propietario en [Parámetros](#administración) (15 días por defecto).
+- **¿Qué hago con esto?:** el menú **⋮** de cada fila ofrece, según tus permisos y las operaciones habilitadas: *Programar recogida*, *Transformar*, *Guardar*, *Dar salida*, *Ver historia* y *Corregir cantidades*. Cada opción abre la operación correspondiente para ese residuo.
+
+![Catálogo de Residuos con su clasificación, características y tratamientos](img/webapp-residuos.png)
+
+**Generación** es la lista de lo que se ha registrado, con el botón **Agregar residuo**.
+
+**Comprometido:** hoy reservan cantidad las solicitudes a un proveedor conectado que nombran residuos tuyos. Las solicitudes a proveedores sin conexión y lo cargado en una ruta no comprometen nada.
+
+### Registrar residuos
+
+**Registrar residuos** (en Inicio y en Generación) abre un panel con tres formas de hacerlo. Las sedes que ofrece son las de tu cuenta con la capacidad **Genera** ([Catálogos](catalogos.md#capacidades)) que además tienes asignadas.
+
+- **En una sede:** los tipos que la sede suele registrar aparecen como atajos (primero los que el administrador fijó, luego los más registrados en los últimos 90 días); con la búsqueda agregas cualquier tipo del catálogo. Cada tipo es una línea con su cantidad (con **−** y **+**, en la unidad del tipo), su peso (se estima con el peso por unidad del catálogo hasta que lo escribas), su fecha y notas o adjuntos. Los tipos peligrosos traen sus datos prellenados. Un solo **Guardar** registra todas las líneas juntas, o ninguna; si una falla, ves cuál y por qué.
+- **En varias sedes:** igual, con la sede en cada línea, para quien coordina varias sedes en un mismo registro. Solo aparece si puedes registrar en más de una sede.
+- **Desde un archivo:** descargas la **plantilla** (sede, tipo, fecha, cantidad y peso), la llenas y la subes. Antes de guardar ves una **vista previa**: cuántas filas son válidas, cuáles tienen errores y el motivo de cada una (puedes mostrar solo las que fallan). **Registrar N filas válidas** guarda las buenas con las mismas reglas del registro manual; importar el mismo archivo otra vez no duplica nada. Si algún bloque falla, puedes reintentarlo.
+
+La fecha nunca puede ser futura. Las etiquetas con código QR para pacas se escanean desde la [App](guia_app.md#escanear-una-etiqueta).
 
 ---
 
 ## Operaciones
 
-### Transporte y Recepción
+El panel de Operaciones agrupa las operaciones por lo que haces:
+
+| Verbo | Operaciones |
+|-------|-------------|
+| **Recoger y transportar** | Recolección · Transporte · Retorno |
+| **Recibir** | Recepción |
+| **Transformar** | Procesamiento · Tratamiento · Segregación · Consolidación · Refinación · Digestión, en una sola opción |
+| **Guardar** | Acopio · Ajuste |
+| **Dar salida** | Transferencia · Donación · Aprovechamiento · Disposición · Confinamiento |
+
+Generación no está aquí: registrar es la forma en que un residuo entra a la cuenta, y vive en [Residuos](#registrar-residuos). Qué hace cada operación y qué le pasa al residuo: [Operaciones y cambios del residuo](operaciones.md).
+
+### Recoger, transportar y recibir
 
 Se trabajan igual en **Transporte** y **Recepción**:
 
@@ -104,19 +162,30 @@ Además, si trabajas con cuentas conectadas:
 
 El menú muestra cuántas hay pendientes. Detalle: [Trabajar conectados](guia_conexiones.md#entregas-entre-cuentas-conectadas).
 
-### Otras operaciones
+### Transformar
 
-Generación, Procesamiento, Tratamiento, Segregación, Consolidación, Refinación, Digestión, Acopio, Ajuste, Transferencia, Donación, Aprovechamiento, Disposición y Confinamiento tienen cada una su pantalla. Qué hace cada operación y qué le pasa al residuo: [Operaciones y cambios del residuo](operaciones.md).
+Una sola opción para los seis tipos de transformación. Con **Todos** ves en una lista los procesamientos y tratamientos (y lo que espera refinación o digestión), con el tipo, lo que entra y lo que sale, la fecha, el estado y la sede, en pestañas **Abiertas / Cerradas**. El filtro **Tipo** te lleva a la pantalla propia de cada tipo. Segregación y consolidación no dejan una fila propia en la lista: se ejecutan sobre residuos que ya tienes, y se llega a ellas desde el filtro de tipo o con **+ Nueva transformación**.
 
-En cada residuo de la lista, el menú **⋮** tiene la acción principal (**Transferir**, **Disponer**, …): pide lo necesario (destino, fecha, cantidades) y la registra de una vez, sin pasos previos.
+**+ Nueva transformación** pide el tipo y luego el residuo (en consolidación, dos o más) y abre la captura de ese tipo. Desde Residuos, **¿Qué hago con esto? → Transformar** llega al mismo lugar con el residuo elegido.
+
+### Guardar y dar salida
+
+Acopio, Ajuste, Transferencia, Donación, Aprovechamiento, Disposición y Confinamiento tienen cada una su pantalla. En cada residuo de la lista, el menú **⋮** tiene la acción principal (**Transferir**, **Disponer**, …): pide lo necesario (destino, fecha, cantidades) y la registra de una vez, sin pasos previos.
 
 **Retorno** todavía no tiene captura: si tu cuenta lo tiene habilitado, verás la pantalla vacía.
 
-### Solicitudes
+---
 
-Bajo **Solicitudes recibidas**, al inicio del menú de Operaciones, están **Transporte** y **Recepción**: las solicitudes que te piden tus clientes, separadas de las operaciones que ejecutas. Cada lista tiene pestañas **Abiertas / Cerradas**. El formulario cubre tipo, quiénes participan (quién genera, quién transporta y quién recibe), periodo, recurrencia opcional e ítems de residuo (material, tratamiento, cantidades, embalaje, precios, notas). Si el cliente conectado pidió con un tipo suyo, confirmas a cuál de los tuyos corresponde. Ver [Solicitudes](solicitudes.md).
+## Solicitudes
 
-Cuando registras una solicitud a nombre de un cliente **conectado**, queda esperando su aprobación: ver [Trabajar conectados](guia_conexiones.md#registrar-una-solicitud-a-nombre-de-un-cliente-conectado).
+Una sola lista para todas las solicitudes de servicio, con dos pestañas:
+
+- **Recibidas:** las que te piden tus clientes. Muestra un contador con las que aún no has confirmado.
+- **Enviadas:** las que tú pides a tus proveedores.
+
+Cada una tiene sus pestañas **Abiertas / Cerradas**, y el **tipo de servicio** (transporte o recepción) es un filtro de la lista. El formulario cubre tipo, quiénes participan (quién genera, quién transporta y quién recibe), periodo, recurrencia opcional e ítems de residuo (material, tratamiento, cantidades, embalaje, precios, notas). Si el cliente conectado pidió con un tipo suyo, confirmas a cuál de los tuyos corresponde. Ver [Solicitudes](solicitudes.md).
+
+Cuando registras una solicitud a nombre de un cliente **conectado**, queda esperando su aprobación: ver [Trabajar conectados](guia_conexiones.md#registrar-una-solicitud-a-nombre-de-un-cliente-conectado). En **Enviadas** también apruebas o rechazas lo que tu proveedor registra a tu nombre.
 
 ![Solicitudes recibidas de transporte abiertas, con origen, proveedor, intermedio y destino](img/webapp-solicitudes.png)
 
@@ -126,16 +195,36 @@ Cuando registras una solicitud a nombre de un cliente **conectado**, queda esper
 
 ---
 
-## Control
+## Documentos
 
-- **Inventario:** **Residuos** y **Materiales** (aprovechables) son dos listas sobre el mismo inventario. Para pasar un tipo de un lado al otro usa el menú de la fila (**Convertir a material / residuo**).
-- **Certificados:** una pestaña por tipo de operación; dentro, **Pendientes** y **Emitidos**. Desde Emitidos puedes **Publicar** un certificado para que tu cliente conectado lo vea en su cuenta. Ver [Certificados y documentos](certificados.md).
-- **Enviar:** envío a sistemas externos (por ejemplo SIESA), con **Pendientes / Enviados**. Las credenciales se configuran en **Administración → Integraciones**.
-- **Tableros** y **Reportes**. En **Reportes → Trazabilidad** ves la historia de cada residuo y, si pasó por cuentas conectadas, su **recorrido entre empresas** ([Trazabilidad](trazabilidad.md)).
+Los certificados y manifiestos, en un mismo lugar:
+
+- **Los que emites:** una pestaña **Pendientes** y otra **Emitidos**, con el tipo de operación como selector. Desde Emitidos puedes **Publicar** un certificado para que tu cliente conectado lo vea en su cuenta.
+- **Los que recibes:** los certificados que tus proveedores te publicaron, con filtro por tipo y enlace al PDF.
+
+Ver [Certificados y documentos](certificados.md).
+
+---
+
+## Indicadores
+
+- **Tableros:** el tablero operativo y ambiental, con solicitudes activas, toneladas gestionadas y tasa de aprovechamiento.
+- **Reportes:** en **Reportes → Trazabilidad** ves la historia de cada residuo y, si pasó por cuentas conectadas, su **recorrido entre empresas** ([Trazabilidad](trazabilidad.md)).
 
   ![Trazabilidad de un residuo: acción, documento, persona, fecha y cantidades de cada evento](img/webapp-trazabilidad.png)
 
   ![Tablero operativo y ambiental con solicitudes activas, toneladas gestionadas y tasa de aprovechamiento](img/webapp-tableros.png)
+
+---
+
+## Red
+
+**Terceros** es la ficha de cada empresa con la que trabajas, sea cliente, proveedor o ambos. Cada tarjeta de la lista lleva una insignia (**Conectado**, **Invitación enviada**, **Por responder**, **Subcuenta**) que dice cómo estás relacionado con esa empresa; sus acciones están en la ficha, en **Resumen → Relación**. En la ficha de un tercero conectado, el nombre y la identificación vienen de su cuenta. También ahí revisas lo que ese cliente te envía (correspondencias) y lo que tu proveedor tiene registrado de tu empresa, que puedes adoptar como propio. Ver [Empresas e identidad](identidad.md) y [Trabajar conectados](guia_conexiones.md).
+
+![Listado de terceros con identificación, tipo, dirección, contacto y relación](img/webapp-configuracion-persona.png)
+
+- **Nueva subcuenta** (solo Administrador) crea la cuenta de un cliente que tú administras; **Convertir en subcuenta** (en la tarjeta **Relación** de su ficha) hace lo mismo con un tercero que ya tienes. En la lista, su tarjeta lleva la insignia **Subcuenta** y su ficha ofrece **Cuenta propia** en lugar de invitarla. Su ficha es de solo lectura; en **Resumen**, la tarjeta **Subcuenta** tiene los botones **Cuenta propia** y **Desactivar**. Ver [Subcuentas](guia_subcuentas.md).
+- **Si tu cuenta es una subcuenta:** el menú se reduce a lo que usa una subcuenta, y **Residuos** es el catálogo de tu proveedor, en solo lectura, con el aviso *Tu catálogo lo administra [proveedor]*. Si trabajas con varios proveedores, al entrar eliges uno y lo cambias desde el menú de usuario. Ver [Subcuentas](guia_subcuentas.md#si-eres-la-subcuenta).
 
 ---
 
@@ -149,35 +238,19 @@ Catálogos con búsqueda, grilla y alta/edición.
 - **Tratamientos:** los tratamientos que ofrece tu cuenta, agrupados por operación (aprovechamiento, disposición, confinamiento, procesamiento).
 
   ![Catálogo de Tratamientos agrupado por operación](img/webapp-tratamiento.png)
-- **Instalaciones:** nombre, instalación padre, dirección, contactos, capacidades (recolectar, almacenar, disponer, entregar, recibir, tratar) y activo.
+- **Instalaciones:** nombre, instalación padre, dirección, contactos, capacidades (**Genera**, recolectar, almacenar, disponer, entregar, recibir, tratar) y activo. En la ficha de una sede con **Genera** el administrador fija hasta 6 tipos de residuo frecuentes para el registro rápido. Ver [Catálogos](catalogos.md#capacidades).
 
   ![Catálogo de Instalaciones con sus capacidades y pestañas Activos y Eliminados](img/webapp-instalaciones.png)
 - **Vehículos:** la placa identifica al vehículo. Los datos técnicos los administra la cuenta propietaria verificada; cada cuenta administra su uso y su depósito. Ver [Vehículos](catalogos.md#vehículos).
 
   ![Catálogo de Vehículos por tipo, con placa, modelo y capacidad](img/webapp-configuracion-vehiculo.png)
-- **Terceros:** una ficha por empresa, sea cliente, proveedor o ambos. Cada tarjeta de la lista lleva una insignia (**Conectado**, **Invitación enviada**, **Por responder**, **Subcuenta**) que dice cómo estás relacionado con esa empresa; sus acciones están en la ficha, en **Resumen → Relación**. En la ficha de un tercero conectado, el nombre y la identificación vienen de su cuenta. Ver [Empresas e identidad](identidad.md) y [Trabajar conectados](guia_conexiones.md).
-
-  ![Listado de terceros con identificación, tipo, dirección, contacto y relación](img/webapp-configuracion-persona.png)
-  - **Nueva subcuenta** (solo Administrador) crea la cuenta de un cliente que tú administras; **Convertir en subcuenta** (en la tarjeta **Relación** de su ficha) hace lo mismo con un tercero que ya tienes. En la lista, su tarjeta lleva la insignia **Subcuenta** y su ficha ofrece **Cuenta propia** en lugar de invitarla. Su ficha es de solo lectura; en **Resumen**, la tarjeta **Subcuenta** tiene los botones **Cuenta propia** y **Desactivar**. Ver [Subcuentas](guia_subcuentas.md).
-- **Si tu cuenta es una subcuenta:** el menú se reduce a lo que usa una subcuenta, y **Residuos** es el catálogo de tu proveedor, en solo lectura, con el aviso *Tu catálogo lo administra [proveedor]*. Si trabajas con varios proveedores, al entrar eliges uno y lo cambias desde el menú de usuario; debajo del encabezado ves *Conectado a [proveedor]*. Ver [Subcuentas](guia_subcuentas.md#si-eres-la-subcuenta).
-
----
-
-## Tercerización
-
-Todo lo que contratas a tus proveedores:
-
-- **Solicitudes a proveedores:** pedir un servicio con tus tipos y tus sedes, y **aprobar o rechazar** lo que tu proveedor registra a tu nombre.
-- **Lo que mis proveedores tienen de mí:** en modo lectura, las sedes, residuos, materiales, vehículos y contactos que tu proveedor tiene registrados de tu empresa. Es lo que puedes adoptar como propio.
-- **Certificados:** los que tus proveedores te publicaron, con filtro por tipo.
-
-Detalle: [Trabajar conectados](guia_conexiones.md#si-contratas-servicios).
+- **Terceros** está en la sección [Red](#red).
 
 ---
 
 ## Administración
 
-Solo para el propietario de la cuenta: **Cuenta** (datos y licencias), **Propietario**, **Usuarios**, **Roles** (permisos de cada rol), **Parámetros**, **Operaciones** (qué operaciones tiene habilitadas la cuenta y cómo se configura cada una: ciclo de vida, solicitudes y cierres) e **Integraciones** (correo, SIESA).
+Solo para el propietario de la cuenta: **Cuenta** (datos y licencias), **Propietario**, **Usuarios** (a cada uno puedes asignarle las **sedes** en las que trabaja), **Roles** (permisos de cada rol), **Parámetros** (entre ellos el **umbral de antigüedad** de los residuos, en días), **Operaciones** (qué operaciones tiene habilitadas la cuenta y cómo se configura cada una: ciclo de vida, solicitudes y cierres) e **Integraciones** (correo, SIESA).
 
 ![Usuarios de la cuenta, activos e inactivos](img/webapp-usuarios.png)
 

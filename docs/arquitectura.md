@@ -8,6 +8,8 @@ Una cuenta también puede ser **subcuenta**: la cuenta de un cliente que su prov
 
 Lo que una cuenta puede hacer depende de las **operaciones que tiene habilitadas** (recepción, transporte, tratamiento, transferencia, disposición, …). Una misma cuenta puede generar residuos, recogerlos, tratarlos y entregarlos a otra.
 
+No hay tipos de cuenta ni de usuario: Gresst organiza el trabajo alrededor de **lo que la cuenta tiene** y **lo que le toca hoy**. Lo que cada persona ve sale de las operaciones habilitadas, sus permisos y las sedes que tiene asignadas.
+
 ## Terceros
 
 En **Terceros** cada cuenta registra a las empresas con las que trabaja: clientes y proveedores, en una sola ficha por empresa. Con un tercero se programan recolecciones, se reciben o entregan residuos y se emiten certificados.
@@ -44,9 +46,9 @@ Detalle: [Subcuentas](guia_subcuentas.md).
 
 ## Recorrido habitual de un residuo
 
-1. Si el tipo lleva inventario, el cliente **registra la generación** del residuo en su instalación.
-2. El cliente **pide** el servicio sobre ese residuo (WebApp, vista Tercerización) o el proveedor lo registra a su nombre.
-3. El proveedor **programa** la recolección o la recepción (WebApp, vista Operaciones).
+1. Si el tipo lleva inventario, el cliente **registra la generación** del residuo en su sede, desde la App o el WebApp, en pocos toques y también sin señal.
+2. El cliente **pide** el servicio sobre ese residuo (WebApp, sección Solicitudes → Enviadas) o el proveedor lo registra a su nombre.
+3. El proveedor **programa** la recolección o la recepción (WebApp, sección Operaciones).
 4. El conductor **recoge** en la **App**, también sin señal.
 5. La planta **recibe**, **trata**, **transfiere** o **dispone** (WebApp).
 6. El proveedor **emite el certificado** y el cliente lo ve en su cuenta, ligado a su residuo.
