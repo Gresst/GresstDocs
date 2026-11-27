@@ -39,9 +39,9 @@ Arriba eliges la **vista** con la que trabajas. Cada una tiene su propio menú l
 |-------|----------|------|
 | **Administración** | Solo el propietario de la cuenta | Cuenta · Propietario · Usuarios · Roles · Parámetros · Operaciones · Integraciones |
 | **Configuración** | Catálogos de la cuenta | Empleados · Instalaciones · Vehículos · Residuos · Materiales · Embalajes · Insumos · Operaciones · Tratamientos · Licencias · Terceros |
-| **Operaciones** | El trabajo del día | Solicitudes de transporte y de recepción · Generación · Recepción · Recolección · Transporte · Tratamiento · Transferencia · Disposición · … |
+| **Operaciones** | El trabajo del día | Solicitudes recibidas (Transporte · Recepción) · Generación · Recepción · Recolección · Transporte · Tratamiento · Transferencia · Disposición · … |
 | **Control** | Seguimiento de lo operado | Inventario (Residuos · Materiales) · Certificados · Enviar (integraciones) · Tableros · Reportes |
-| **Tercerización** | Lo que pasa con tus residuos fuera de tu cuenta | Solicitudes a proveedores · Lo que mis proveedores tienen de mí · Inventario · Certificados · Reportes |
+| **Tercerización** | Lo que pasa con tus residuos fuera de tu cuenta | Solicitudes enviadas (Transporte · Recepción) · Lo que mis proveedores tienen de mí · Inventario · Certificados · Reportes |
 
 La vista **Tercerización** aparece si tu cuenta tiene habilitada la Transferencia. Si solo tienes acceso a una vista, el selector no se muestra.
 
@@ -114,11 +114,11 @@ En cada residuo de la lista, el menú **⋮** tiene la acción principal (**Tran
 
 ### Solicitudes
 
-**Solicitudes de transporte** y **Solicitudes de recepción** son las solicitudes que te piden tus clientes, con pestañas **Abiertas / Cerradas**. El formulario cubre tipo, quiénes participan (quién genera, quién transporta y quién recibe), periodo, recurrencia opcional e ítems de residuo (material, tratamiento, cantidades, embalaje, precios, notas). Si el cliente conectado pidió con un tipo suyo, confirmas a cuál de los tuyos corresponde. Ver [Solicitudes](solicitudes.md).
+Bajo **Solicitudes recibidas**, al inicio del menú de Operaciones, están **Transporte** y **Recepción**: las solicitudes que te piden tus clientes, separadas de las operaciones que ejecutas. Cada lista tiene pestañas **Abiertas / Cerradas**. El formulario cubre tipo, quiénes participan (quién genera, quién transporta y quién recibe), periodo, recurrencia opcional e ítems de residuo (material, tratamiento, cantidades, embalaje, precios, notas). Si el cliente conectado pidió con un tipo suyo, confirmas a cuál de los tuyos corresponde. Ver [Solicitudes](solicitudes.md).
 
 Cuando registras una solicitud a nombre de un cliente **conectado**, queda esperando su aprobación: ver [Trabajar conectados](guia_conexiones.md#registrar-una-solicitud-a-nombre-de-un-cliente-conectado).
 
-![Solicitudes de transporte abiertas, con origen, proveedor, intermedio y destino](img/webapp-solicitudes.png)
+![Solicitudes recibidas de transporte abiertas, con origen, proveedor, intermedio y destino](img/webapp-solicitudes.png)
 
 **+ Nueva solicitud** abre el formulario: quién solicita, quién transporta y quién recibe, la fecha y los ítems de residuo. Puedes **Guardar borrador** o **Confirmar**.
 

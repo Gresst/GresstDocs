@@ -6,8 +6,8 @@ Una **solicitud** es el pedido de un servicio sobre uno o varios residuos: recog
 
 | Vista | Qué solicitudes | Menú |
 |-------|-----------------|------|
-| **Operaciones** | Las que te piden tus clientes | Solicitudes de transporte · Solicitudes de recepción |
-| **Tercerización** | Las que tú pides a tus proveedores | Solicitudes a proveedores |
+| **Operaciones** | Las que te piden tus clientes | **Solicitudes recibidas** → Transporte · Recepción |
+| **Tercerización** | Las que tú pides a tus proveedores | **Solicitudes enviadas** → Transporte · Recepción |
 
 Todas las listas tienen pestañas **Abiertas / Cerradas**. Cada solicitud aparece en una sola:
 
