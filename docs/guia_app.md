@@ -32,7 +32,7 @@ Inicio se arma con bloques, en este orden y solo los que te aplican:
 
 1. **Programado para hoy:** tus operaciones de hoy y las atrasadas que siguen abiertas, de cualquier tipo (ruta, recepción, planta). Primero las que están en curso y las atrasadas; cada una muestra su estado y te lleva a su flujo de trabajo. Si solo tienes una, por ejemplo tu ruta, aparece desplegada con su avance y su siguiente paso. Quien supervisa puede alternar entre **Mío** y **Todo**; los demás ven lo suyo. Si no hay nada, el bloque no aparece.
 2. **Tu sede:** botones para **Registrar** y **Escanear etiqueta**, y un resumen de **lo que tienes aquí** (total aproximado, lo más antiguo y si pasó el umbral de días de la cuenta), con **Ver todo**.
-3. **En el vehículo:** cuántos residuos llevas cargados, con **Ver la carga**. Solo si tienes un vehículo con carga.
+3. **En el vehículo:** cuántos residuos llevas cargados, con **Ver la carga**, y un aviso de los vehículos con **SOAT o tecnomecánica** vencidos, por vencer o sin registrar (hasta tres, y **Y N vehículos más**). Solo si tienes un vehículo; si todo está en orden o no hay señal, el aviso no aparece.
 
 Si todavía no tienes rutas, sede ni vehículo asignados, Inicio te lo dice: se llena con lo que te asignen.
 

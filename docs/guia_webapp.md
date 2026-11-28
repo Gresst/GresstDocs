@@ -64,7 +64,7 @@ Inicio es una página de bloques; cada bloque aparece solo si tiene algo para ti
 - **Registrar residuos:** el botón principal del encabezado, para quien puede registrar generación ([más abajo](#registrar-residuos)).
 - **Mi situación:** lo que tienes (kilos, sedes y tipos), lo aprovechado en el mes, las sedes que llevan sin entregar residuos más días que el umbral y los residuos que llevan más de ese tiempo, con la lista de sedes para entrar a cada una. Todo según el área elegida.
 - **Lo que me espera:** contadores con enlace a lo que puedes atender: solicitudes sin confirmar, entregas por recibir, equivalencias por revisar y cierres por vencer.
-- **Cumplimiento:** las alertas que Gresst ya calcula, como una licencia propia por vencer. Si no hay, el bloque no aparece.
+- **Cumplimiento:** cuántas licencias, permisos, SOAT y tecnomecánicas están vigentes, por vencer, vencidos o sin registrar, con los más urgentes y un acceso para corregirlos, más las demás alertas que Gresst calcula. Si no hay nada, el bloque no aparece. Ver [Licencias, SOAT y tecnomecánica](guia_cumplimiento.md).
 
 ---
 

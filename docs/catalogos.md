@@ -64,6 +64,8 @@ En la ficha de una instalación de un tercero se indica qué residuos y material
 
 La **placa** identifica al vehículo en todo Gresst (letras y dígitos, sin espacios ni guiones). No puede haber dos vehículos con la misma placa: una placa nueva es otro vehículo.
 
+El **SOAT** y la **revisión tecnomecánica** se registran con su fecha de vencimiento y Gresst muestra si están vigentes, por vencer, vencidos o sin registrar ([cómo](guia_cumplimiento.md)).
+
 Hay dos capas, y no se mezclan:
 
 | Capa | Qué incluye | Quién la administra |
@@ -145,7 +147,7 @@ Una [subcuenta](guia_subcuentas.md) ve los tratamientos de su proveedor y no los
 
 ## Licencias
 
-Las **licencias ambientales** de la cuenta: número, descripción, texto, vigencia (inicio y fin), instalación y tratamiento que autorizan. Las licencias vigentes se pueden incluir en los certificados, y el tablero avisa cuando una está por vencer.
+Las **licencias y permisos** de la cuenta: número, descripción, actividad que autorizan, entidad emisora, vigencia (inicio y fin) y la instalación a la que pertenecen, o **General de la organización**. Las licencias vigentes se pueden incluir en los certificados, y Inicio avisa cuando una está por vencer o vencida. Cómo se registran y qué estados tienen: [Licencias, SOAT y tecnomecánica](guia_cumplimiento.md).
 
 ---
 

@@ -16,6 +16,7 @@
   * [Trabajar conectados](guia_conexiones.md)
   * [Subcuentas](guia_subcuentas.md)
   * [Cierres y vencimientos](guia_cierres.md)
+  * [Licencias, SOAT y tecnomecánica](guia_cumplimiento.md)
 * Ayuda
   * [Soporte](procesos_operativos.md)
   * [Qué cubre este sitio](ownership.md)
