@@ -91,7 +91,9 @@ Aquí está lo que tu cuenta tiene.
 - **En varias sedes:** igual, con la sede en cada línea, para quien coordina varias sedes en un mismo registro. Solo aparece si puedes registrar en más de una sede.
 - **Desde un archivo:** descargas la **plantilla** (sede, tipo, fecha, cantidad y peso), la llenas y la subes. Antes de guardar ves una **vista previa**: cuántas filas son válidas, cuáles tienen errores y el motivo de cada una (puedes mostrar solo las que fallan). **Registrar N filas válidas** guarda las buenas con las mismas reglas del registro manual; importar el mismo archivo otra vez no duplica nada. Si algún bloque falla, puedes reintentarlo.
 
-La fecha nunca puede ser futura. Las etiquetas con código QR para pacas se escanean desde la [App](guia_app.md#escanear-una-etiqueta).
+La fecha nunca puede ser futura.
+
+**Etiquetas** (en esta misma sección) genera lotes de etiquetas con código QR para pacas, las imprime en hoja carta o térmica, las reimprime, las anula y concilia lo que pasó con cada paca. Las pacas se registran y se leen desde la [App](guia_app.md#leer-una-etiqueta); el recorrido completo está en [Etiquetas y pacas](etiquetas.md).
 
 ---
 

@@ -33,7 +33,7 @@ La cuenta solo ve los tipos de las operaciones que tiene habilitadas.
 
 Cada ítem usa un tipo de **tu catálogo**.
 
-- Si el tipo **lleva inventario**, el ítem señala un residuo que registraste en Generación y **reserva** una cantidad. El inventario no baja al pedir: baja al entregar. La suma reservada en solicitudes abiertas no supera lo disponible, así que el mismo residuo no se pide dos veces.
+- Si el tipo **lleva inventario**, el ítem señala un residuo que tienes con saldo en una de tus instalaciones (uno que registraste en Generación, una paca o un agrupado) y **reserva** una cantidad. Una paca se muestra con su código y un agrupado con su material, sus pacas y su depósito ([Etiquetas y pacas](etiquetas.md)). El inventario no baja al pedir: baja al entregar. La suma reservada en solicitudes abiertas no supera lo disponible, así que el mismo residuo no se pide dos veces.
 - Si no lleva inventario, el ítem solo lleva una cantidad estimada. Nada se descuenta; las cifras del certificado quedan como referencia.
 
 Al pedir indicas a qué tipo del proveedor corresponde el tuyo, si esa correspondencia aún no está confirmada. Si tomaste el tipo del catálogo del proveedor, nace confirmada: es el tipo de él. Él confirma o corrige la que propones. Sin un tipo equivalente de él, esa línea no se puede enviar; el formulario lo dice y ofrece **avisarle** por correo con los datos del tipo.

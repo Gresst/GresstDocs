@@ -53,6 +53,9 @@ El origen de lo que se carga determina qué pasa con el dueño.
 
 - Se carga un residuo propio para moverlo entre depósitos o para entregarlo después a un tercero.
 - El dueño **no cambia**; el residuo ya existía y solo cambia de ubicación (del depósito al vehículo).
+- Se elige un residuo **que tiene saldo en el depósito de la parada**, y se carga **ese mismo residuo** (no nace otro), con sus cifras actuales, que se pueden bajar. Una paca con etiqueta se elige leyendo su código (ver [Etiquetas y pacas](etiquetas.md)).
+- Si el residuo no está en ese depósito (está en otro, a bordo o ya agrupado), no se carga y se dice dónde está.
+- **La carga nunca lo recibe:** el residuo queda **a bordo** y pendiente hasta que la planta propia lo recibe (1.2.a) o el conductor lo entrega a un tercero (1.2.b), aunque la cuenta reciba de inmediato lo que carga. Así, una paca que se pierde en el camino se nota.
 
 ##### Reglas comunes a la carga
 
@@ -195,9 +198,10 @@ Separar un residuo compuesto en sus componentes (por ejemplo, desensamble de RAE
 
 Juntar varios residuos compatibles en uno (por ejemplo, aceites antes de re-refinarlos, o vidrio).
 
-- **En un solo paso:** se eligen **dos o más** residuos, el tipo del resultado, sus cantidades y la instalación de destino.
+- **En un solo paso:** se eligen **dos o más** residuos, el tipo del resultado, sus cantidades y la instalación de destino. Hace falta el permiso de **consolidar**.
 - **Residuo:** los de origen quedan en cero; el resultante es nuevo.
 - **Dueño del resultado:** *por definir.* Hoy, si se consolidan residuos de dueños distintos, el resultado queda a nombre del dueño del primero que se eligió.
+- **Con pacas (con etiqueta):** solo se juntan pacas del **mismo material, del mismo dueño y del mismo depósito**, con saldo; una selección que mezcla pacas con residuos sin etiqueta se rechaza. Las cifras del resultado empiezan siendo la **suma** de las pacas y se pueden bajar: la diferencia queda como **merma** en el historial. Las etiquetas de las pacas pasan a *consumidas* y el resultado conserva el enlace a cada una. Se puede hacer en la App leyendo las etiquetas, o en el WebApp filtrando por depósito y material. Ver [Etiquetas y pacas](etiquetas.md).
 
 ### 11. Refinación
 
