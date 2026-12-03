@@ -31,7 +31,7 @@ Si tienes varias sedes asignadas, eliges la sede en el encabezado al registrar o
 Inicio se arma con bloques, en este orden y solo los que te aplican:
 
 1. **Programado para hoy:** tus operaciones de hoy y las atrasadas que siguen abiertas, de cualquier tipo (ruta, recepción, planta). Primero las que están en curso y las atrasadas; cada una muestra su estado y te lleva a su flujo de trabajo. Si solo tienes una, por ejemplo tu ruta, aparece desplegada con su avance y su siguiente paso. Quien supervisa puede alternar entre **Mío** y **Todo**; los demás ven lo suyo. Si no hay nada, el bloque no aparece.
-2. **Tu sede:** botones para **Registrar** y **Leer etiqueta** (este último lo ve cualquiera que trabaje con pacas), y un resumen de **lo que tienes aquí** (total aproximado, lo más antiguo y si pasó el umbral de días de la cuenta), con **Ver todo**.
+2. **Tu sede:** botones para **Registrar** y **Leer QR de la sede** (este último lo ve quien puede registrar generación y tiene un acopio), y un resumen de **lo que tienes aquí** (total aproximado, lo más antiguo y si pasó el umbral de días de la cuenta), con **Ver todo**.
 3. **En el vehículo:** cuántos residuos llevas cargados, con **Ver la carga**, y un aviso de los vehículos con **SOAT o tecnomecánica** vencidos, por vencer o sin registrar (hasta tres, y **Y N vehículos más**). Solo si tienes un vehículo; si todo está en orden o no hay señal, el aviso no aparece.
 
 Si todavía no tienes rutas, sede ni vehículo asignados, Inicio te lo dice: se llena con lo que te asignen.
@@ -61,15 +61,11 @@ La pestaña **Registrar** sirve para anotar lo que se generó sin escribir casi 
 
 Si no hay señal, el registro se guarda en el teléfono, dice **"Sin señal: se envía solo cuando vuelva"** y se marca **por enviar** mientras tanto. Al volver la conexión se envía solo, y un reintento nunca lo duplica.
 
-### Leer una etiqueta
+### Leer el QR de una sede
 
-**Leer etiqueta** (en Registrar y en Inicio) lee el código QR de una paca con etiqueta. Si no hay permiso de cámara, o la etiqueta está dañada, puedes escribir su código de 9 caracteres.
+En el acopio, **Leer QR de la sede** (en Inicio y en Registrar) lee el código que traen las pacas. Si no hay permiso de cámara o el sticker está dañado, escribe el código de 9 caracteres. Por cada paca anotas sus materiales y pesos y tocas **Guardar paca**; al **Terminar** ves el resumen del punto. Sin señal queda **por enviar**.
 
-- Si la etiqueta es **nueva**, eliges qué es la paca, confirmas el peso sugerido y la agregas a la tanda; **Confirmar** registra **una paca por etiqueta**, en el depósito de la etiqueta si generas ahí. Sin señal queda **por enviar**.
-- Si la etiqueta **ya tiene una paca**, la App abre la paca: material, cifras y dónde está.
-- Si está **anulada**, dice el motivo. Si no la reconoce, revisa el código o prueba con otra.
-
-Con las pacas también cargas al camión (**Leer paca** en una parada de carga de un depósito propio), recibes en el acopio (**Leer paca** en la recepción) y las agrupas (**Más → Planta → Agrupar pacas**). Todo el recorrido está en [Etiquetas y pacas](etiquetas.md).
+Después las juntas por material en **Más → Planta → Agrupar residuos**. Todo el recorrido está en [QR de sedes y pacas](etiquetas.md).
 
 ---
 

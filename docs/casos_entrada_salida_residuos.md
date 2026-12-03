@@ -53,9 +53,9 @@ El origen de lo que se carga determina qué pasa con el dueño.
 
 - Se carga un residuo propio para moverlo entre depósitos o para entregarlo después a un tercero.
 - El dueño **no cambia**; el residuo ya existía y solo cambia de ubicación (del depósito al vehículo).
-- Se elige un residuo **que tiene saldo en el depósito de la parada**, y se carga **ese mismo residuo** (no nace otro), con sus cifras actuales, que se pueden bajar. Una paca con etiqueta se elige leyendo su código (ver [Etiquetas y pacas](etiquetas.md)).
+- Se elige un residuo **que tiene saldo en el depósito de la parada**, y se carga **ese mismo residuo** (no nace otro), con sus cifras actuales, que se pueden bajar.
 - Si el residuo no está en ese depósito (está en otro, a bordo o ya agrupado), no se carga y se dice dónde está.
-- **La carga nunca lo recibe:** el residuo queda **a bordo** y pendiente hasta que la planta propia lo recibe (1.2.a) o el conductor lo entrega a un tercero (1.2.b), aunque la cuenta reciba de inmediato lo que carga. Así, una paca que se pierde en el camino se nota.
+- **La carga nunca lo recibe:** el residuo queda **a bordo** y pendiente hasta que la planta propia lo recibe (1.2.a) o el conductor lo entrega a un tercero (1.2.b), aunque la cuenta reciba de inmediato lo que carga. Así, algo que se pierde en el camino se nota.
 
 ##### Reglas comunes a la carga
 
@@ -154,11 +154,12 @@ Puede tratarse de residuos programados o no programados en todos los casos.
 **Punto de vista de quien genera.** La Generación **es** el origen del residuo, así que siempre lo crea. No hay solicitud previa: la cuenta declara un residuo que ya está físicamente en su instalación.
 
 - **Se registra en un solo paso**, en el WebApp (Operaciones → Generación) y en la App: instalación, tipo de residuo, cantidades, fecha de generación, fotos, adjuntos y observaciones.
-- **Instalación:** propia, con capacidad de **acopio**.
+- **Instalación:** propia, con la capacidad **Genera**.
 - **Dueño:** la propia cuenta.
 - **Firma:** ninguna; no hay contraparte que entregue o reciba.
 - Ese residuo se puede pedir después en una solicitud a un proveedor: la solicitud **reserva** una cantidad y el inventario no baja hasta la entrega. Cómo se elige el tipo: [Catálogos](catalogos.md#cómo-crece-el-catálogo).
 - Una generación hecha por error se anula solo mientras el residuo no esté en una solicitud abierta y no se haya entregado. Después de entregarlo, la corrección es la devolución o el ajuste de la entrega.
+- **Paca de un punto generador:** en el acopio se lee el QR de la sede y se pesa la paca por material. Cada material se registra como Generación **de esa sede** y pasa en el mismo paso a [Acopio](#_13-acopio) en el centro de acopio: o quedan las dos cosas o ninguna. No hace falta tener la sede asignada; el acopio sí. Ver [QR de sedes y pacas](etiquetas.md).
 
 El caso más cercano es 2.2 (Recepción crea el residuo porque no existe), pero 2.2 es la planta **recibiendo** de un tercero; aquí es **quien genera declarando su propio residuo**.
 
@@ -201,7 +202,7 @@ Juntar varios residuos compatibles en uno (por ejemplo, aceites antes de re-refi
 - **En un solo paso:** se eligen **dos o más** residuos, el tipo del resultado, sus cantidades y la instalación de destino. Hace falta el permiso de **consolidar**.
 - **Residuo:** los de origen quedan en cero; el resultante es nuevo.
 - **Dueño del resultado:** *por definir.* Hoy, si se consolidan residuos de dueños distintos, el resultado queda a nombre del dueño del primero que se eligió.
-- **Con pacas (con etiqueta):** solo se juntan pacas del **mismo material, del mismo dueño y del mismo depósito**, con saldo; una selección que mezcla pacas con residuos sin etiqueta se rechaza. Las cifras del resultado empiezan siendo la **suma** de las pacas y se pueden bajar: la diferencia queda como **merma** en el historial. Las etiquetas de las pacas pasan a *consumidas* y el resultado conserva el enlace a cada una. Se puede hacer en la App leyendo las etiquetas, o en el WebApp filtrando por depósito y material. Ver [Etiquetas y pacas](etiquetas.md).
+- **Con residuos de puntos generadores:** si alguno de los elegidos vino de una sede con QR, todos deben ser del **mismo material**, del **mismo dueño** y estar en el **mismo acopio**, y el resultado es de ese material. Las cifras empiezan siendo la **suma** y se pueden bajar: la diferencia queda como **merma** en el historial. El resultado conserva el **origen por punto**: cuánto aportó cada sede. Se hace en la App o en el WebApp. Ver [QR de sedes y pacas](etiquetas.md#_3-agrupar-por-material).
 
 ### 11. Refinación
 
@@ -227,6 +228,7 @@ Guardar temporalmente un residuo en un sitio; se volverá a mover.
 
 - **En un solo paso:** se elige el residuo, la cantidad y una instalación propia con capacidad de **acopio** como destino.
 - **Dueño:** no cambia.
+- Las pacas de un [punto generador](etiquetas.md) llegan al acopio sin este paso aparte: queda hecho al registrarlas.
 
 ### 14. Ajuste
 

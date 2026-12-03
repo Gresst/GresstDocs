@@ -93,7 +93,7 @@ Aquí está lo que tu cuenta tiene.
 
 La fecha nunca puede ser futura.
 
-**Etiquetas** (en esta misma sección) genera lotes de etiquetas con código QR para pacas, las imprime en hoja carta o térmica, las reimprime, las anula y concilia lo que pasó con cada paca. Las pacas se registran y se leen desde la [App](guia_app.md#leer-una-etiqueta); el recorrido completo está en [Etiquetas y pacas](etiquetas.md).
+**QR de sedes** (en esta misma sección) muestra el código de cada sede que genera, para crearlo o reemplazarlo. Las pacas se registran leyéndolo desde la [App](guia_app.md#leer-el-qr-de-una-sede). En **Residuos** y en la consolidación ves el **origen por punto** de cada residuo. El recorrido completo está en [QR de sedes y pacas](etiquetas.md).
 
 ---
 
@@ -213,6 +213,8 @@ Ver [Certificados y documentos](certificados.md).
 - **Tableros:** el tablero operativo y ambiental, con solicitudes activas, toneladas gestionadas y tasa de aprovechamiento.
 - **Reportes:** en **Reportes → Trazabilidad** ves la historia de cada residuo y, si pasó por cuentas conectadas, su **recorrido entre empresas** ([Trazabilidad](trazabilidad.md)).
 
+  En **Reportes → Por punto** ves, por periodo, lo que cada [punto generador](etiquetas.md#_6-totales-por-punto) registró y lo que de ello salió de la cuenta.
+
   ![Trazabilidad de un residuo: acción, documento, persona, fecha y cantidades de cada evento](img/webapp-trazabilidad.png)
 
   ![Tablero operativo y ambiental con solicitudes activas, toneladas gestionadas y tasa de aprovechamiento](img/webapp-tableros.png)
@@ -252,7 +254,7 @@ Catálogos con búsqueda, grilla y alta/edición.
 
 ## Administración
 
-Solo para el propietario de la cuenta: **Cuenta** (datos y licencias), **Propietario**, **Usuarios** (a cada uno puedes asignarle las **sedes** en las que trabaja), **Roles** (permisos de cada rol), **Parámetros** (entre ellos el **umbral de antigüedad** de los residuos, en días), **Operaciones** (qué operaciones tiene habilitadas la cuenta y cómo se configura cada una: ciclo de vida, solicitudes y cierres) e **Integraciones** (correo, SIESA).
+Solo para el propietario de la cuenta: **Cuenta** (datos y licencias), **Propietario**, **Usuarios** (a cada uno puedes asignarle las **sedes** en las que trabaja), **Roles** (permisos de cada rol), **Parámetros** (entre ellos el **umbral de antigüedad** de los residuos, en días, y **Compartir la dirección de los puntos generadores**), **Operaciones** (qué operaciones tiene habilitadas la cuenta y cómo se configura cada una: ciclo de vida, solicitudes y cierres) e **Integraciones** (correo, SIESA).
 
 ![Usuarios de la cuenta, activos e inactivos](img/webapp-usuarios.png)
 

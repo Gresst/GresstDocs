@@ -1,6 +1,6 @@
-# Etiquetas y pacas
+# QR de sedes y pacas
 
-Una **etiqueta** es un código con QR que pegas en una paca **antes** de pesarla y clasificarla. Con ella sabes, en cualquier momento, qué paca es y dónde está: desde que se arma en una sede, pasando por el camión y el acopio, hasta el pedido de disposición. Si una paca se perdió o se quedó quieta, la conciliación te lo muestra.
+Una cuenta con muchas sedes pequeñas puede saber **cuánto generó cada una** sin que nadie en la sede tenga que registrarlo. Cada sede que genera tiene un **código con QR**; su personal lo pega en las pacas que embala. En el centro de acopio se lee el código, se pesa la paca por material y cada kilo queda a nombre de la sede de donde vino, hasta su disposición.
 
 ---
 
@@ -8,128 +8,104 @@ Una **etiqueta** es un código con QR que pegas en una paca **antes** de pesarla
 
 | Palabra | Qué significa |
 |---------|---------------|
-| **Etiqueta** | Un código único, impreso con su QR, que reservas para un depósito. No es un residuo: no cuenta en tu inventario hasta que alguien la registra |
-| **Lote de etiquetas** | Las etiquetas que pides de una vez para un depósito, con quién las pidió y cuándo |
-| **Paca** | El residuo que nace al registrar una etiqueta. Es de **un solo material** y se reconoce por el código de su etiqueta |
-| **Agrupado** | El residuo que resulta de juntar varias pacas del mismo material |
+| **Punto generador** | Una sede tuya con la capacidad **Genera** ([Catálogos](catalogos.md#capacidades)) donde se arman pacas |
+| **QR de la sede** | El código que identifica a la sede. Todas sus pacas llevan **el mismo** |
+| **Acopio** | Una sede tuya con la capacidad **Acopio**, donde se leen, pesan y agrupan las pacas |
+| **Paca** | El bulto que llega con el QR de su sede. Lo que queda en el inventario son sus **materiales** |
+| **Agrupado** | El residuo que resulta de juntar residuos de un mismo material |
+| **Origen por punto** | Los kilos que aportó cada punto a un residuo, a un agrupado, a lo que pides o a lo que certifican |
 
-El código tiene 9 caracteres y se escribe como `XXXX-XXXXX`. No lleva letras que se confundan entre sí, y un código de otra cuenta se ve exactamente igual que uno que no existe: **«no reconocida»**.
+El código tiene 9 caracteres y se escribe como `XXXX-XXXXX`. No usa letras que se confundan entre sí.
 
-### Estados de una etiqueta
-
-| Estado | Cuándo |
-|--------|--------|
-| **Generada** | La pediste y todavía no se imprimió |
-| **Impresa** | Ya se hizo el PDF de su lote |
-| **Asignada** | Alguien registró su paca, y la paca todavía tiene saldo |
-| **Consumida** | La paca ya no tiene saldo: se agrupó, salió o se vació |
-| **Anulada** | Alguien la anuló antes de registrarla (dañada, perdida, sobrante). No se puede volver a usar |
-
-Un código **nunca se reutiliza**, ni después de anularse ni después de consumirse.
+El QR no identifica una paca en particular: sabes de qué punto viene cada kilo, no cuál paca es. Gresst tampoco puede saber si una misma paca se leyó dos veces.
 
 ---
 
-## El recorrido de una paca
+## El recorrido
 
-1. **Generar e imprimir** las etiquetas (WebApp).
-2. **Pegarlas** en las pacas y **registrar** cada una leyéndola (App).
-3. **Cargarla** al camión leyendo su etiqueta (App, conductor).
-4. **Recibirla** en el acopio leyendo su etiqueta (App, planta).
-5. **Agruparla** con otras del mismo material (App o WebApp).
-6. **Pedir su disposición** en una solicitud enviada (WebApp).
-7. **Conciliar**: ver dónde está cada etiqueta (WebApp).
+1. **Crear el código** de cada sede que genera (WebApp).
+2. **Pegarlo** en las pacas, en la sede. Allí nadie usa Gresst.
+3. **Llevar** las pacas al acopio. Ese traslado se organiza por fuera de Gresst.
+4. **Leer el QR y pesar** cada paca por material (App, en el acopio).
+5. **Agrupar** por material (App o WebApp).
+6. **Pedir la disposición** al proveedor (WebApp).
+7. **Consultar** los totales de cada punto (WebApp).
 
 ---
 
-## 1. Generar e imprimir etiquetas
+## 1. El QR de cada sede
 
-En el WebApp, **Residuos → Etiquetas**. Elige el **depósito** y la **cantidad** (de 1 a 500) y toca **Generar etiquetas**. Quedan en un **lote** con su autor y fecha.
+En el WebApp, **Residuos → QR de sedes**, ves las sedes que generan, con su código y desde cuándo lo tienen. Con **Crear código** la sede recibe el suyo. El mismo código aparece en la ficha de la sede.
 
-Para imprimirlas, en el lote elige el formato:
+- Una sede tiene **un solo código activo**. A una sede sin **Genera** no se le crea código: actívalo primero.
+- Si el código se perdió, se copió o se dañó, usa **Reemplazar** y escribe el **motivo**. El código queda anulado para siempre y la sede recibe uno nuevo. Hay que cambiar los stickers.
 
-| Formato | Para |
-|---------|------|
-| **Hoja carta (10 por hoja)** | Hojas de etiquetas adhesivas, 2 × 5 |
-| **Térmica (100 × 50 mm)** | Impresora de rollo, una etiqueta por página |
+El QR contiene únicamente los 9 caracteres del código. Gresst todavía **no imprime los stickers**: puedes producirlos con tu herramienta de impresión a partir del código, y en la App el código también se puede escribir.
 
-El PDF no se hace al instante: Gresst te avisa en la **campana** cuando está listo, con el enlace para descargarlo, o con el motivo si falló. Cada etiqueta trae el QR, el código legible, el depósito, tu cuenta y la fecha del lote. Al quedar listo, las etiquetas **Generadas** del lote pasan a **Impresas**.
+## 2. Leer y registrar las pacas
 
-- **Reimprimir:** vuelve a imprimir el lote, o pega solo los códigos que quieras. Siempre salen **los mismos códigos**: no se crean nuevos y el estado no cambia.
-- **Anular:** con el botón **Anular etiqueta** pones el código y el motivo. Solo se anula una etiqueta **sin paca**. Si la paca ya está registrada y está mal, se corrige con un **Ajuste**.
+En la App, **Leer QR de la sede** (en Inicio y en Registrar) abre la cámara. Si el sticker está dañado o no hay permiso de cámara, escribe el código.
 
-## 2. Leer y registrar una paca
+1. Gresst muestra **de qué sede** es.
+2. Las pacas se reciben en tu **acopio**: la sede que tienes elegida si es de acopio; si no, la App te pide elegir una.
+3. Por cada paca eliges sus **materiales** (hasta 20) y anotas el **peso** de cada uno. Las unidades son 1 si no escribes otra cosa; el volumen, las fotos y las notas son opcionales.
+4. La **fecha de generación** es el día de la lectura. Puedes ponerla hasta 30 días antes, nunca en el futuro.
+5. **Guardar paca** y sigue con la siguiente de la misma sede.
+6. Al **Terminar** ves el resumen: cuántas pacas, los kilos por material y el total del punto.
 
-En la App, **Leer etiqueta** (en Inicio y en Registrar) abre la cámara. Apunta al QR; si está dañado o no tienes permiso de cámara, escribe el código.
+Cada material queda registrado como [generación](casos_entrada_salida_residuos.md#_4-generación) de la sede y pasa en el mismo paso al acopio. Si algo falla, no queda registrado ninguno de los materiales de esa paca.
 
-| La etiqueta es… | Qué pasa |
-|-----------------|----------|
-| **Nueva** (generada o impresa) | Eliges qué es la paca, confirmas el peso sugerido y la agregas a la tanda. Al **Confirmar** se registra **una paca por etiqueta**, de **1 unidad** |
-| **Una paca ya registrada** | Se abre la **paca**: material, cifras, **dónde está ahora** y, si se agrupó, en qué residuo; si salió, en qué solicitud |
-| **Anulada** | Dice que está anulada y el motivo |
-| **De otra cuenta o inexistente** | «No reconocemos esa etiqueta» |
+No necesitas tener asignada la sede del QR: el código demuestra la procedencia. El acopio sí tiene que ser una de tus sedes.
 
-La paca se registra en el depósito de la etiqueta cuando generas ahí. Si no, queda en tu sede: la etiqueta conserva su depósito de origen para la conciliación.
+### Si el código no sirve
 
-**Cada etiqueta es un registro aparte.** Si una sale rechazada (por ejemplo, porque ya estaba registrada) las demás de la tanda sí quedan. En **Capturas no aceptadas** verás la rechazada con el motivo y, si es porque ya tenía paca, el botón **Ver paca**.
+| El código… | Qué pasa |
+|------------|----------|
+| **No existe o es de otra cuenta** | «No reconocemos ese código». Revisa que sea el QR de una sede |
+| **Está anulado** | La App lo dice y no registra nada. Pide el QR vigente de la sede |
+| **Es del mismo acopio** donde estás recibiendo | Elige otro acopio o lee otro QR |
 
-**Sin señal** puedes registrar igual: la etiqueta queda **por enviar** en ese teléfono y se envía sola al volver la conexión. Gresst no deja que leas dos veces una etiqueta que ya está por enviar, y un código mal escrito se detecta en el teléfono. La lectura de una etiqueta que ya tiene paca sí necesita conexión.
+### Sin señal
 
-## 3. Cargar la paca al camión
+Puedes registrar igual. La App guarda la lista de sedes con QR de tu cuenta para mostrar el nombre; si el código está bien escrito pero no está en la lista, lo ves como **Sede por confirmar**. Las pacas quedan **por enviar** y salen solas al volver la conexión, conservando el día en que leíste el código. Envíalas antes de 30 días. Un reintento nunca duplica una paca.
 
-En una parada de **carga de un depósito propio**, además de **Agregar residuo** hay **Leer paca**. Lee la etiqueta: si la paca está en ese depósito, se agrega a la parada como carga **de ese mismo residuo** (no nace otro), con sus cifras actuales, que puedes bajar. Eliges a dónde va y confirmas.
+Si al enviar Gresst no acepta una, la encuentras en [Capturas no aceptadas](guia_app.md#capturas-no-aceptadas) con el motivo.
 
-Si la paca **no está en ese depósito**, la App no la agrega y te dice dónde está: en otro depósito, a bordo de un vehículo, ya agrupada o ya entregada.
-
-La paca queda **a bordo** del vehículo hasta que se entrega. Cargarla **no** la recibe, aunque tu cuenta reciba de inmediato lo que se carga.
-
-## 4. Recibirla en el acopio
-
-Cuando la ruta llega a un depósito propio, la entrega la cierra la **Recepción** de planta. En la recepción de la App, **Leer paca** busca la línea con ese código y abre el formulario para recibirla. Funciona **sin conexión**, con los datos que ya cargó la pantalla.
-
-Si la paca **no viene en esa entrega**, la App lo dice y no recibe nada. Y si la operación o el cliente todavía no están iniciados, o ya están cerrados, también lo dice: **Leer paca** no abre nada por su cuenta.
-
-## 5. Agrupar pacas
-
-Agrupar junta varias pacas del **mismo material**, del **mismo depósito** y con saldo, en un solo residuo. Una consolidación con pacas **no se mezcla** con residuos sin etiqueta.
+## 3. Agrupar por material
 
 | Dónde | Cómo |
 |-------|------|
-| **App** | **Más → Planta → Agrupar pacas**. Lees las etiquetas una a una; la App rechaza la que no cumple y dice por qué (otro depósito, otro material, ya en el grupo, ya en un grupo por enviar…). Hacen falta al menos dos |
-| **WebApp** | **Operaciones → Transformar → Consolidación**. Eliges el depósito, filtras por material y marcas las pacas, o escribes o escaneas su código en el campo de etiqueta |
+| **App** | **Más → Planta → Agrupar residuos**. Eliges el acopio, el material y al menos dos residuos |
+| **WebApp** | **Operaciones → Transformar → Consolidación**. Filtras por depósito y material y marcas los residuos |
 
-- **La suma:** las cifras del agrupado empiezan siendo la **suma** de las pacas. Puedes bajarlas, pero no subirlas. La diferencia queda registrada como **merma** del agrupado, y la ves debajo de cada cifra.
-- Las pacas quedan en **cero** y sus etiquetas pasan a **Consumidas**.
-- El agrupado conserva el enlace a cada paca: su código, su depósito de origen y sus cifras. Desde una paca consumida llegas al agrupado.
-- En el inventario, el agrupado se ve con su material y **cuántas pacas lo forman**.
+- Cuando entre lo elegido hay algo que vino de un punto con QR, todos tienen que ser del **mismo material**, del **mismo dueño** y estar en el **mismo acopio**, y el resultado es de ese material.
+- Se pueden juntar con residuos del acopio que no vinieron con QR, si cumplen lo mismo. Aportan con la sede donde se generaron.
+- Las cifras empiezan siendo la **suma**. Puedes bajarlas; la diferencia queda como **merma** en el historial.
+- Los residuos de origen quedan en cero. El agrupado conserva cuánto aportó cada punto, también si más adelante lo juntas con otro agrupado.
 
-Para agrupar necesitas el permiso de **consolidar**.
+## 4. Ver el origen por punto
 
-## 6. Pedir la disposición
+Un residuo, una paca registrada o un agrupado muestra su **Origen por punto**: en el WebApp, en **Residuos** y en la consolidación; en la App, en los residuos de **Lo que tengo** y al agrupar.
 
-Un agrupado con saldo se pide como cualquier otro residuo: al crear una **solicitud enviada**, lo eliges como origen del ítem y la cantidad queda **reservada**. En la lista de residuos para la solicitud, una paca se muestra con su **código** y un agrupado con su **material, las pacas que lo forman y su depósito**, no con un número interno. Más sobre pedir: [Solicitudes](solicitudes.md).
+- Cada punto aparece con sus kilos, y la suma es el peso del residuo. La merma se reparte en proporción.
+- La marca **Estimado** indica un reparto en proporción: por una merma o porque solo salió o queda una parte.
+- **Sin origen registrado** es la parte de la que Gresst no sabe la procedencia.
 
-## 7. Conciliación
+## 5. Pedir la disposición
 
-En el WebApp, **Residuos → Etiquetas → Conciliación** cruza las etiquetas de un depósito con lo que pasó con su paca. Cada etiqueta muestra su estado y **dónde está**:
+El agrupado se pide como cualquier otro residuo, en una [solicitud](solicitudes.md#el-origen-por-punto) a tu proveedor, con origen en el acopio. Cada ítem muestra su origen por punto. Si pides solo una parte, se reparte en proporción y queda **Estimado**.
 
-| Dónde está | Qué ves |
-|------------|---------|
-| En el depósito | El nombre del depósito |
-| A bordo | Que va en un vehículo |
-| Agrupada | El residuo en que se agrupó |
-| Entregada | La solicitud en que salió |
+El origen queda **fijo al enviar** la solicitud.
 
-Puedes filtrar por **lote, estado, alerta y fechas del lote**, y **exportar** la lista a CSV. Arriba ves los totales del depósito, que siempre cuadran: *generadas = sin registrar + asignadas + consumidas + anuladas*.
+### Qué ve tu proveedor
 
-### Alertas
+Un proveedor conectado ve en cada ítem el **nombre y el municipio** de tus sedes, con sus kilos. La **dirección** la ve solo si activas **Compartir la dirección de los puntos generadores**, en **Administración → Parámetros** (apagada al inicio; se aplica a lo que envíes de ahí en adelante). Lo que venga de sedes de otras empresas aparece sumado como **otro origen**, sin nombre.
 
-| Alerta | Cuándo |
-|--------|--------|
-| **Impresa sin registrar** | Más de **7 días** impresa y todavía sin paca |
-| **A bordo con la ruta cerrada** | La paca va en un vehículo y la ruta que la cargó ya terminó, se canceló o se rechazó |
-| **Recibida sin agrupar** | Más de **30 días** recibida en un depósito y sin agruparse. Una paca que sigue donde se registró no genera esta alerta |
+El [certificado](certificados.md#anexo-por-punto-generador) puede traer esos mismos kilos en un anexo por punto.
 
-Cada alerta tiene su contador: tócalo para filtrar la lista por ella. Una etiqueta tiene a lo sumo una alerta.
+## 6. Totales por punto
+
+En el WebApp, **Indicadores → Reportes → Por punto**: eliges el periodo y, si quieres, un punto. Por cada punto y material ves lo **registrado** y lo **despachado** (lo que salió de tu cuenta). Lo estimado se indica aparte. Desde cada registro llegas a su [historia](trazabilidad.md): en qué se agrupó, en qué salió y con qué certificado.
 
 ---
 
@@ -137,20 +113,15 @@ Cada alerta tiene su contador: tócalo para filtrar la lista por ella. Una etiqu
 
 | Para… | Necesitas poder… |
 |-------|------------------|
-| Generar, imprimir, reimprimir y anular etiquetas | **Administrar los residuos del inventario** |
-| Registrar una paca | **Registrar generación** |
-| Cargar pacas al camión | **Ejecutar recolección** |
-| Recibir pacas en el acopio | **Ejecutar recepción** |
-| Agrupar pacas | **Consolidar** |
+| Ver los códigos de las sedes | **Ver el inventario de residuos** |
+| Crear y reemplazar códigos | **Administrar los residuos del inventario** |
+| Leer un QR y registrar pacas | **Registrar generación**, y tener asignado el acopio |
+| Agrupar | **Consolidar** |
 | Pedir la disposición | **Administrar solicitudes enviadas** |
-| Ver las etiquetas y la conciliación | **Ver el inventario de residuos** |
-
-Leer una etiqueta (para ver la paca) lo puede hacer quien tenga cualquiera de estos permisos.
+| Ver los totales por punto | **Ver la trazabilidad** |
 
 ## Cosas que conviene saber
 
-- Una etiqueta tiene **una sola paca**, y una paca es de **un solo material**. Para mezclar materiales, se separa primero.
-- Una paca nace **al registrar la etiqueta**; no se arma a partir de material ya recibido.
-- Las etiquetas son de **tu cuenta**: otra cuenta no puede leerlas ni registrarlas.
-- La **etiqueta de un agrupado** no existe: el agrupado se reconoce por su material, sus pacas y su depósito.
+- El código es de **tu cuenta**: otra cuenta no puede leerlo ni registrar con él.
+- El agrupado no tiene un código propio: se reconoce por su material, su acopio y su origen.
 - Las cifras usan siempre las mismas unidades: **unidades, kilogramos y metros cúbicos**.

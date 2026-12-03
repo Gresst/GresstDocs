@@ -74,6 +74,16 @@ Tienes **3 días hábiles** (lunes a viernes). Si no respondes, la solicitud **s
 
 Aprobar y rechazar requiere el permiso de gestionar solicitudes a proveedores; ver la lista, el de consultarlas.
 
+### El origen por punto de lo que pides
+
+Si lo que pides viene de [pacas de tus sedes](etiquetas.md), tu proveedor ve en cada ítem y en su entrega los kilos por punto:
+
+- De cada sede tuya, el **nombre y el municipio**.
+- La **dirección**, solo si activas **Compartir la dirección de los puntos generadores** en **Administración → Parámetros**. Está apagada al inicio y se aplica a lo que envíes desde que la cambias.
+- Lo que venga de sedes de otras empresas, sumado como **otro origen**, sin nombre.
+
+No ve otros datos de tus sedes. Tú sigues viendo el detalle completo.
+
 ### Cuando tu solicitud se cierra
 
 En **Solicitudes a proveedores** ves si una solicitud se cerró, **por qué** y la **fecha**:

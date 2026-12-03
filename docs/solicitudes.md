@@ -33,7 +33,7 @@ La cuenta solo ve los tipos de las operaciones que tiene habilitadas.
 
 Cada ítem usa un tipo de **tu catálogo**.
 
-- Si el tipo **lleva inventario**, el ítem señala un residuo que tienes con saldo en una de tus instalaciones (uno que registraste en Generación, una paca o un agrupado) y **reserva** una cantidad. Una paca se muestra con su código y un agrupado con su material, sus pacas y su depósito ([Etiquetas y pacas](etiquetas.md)). El inventario no baja al pedir: baja al entregar. La suma reservada en solicitudes abiertas no supera lo disponible, así que el mismo residuo no se pide dos veces.
+- Si el tipo **lleva inventario**, el ítem señala un residuo que tienes con saldo en una de tus instalaciones (uno que registraste en Generación o un agrupado) y **reserva** una cantidad. El residuo se muestra con su material y su sede. El inventario no baja al pedir: baja al entregar. La suma reservada en solicitudes abiertas no supera lo disponible, así que el mismo residuo no se pide dos veces.
 - Si no lleva inventario, el ítem solo lleva una cantidad estimada. Nada se descuenta; las cifras del certificado quedan como referencia.
 
 Al pedir indicas a qué tipo del proveedor corresponde el tuyo, si esa correspondencia aún no está confirmada. Si tomaste el tipo del catálogo del proveedor, nace confirmada: es el tipo de él. Él confirma o corrige la que propones. Sin un tipo equivalente de él, esa línea no se puede enviar; el formulario lo dice y ofrece **avisarle** por correo con los datos del tipo.
@@ -41,6 +41,10 @@ Al pedir indicas a qué tipo del proveedor corresponde el tuyo, si esa correspon
 La solicitud le llega en **sus** términos: su tipo y su registro de tu sede. Tú sigues viendo tus nombres. Él ve los suyos y el tuyo como referencia: *Aceites minerales usados · Cliente: Aceite usado – Planta norte*. Esa referencia queda fija en la solicitud y en cada documento. Renombrar el tipo o la sede cambia los documentos nuevos y no la correspondencia.
 
 Cancelar la solicitud libera lo reservado.
+
+### El origen por punto
+
+Cuando el residuo que pides viene de [pacas de tus sedes](etiquetas.md), el ítem muestra su **Origen por punto**: nombre, municipio, dirección y kilos de cada una. Si pides todo el saldo, es el origen del residuo; si pides una parte, se reparte en proporción y queda **Estimado**. Queda fijo al enviar. Lo que ve tu proveedor está en [Trabajar conectados](guia_conexiones.md#el-origen-por-punto-de-lo-que-pides).
 
 ### Cantidades
 

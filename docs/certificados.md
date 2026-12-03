@@ -46,6 +46,15 @@ El certificado lleva los tipos del proveedor, los códigos, las cantidades **rec
 
 La pestaña muestra, por tipo: emitidos, anulados, publicados, clientes y residuos certificados.
 
+## Anexo por punto generador
+
+Cuando certificas lo que te envió un cliente conectado y esos residuos traen [origen por punto](etiquetas.md#_4-ver-el-origen-por-punto), el certificado de disposición puede llevar un **anexo** con los kilos por punto y material. El total del anexo cuadra con el del certificado.
+
+- Los puntos se muestran como los ve quien certifica: las sedes propias del cliente por nombre y municipio (y la dirección, si el cliente la comparte); lo demás, como **Otro origen**.
+- **Estimado** marca lo repartido en proporción, o un peso certificado distinto del enviado.
+- Lo que no trae origen aparece como **Sin origen registrado**.
+- No hay anexo si el certificado reúne residuos de **más de un cliente**, si el residuo ya se transformó en otro después de recibirlo, o para proveedores **sin cuenta** en Gresst.
+
 ## Verificación
 
 Cada PDF lleva un **código QR**. Al escanearlo, cualquiera puede comprobar en Gresst que el certificado es auténtico, sin iniciar sesión.

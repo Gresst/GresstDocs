@@ -4,7 +4,7 @@
   * [Empresas e identidad](identidad.md)
   * [Instalaciones, vehículos y catálogos](catalogos.md)
   * [Residuos y clasificación](residuos.md)
-  * [Etiquetas y pacas](etiquetas.md)
+  * [QR de sedes y pacas](etiquetas.md)
 * Operación
   * [Operaciones y cambios del residuo](operaciones.md)
   * [Casos por operación](casos_entrada_salida_residuos.md)
