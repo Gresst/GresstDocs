@@ -57,7 +57,7 @@ Se agrupan por fase. En el WebApp se agrupan por **verbo** en la sección **Oper
 | **Disposición** | Eliminación definitiva en un sitio autorizado. | Deja de existir operativamente. | WebApp · App |
 | **Confinamiento** | Encierro permanente de lo que no se puede tratar ni disponer (relleno de seguridad, celda). | Queda confinado; no se volverá a mover. | WebApp |
 
-Con **"App"** se indica que el conductor o el personal de planta también la capturan en el teléfono ([Guía App](guia_app.md)): Transporte y Recolección desde *Inicio* (lo programado para hoy) y *Más → Operaciones*; Recepción, Transferencia, Disposición, Tratamiento y Procesamiento (clasificación) en *Más → Planta*; Generación en la pestaña *Registrar*.
+Con **"App"** se indica que el conductor o el personal de planta también la capturan en el teléfono ([Guía App](guia_app.md)): Transporte y Recolección desde *Inicio* (lo programado para hoy) y *Operaciones*; Recepción, Transferencia, Disposición, Tratamiento y Procesamiento (clasificación) en *Operaciones*; Generación en *Nuevo → Registrar generación*.
 
 ### Cómo se agrupan en el WebApp
 

@@ -10,19 +10,21 @@ La pantalla de inicio de sesión pide **correo** y **contraseña**. Si olvidaste
 
 ## Pestañas
 
-Al abrir la app con sesión iniciada, verás abajo estas pestañas. Nadie te pregunta un rol: salen de lo que tu cuenta y tu usuario pueden hacer.
+Al abrir la app con sesión iniciada, verás abajo estas pestañas, con los mismos nombres que las secciones del [WebApp](guia_webapp.md). Nadie te pregunta un rol: salen de lo que tu cuenta y tu usuario pueden hacer.
 
-- **Inicio** — lo que te toca hoy y tu sede.
-- **Lo que tengo** — lo que hay en tu sede y en tu vehículo.
-- **Registrar** (al centro) — anotar lo que se generó. Solo aparece si puedes registrar generación en alguna sede.
-- **Actividad** — lo que registraste y si ya se envió.
-- **Más** — tu cuenta, operaciones, catálogos y ayuda.
+- **Inicio** — lo que te toca hoy, tu sede y tu vehículo.
+- **Residuos** — lo que hay en tu sede y en tu vehículo. La ves si consultas el inventario de alguna sede o tienes un vehículo.
+- **Nuevo** (al centro) — crear algo: leer un QR, registrar generación, registrar una recepción o planear en planta. Aparece solo si puedes crear algo.
+- **Operaciones** — las operaciones abiertas y cerradas, de ruta y de planta. La ves si tienes rutas o planta.
+- **Más** — tu cuenta, terceros, configuración y ayuda.
 
 La App muestra solo lo que tu rol permite: un **Conductor** ve sus rutas y lo que lleva en el vehículo, quien tiene **Generación** registra en su sede, y el **Operario** ejecuta cualquier operación menos Ajuste; planear, reabrir una ruta o una recepción y cancelar aparecen solo si tu rol lo permite ([qué permite cada rol](guia_webapp.md#qué-permite-cada-rol)). Si algo que capturaste sin conexión se rechaza por permisos, queda como **no aceptado** con el motivo (ver más abajo).
 
-### Selector de sede
+### Encabezado: sede y Actividad
 
-Si tienes varias sedes asignadas, eliges la sede en el encabezado al registrar o consultar. Con una sola sede, viene fija y no hay selector.
+Si tienes varias sedes asignadas, eliges la sede en el encabezado. Con una sola sede, viene fija y no hay selector.
+
+A la derecha está **Actividad**, con el número de cosas que esperan por ti: capturas por enviar y capturas no aceptadas (ver [Actividad](#actividad)). Dentro de cualquier pantalla, el encabezado muestra además cómo volver.
 
 ---
 
@@ -30,25 +32,36 @@ Si tienes varias sedes asignadas, eliges la sede en el encabezado al registrar o
 
 Inicio se arma con bloques, en este orden y solo los que te aplican:
 
-1. **Programado para hoy:** tus operaciones de hoy y las atrasadas que siguen abiertas, de cualquier tipo (ruta, recepción, planta). Primero las que están en curso y las atrasadas; cada una muestra su estado y te lleva a su flujo de trabajo. Si solo tienes una, por ejemplo tu ruta, aparece desplegada con su avance y su siguiente paso. Quien supervisa puede alternar entre **Mío** y **Todo**; los demás ven lo suyo. Si no hay nada, el bloque no aparece.
-2. **Tu sede:** botones para **Registrar** y **Leer QR de la sede** (este último lo ve quien puede registrar generación y tiene un acopio), y un resumen de **lo que tienes aquí** (total aproximado, lo más antiguo y si pasó el umbral de días de la cuenta), con **Ver todo**.
+1. **Programado para hoy:** tus operaciones de hoy y las atrasadas que siguen abiertas, de cualquier tipo (ruta, recepción, planta). Primero las que están en curso y las atrasadas; cada una muestra su estado y te lleva a su flujo de trabajo. Si solo tienes una, por ejemplo tu ruta, aparece desplegada con su avance y su siguiente paso. Quien supervisa puede alternar entre **Mío** y **Todo**; los demás ven lo suyo. **Ver todas** abre [Operaciones](#operaciones). Si no hay nada, el bloque no aparece.
+2. **Tu sede:** un resumen de **lo que tienes aquí** (total aproximado, lo más antiguo y si pasó el umbral de días de la cuenta), con **Ver todo**, que abre [Residuos](#residuos).
 3. **En el vehículo:** cuántos residuos llevas cargados, con **Ver la carga**, y un aviso de los vehículos con **SOAT o tecnomecánica** vencidos, por vencer o sin registrar (hasta tres, y **Y N vehículos más**). Solo si tienes un vehículo; si todo está en orden o no hay señal, el aviso no aparece.
 
 Si todavía no tienes rutas, sede ni vehículo asignados, Inicio te lo dice: se llena con lo que te asignen.
 
-Desde una operación del día navegas hacia el detalle de tu trabajo:
+Desde una operación de ruta navegas hacia el detalle de tu trabajo:
 
 ```
-Inicio → Operación → Paradas → Residuos de la parada → Confirmar/Rechazar residuo
+Inicio u Operaciones → Operación → Paradas → Residuos de la parada → Confirmar/Rechazar residuo
 ```
 
-La lista simple de tus rutas también está en **Más → Operaciones**.
+---
+
+## Nuevo
+
+El botón del centro reúne lo que puedes crear, según tus permisos:
+
+- **Leer QR** de una sede, para registrar pacas en un acopio.
+- **Registrar generación**.
+- **Registrar recepción** de lo que llega sin programar, si tu cuenta lo permite.
+- Planear **Tratamiento**, **Clasificación**, **Transferencia** o **Disposición** en planta.
+
+Si solo puedes hacer una de estas cosas, el botón lleva su nombre y la abre directamente. Si puedes varias, dice **Nuevo** y las ofrece en una lista. La pantalla se abre sobre donde estabas, y al volver regresas al mismo lugar.
 
 ---
 
 ## Registrar residuos
 
-La pestaña **Registrar** sirve para anotar lo que se generó sin escribir casi nada.
+**Nuevo → Registrar generación** sirve para anotar lo que se generó sin escribir casi nada.
 
 1. **Sede y fecha** vienen puestas: tu sede y hoy. La fecha nunca puede ser futura.
 2. **Lo que registras siempre:** hasta 6 tarjetas con los tipos de residuo de la sede: primero los que el administrador fijó y luego los que más se registraron en los últimos 90 días. Sin historial, buscas en el catálogo de la cuenta. **Otro residuo…** abre la búsqueda para cualquier tipo.
@@ -63,13 +76,13 @@ Si no hay señal, el registro se guarda en el teléfono, dice **"Sin señal: se 
 
 ### Leer el QR de una sede
 
-En el acopio, **Leer QR de la sede** (en Inicio y en Registrar) lee el código que traen las pacas. Si no hay permiso de cámara o el sticker está dañado, escribe el código de 9 caracteres. Por cada paca anotas sus materiales y pesos y tocas **Guardar paca**; al **Terminar** ves el resumen del punto. Sin señal queda **por enviar**.
+En el acopio, **Nuevo → Leer QR** (o **Leer QR de la sede** en la pantalla de registro) lee el código que traen las pacas. Si no hay permiso de cámara o el sticker está dañado, escribe el código de 9 caracteres. Por cada paca anotas sus materiales y pesos y tocas **Guardar paca**; al **Terminar** ves el resumen del punto. Sin señal queda **por enviar**.
 
-Después las juntas por material en **Más → Planta → Agrupar residuos**. Todo el recorrido está en [QR de sedes y pacas](etiquetas.md).
+Después las juntas por material en **Operaciones → Agrupar residuos**. Todo el recorrido está en [QR de sedes y pacas](etiquetas.md).
 
 ---
 
-## Lo que tengo
+## Residuos
 
 Lo que hay en tu sede y, si llevas carga, en tu vehículo. Tiene dos pestañas, **Residuos** y **Materiales**, y agrupa por tipo y antigüedad. Cada línea muestra la cantidad, lo **disponible** y lo **comprometido** en solicitudes, y las marcas **Peligroso** y **Más de N días**. Lo que registraste sin señal aparece como **por enviar**.
 
@@ -77,7 +90,7 @@ Lo que hay en tu sede y, si llevas carga, en tu vehículo. Tiene dos pestañas, 
 
 Entra a los residuos de un material en una sede y **mantén presionado** uno: queda marcado y aparece una barra abajo con cuántos marcaste, sus kilos y **Agrupar**. Con un toque marcas o desmarcas otros; al desmarcar el último, o con **Cancelar**, sales. Se marcan hasta 100 a la vez.
 
-Se agrupan dos o más residuos del **mismo material** y del **mismo dueño**, en cualquiera de tus sedes, y ninguno comprometido en una solicitud abierta. Si lo marcado no lo permite, el botón queda desactivado con el motivo. **Agrupar** abre **Agrupar residuos** con lo marcado: las cifras empiezan siendo la suma y la diferencia que dejes queda como merma. Se llega a la misma pantalla desde **Más → Planta → Agrupar residuos**.
+Se agrupan dos o más residuos del **mismo material** y del **mismo dueño**, en cualquiera de tus sedes, y ninguno comprometido en una solicitud abierta. Si lo marcado no lo permite, el botón queda desactivado con el motivo. **Agrupar** abre **Agrupar residuos** con lo marcado: las cifras empiezan siendo la suma y la diferencia que dejes queda como merma. Se llega a la misma pantalla desde **Operaciones → Agrupar residuos**.
 
 ### Entregar o disponer un residuo
 
@@ -90,19 +103,37 @@ Se hace de a un residuo. Empieza con lo **disponible** y lo puedes bajar; agrega
 
 ---
 
+## Operaciones
+
+Todas las operaciones que puedes ver, de cualquier tipo, en un solo lugar.
+
+- **Abiertas:** las atrasadas, las de hoy y las de los próximos 30 días. **Cerradas:** las completadas y canceladas de los últimos 30 días.
+- Quien supervisa puede alternar entre **Mío** y **Todo**.
+- Puedes filtrar por lo que se hace: **Recoger y transportar**, **Recibir**, **Transformar**, **Guardar** o **Dar salida**.
+- Cada tarjeta muestra el tipo, el estado, el avance y la siguiente parada. Al tocarla se abre su flujo; las que no se trabajan en el teléfono lo dicen. De las cerradas se pueden consultar las rutas y las recepciones completadas.
+- Debajo de las abiertas están las listas de cada proceso de planta que puedes usar y **Agrupar residuos** (ver [Planta](#planta)).
+
+Sin señal ves lo último que se consultó, con un aviso, más lo que hayas capturado en el teléfono. Una ruta se puede abrir sin señal si la app ya la había consultado.
+
+---
+
 ## Actividad
 
-**Lo que registraste:** tus registros de generación recientes con su estado: **Por enviar**, **Enviada** o **No aceptada**. Una registración no aceptada se toca para reenviarla o descartarla (ver [Capturas no aceptadas](#capturas-no-aceptadas)). Sin conexión, solo se muestra lo registrado en ese teléfono.
+Se abre desde el encabezado.
+
+- **Lo que registraste:** tus registros de generación recientes con su estado: **Por enviar**, **Enviada** o **No aceptada**. Una registración no aceptada se toca para reenviarla o descartarla. Sin conexión, solo se muestra lo registrado en ese teléfono.
+- **Enviar ahora:** envía lo que está por enviar, sin esperar.
+- **Capturas no aceptadas:** lleva a la lista (ver [Capturas no aceptadas](#capturas-no-aceptadas)).
 
 ---
 
 ## Más
 
-Tu perfil, las **capturas no aceptadas**, **Operaciones** (tus rutas) y **Planta** si tu cuenta la tiene ([En instalación](#en-instalación-planta)), los catálogos (instalaciones, tipos de residuo, terceros y embalajes), y la ayuda: sincronizar ahora, idioma, enviar diagnóstico a soporte y cerrar sesión.
+Tu perfil; **Red** (terceros); **Configuración** (instalaciones, tipos de residuo y embalajes); y **Ayuda**: sincronizar ahora, idioma, apariencia (claro, oscuro o la del sistema) y enviar diagnóstico a soporte. Al final, cerrar sesión.
 
 ### Lo que se hace desde la web
 
-Algunas operaciones se administran desde el [WebApp](guia_webapp.md): planear, transformar (segregar, refinar, digerir), guardar y dar salida (acopio, ajuste, donación, aprovechamiento, confinamiento), la importación de registros desde un archivo, los certificados y los indicadores. La App se concentra en registrar, consultar lo que tienes y ejecutar tu ruta o tu planta.
+Algunas cosas se hacen desde el [WebApp](guia_webapp.md): pedir recolección o recepción, planear rutas, transformar (segregar, refinar, digerir), guardar y dar salida (acopio, ajuste, donación, aprovechamiento, confinamiento), la importación de registros desde un archivo, los certificados, los indicadores y la administración. La App se concentra en registrar, consultar lo que tienes y ejecutar tu ruta o tu planta.
 
 ---
 
@@ -160,13 +191,13 @@ El mapa muestra cada parada como un pin (con color según su estado) y la ruta c
 
 ## Inventario del camión
 
-En **Lo que tengo** y en el bloque **En el vehículo** de Inicio ves lo que llevas cargado: tipo de residuo, tercero/instalación de origen y cantidades. Tiene buscador y puedes deslizar hacia abajo para actualizar ("pull to refresh").
+En **Residuos** y en el bloque **En el vehículo** de Inicio ves lo que llevas cargado: tipo de residuo, tercero/instalación de origen y cantidades. Tiene buscador y puedes deslizar hacia abajo para actualizar ("pull to refresh").
 
 ---
 
 ## Modo sin conexión
 
-Si te quedas sin señal, verás un aviso **"Sin conexión a internet"** en la parte superior. Puedes seguir confirmando o rechazando residuos y cerrando paradas con normalidad — la app no te bloquea. Cada acción sin conexión se guarda localmente con el aviso **"Guardado sin conexión. Se sincronizará cuando vuelvas a estar en línea"**, y verás un contador de envíos pendientes en el encabezado (puedes tocarlo para reintentar el envío manualmente). Al recuperar señal, la app sincroniza automáticamente lo pendiente.
+Si te quedas sin señal, verás un aviso **"Sin conexión a internet"** en la parte superior. Puedes seguir confirmando o rechazando residuos y cerrando paradas con normalidad — la app no te bloquea. Cada acción sin conexión se guarda localmente con el aviso **"Guardado sin conexión. Se sincronizará cuando vuelvas a estar en línea"**, y el número de **Actividad**, en el encabezado, cuenta lo pendiente (desde ahí puedes **Enviar ahora**). Al recuperar señal, la app sincroniza automáticamente lo pendiente.
 
 ### Capturas no aceptadas
 
@@ -175,7 +206,7 @@ A veces Gresst no acepta algo que registraste, por ejemplo porque otra persona c
 - El residuo queda marcado **No aceptada**, con el motivo. Vuelve a contar como pendiente y sale del inventario del camión hasta que lo resuelvas.
 - Las tarjetas de la parada y de la operación indican cuántas capturas no se aceptaron.
 - Al terminar de sincronizar aparece un aviso arriba, **"N capturas no aceptadas · Ver"**.
-- En el menú de tu cuenta, **Capturas no aceptadas** muestra cada una con su motivo y lo que capturaste. Puedes **Reenviarla** (por ejemplo, después de que reabran la parada) o **Descartarla**.
+- En **Actividad**, **Capturas no aceptadas** muestra cada una con su motivo y lo que capturaste. Puedes **Reenviarla** (por ejemplo, después de que reabran la parada) o **Descartarla**.
 
 Si el motivo dice que **el sistema cerró la parada por plazo**, la captura llegó después del cierre: pide a un supervisor que reabra la parada y toca **Reenviar**. Si dice que **la parada ya estaba cerrada** (la cerró un supervisor, o el teléfono no sabe quién), también hace falta que un supervisor la reabra antes de reenviar.
 
@@ -183,25 +214,13 @@ Si el motivo dice **"Error de la App"**, no es algo que puedas corregir tú: avi
 
 **Parada nueva que no se acepta.** Si Gresst no acepta una parada que agregaste (por ejemplo, porque un supervisor ya cerró la ruta), la tarjeta queda marcada **No aceptada** con el motivo, y lo que registraste en ella queda **No aceptado** con el mismo motivo. No puedes seguir registrando en esa parada: toca **Reenviar** (por ejemplo, cuando reabran la ruta) para enviarla de nuevo junto con todo lo que registraste en ella, o **Descartar** para quitarla. Descartar la parada quita también lo registrado en ella, y antes te pregunta cuántas capturas se van con ella. Si el motivo dice **la ruta ya estaba cerrada**, pide a un supervisor que la reabra y luego toca **Reenviar**.
 
-En planta pasa lo mismo: al **Ejecutar**, la pantalla se cierra al instante y vuelves a la lista. La orden aparece con **"Enviando…"** mientras Gresst la recibe y no se puede ejecutar otra vez hasta que termine. Si algo no se acepta, te llega un aviso y la orden muestra **"N no aceptadas"**: ábrela para ver el motivo de cada residuo y tocar **Reenviar** o **Descartar** (un residuo descartado vuelve a quedar pendiente y puedes capturarlo de nuevo). En recepción y disposición, si un residuo no se acepta, los demás se registran igual. En tratamiento, clasificación y entrega se envían juntos: si no se aceptan, todos quedan **No aceptados** y también aparecen en **Capturas no aceptadas**.
+En planta pasa lo mismo: al **Ejecutar**, la pantalla se cierra al instante y vuelves a donde estabas. La orden aparece con **"Enviando…"** mientras Gresst la recibe y no se puede ejecutar otra vez hasta que termine. Si algo no se acepta, te llega un aviso y la orden muestra **"N no aceptadas"**: ábrela para ver el motivo de cada residuo y tocar **Reenviar** o **Descartar** (un residuo descartado vuelve a quedar pendiente y puedes capturarlo de nuevo). En recepción y disposición, si un residuo no se acepta, los demás se registran igual. En tratamiento, clasificación y entrega se envían juntos: si no se aceptan, todos quedan **No aceptados** y también aparecen en **Capturas no aceptadas**.
 
 ---
 
-## Otras pantallas útiles
+## Planta
 
-- **Catálogos** (desde **Más**): instalaciones, tipos de residuo, terceros y empaques, con buscador.
-- **Tareas:** lista de tareas asignadas, con detalle y opción de actualizar.
-- **Buscar:** búsqueda de certificados por texto.
-- **Perfil:** tu nombre, correo y rol (solo lectura).
-- En **Más**: sincronización manual, idioma, cierre de sesión y **En instalación**.
-
----
-
-## En instalación (planta)
-
-Ese nombre **solo existe en la App** (`En instalación` / `At facility`). En el WebApp las mismas operaciones están en la sección **Operaciones**.
-
-Desde **Más → Planta** abres recepción, transferencia, disposición, tratamiento (y clasificación si tu cuenta la tiene). No es una ruta con paradas:
+Recepción, transferencia, disposición, tratamiento (y clasificación si tu cuenta la tiene). Una orden se abre desde **Inicio** o desde **Operaciones**; la lista de cada proceso está debajo de las operaciones abiertas, y planear o registrar una recepción sin programar está también en **Nuevo**. No es una ruta con paradas:
 
 1. Ves las **órdenes** de ese proceso (planta + fecha).
 2. Si hace falta, **planeas** líneas sueltas a una planta y un día.

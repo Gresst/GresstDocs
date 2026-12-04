@@ -44,7 +44,7 @@ El QR contiene únicamente los 9 caracteres del código. Gresst todavía **no im
 
 ## 2. Leer y registrar las pacas
 
-En la App, **Leer QR de la sede** (en Inicio y en Registrar) abre la cámara. Si el sticker está dañado o no hay permiso de cámara, escribe el código.
+En la App, **Nuevo → Leer QR** (o **Leer QR de la sede** en la pantalla de registro) abre la cámara. Si el sticker está dañado o no hay permiso de cámara, escribe el código.
 
 1. Gresst muestra **de qué sede** es.
 2. Las pacas se reciben en tu **acopio**: la sede que tienes elegida si es de acopio; si no, la App te pide elegir una.
@@ -75,7 +75,7 @@ Si al enviar Gresst no acepta una, la encuentras en [Capturas no aceptadas](guia
 
 | Dónde | Cómo |
 |-------|------|
-| **App** | **Más → Planta → Agrupar residuos**. Eliges la sede, el material y al menos dos residuos. O en **Lo que tengo**, mantén presionado un residuo, marca los demás y toca **Agrupar** |
+| **App** | **Operaciones → Agrupar residuos**. Eliges la sede, el material y al menos dos residuos. O en **Residuos**, mantén presionado un residuo, marca los demás y toca **Agrupar** |
 | **WebApp** | **Operaciones → Transformar → Consolidación**. Filtras por depósito y material y marcas los residuos. O en **Residuos**, márcalos y toca **Agrupar** en la barra |
 
 - Todos tienen que estar en la **misma sede** y ser del **mismo material** y del **mismo dueño**, hayan venido o no de un punto con QR. El agrupado es de ese material.
@@ -86,7 +86,7 @@ Si al enviar Gresst no acepta una, la encuentras en [Capturas no aceptadas](guia
 
 ## 4. Ver el origen por punto
 
-Un residuo, una paca registrada o un agrupado muestra su **Origen por punto**: en el WebApp, en **Residuos** y en la consolidación; en la App, en los residuos de **Lo que tengo** y al agrupar.
+Un residuo, una paca registrada o un agrupado muestra su **Origen por punto**: en el WebApp, en **Residuos** y en la consolidación; en la App, en **Residuos** y al agrupar.
 
 - Cada punto aparece con sus kilos, y la suma es el peso del residuo. La merma se reparte en proporción.
 - La marca **Estimado** indica un reparto en proporción: por una merma o porque solo salió o queda una parte.

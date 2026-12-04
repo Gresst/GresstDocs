@@ -111,7 +111,7 @@ Devolver un residuo rechazado a su origen o a otro destino: un transporte en sen
 
 ### 2. Recepción
 
-**Punto de vista del operador de planta.** Formaliza que un residuo llegó a un depósito propio. Se registra en el WebApp (Operaciones → Recepción) y en la App (*En instalación*).
+**Punto de vista del operador de planta.** Formaliza que un residuo llegó a un depósito propio. Se registra en el WebApp (Operaciones → Recepción) y en la App (*Operaciones*).
 
 La pantalla agrupa por **cliente + fecha + punto de recepción**, con los residuos en el detalle.
 
@@ -173,7 +173,7 @@ En todas las transformaciones el residuo sigue siendo del **mismo dueño** y se 
 
 Cambio **físico**: triturar, compactar, filtrar, lavar, secar. Sigue siendo el mismo material y el cambio es reversible.
 
-- **Se registra con orden del día:** programar (planta + fecha), iniciar, ejecutar cada residuo y finalizar. En la App está en *En instalación* como **clasificación**.
+- **Se registra con orden del día:** programar (planta + fecha), iniciar, ejecutar cada residuo y finalizar. En la App está en *Operaciones* como **clasificación**.
 - **Qué cambia:** cantidades y, si aplica, el **estado físico** (un lodo que se seca pasa a sólido).
 - **Resultado en componentes:** si el residuo se separa en varios, queda registrado como una división (igual que una Segregación); si da un solo residuo de otro tipo, como un Tratamiento.
 - **Residuo no procesado:** se registra como un ajuste.
@@ -247,7 +247,7 @@ Corregir las cantidades registradas: conteo físico, pérdida, derrame, error de
 
 ### 3. Transferencia
 
-**Punto de vista del operador.** El residuo sale hacia un tercero y cambia de dueño. Se registra en el WebApp (Operaciones → Transferencia) y en la App (*En instalación*).
+**Punto de vista del operador.** El residuo sale hacia un tercero y cambia de dueño. Se registra en el WebApp (Operaciones → Transferencia) y en la App (*Operaciones*).
 
 - **Con orden del día:** programar el residuo a la **planta del tercero** y una fecha (vehículo opcional), y ejecutar con las cantidades reales. Un residuo programado se puede **quitar de la programación**.
 - **Instalación de destino:** de un tercero, con capacidad de recepción o de entrega.
