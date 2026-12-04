@@ -36,7 +36,7 @@ Se agrupan por fase. En el WebApp se agrupan por **verbo** en la sección **Oper
 | **Procesamiento** | Cambio **físico**: triturar, compactar, filtrar, lavar, secar. Sigue siendo el mismo material y es reversible. Puede cambiar el estado físico (un lodo seco pasa a sólido). | Cambia la forma. | WebApp · App |
 | **Tratamiento** | Cambio **químico o biológico**: compostaje, re-refinación… El material puede ser otro y no hay vuelta atrás. | Cambia la naturaleza (1 residuo → 1 residuo nuevo). | WebApp · App |
 | **Segregación** | Separar un residuo compuesto en sus componentes (por ejemplo, desensamble de RAEE). | Se divide (1 → varios). El original queda en cero, para la trazabilidad. | WebApp |
-| **Consolidación** | Juntar varios residuos compatibles en uno (por ejemplo, mezclar aceites antes de re-refinarlos). | Se unen (varios → 1). Los originales quedan en cero. | WebApp |
+| **Consolidación** | Juntar varios residuos del mismo tipo y dueño en uno (por ejemplo, aceites antes de re-refinarlos). | Se unen (varios → 1). Los originales quedan en cero. | WebApp · App |
 | **Refinación** | Procesamiento físico seguido de transformación química. | Cambian la forma y la naturaleza. | WebApp |
 | **Digestión** | Digestión anaerobia de orgánicos: produce biogás y digestato. | Se divide y se transforma. | WebApp |
 

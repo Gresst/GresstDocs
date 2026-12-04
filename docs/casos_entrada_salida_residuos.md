@@ -197,13 +197,14 @@ Separar un residuo compuesto en sus componentes (por ejemplo, desensamble de RAE
 
 ### 10. Consolidación
 
-Juntar varios residuos compatibles en uno (por ejemplo, aceites antes de re-refinarlos, o vidrio).
+Juntar varios residuos del mismo tipo en uno (por ejemplo, aceites antes de re-refinarlos, o vidrio).
 
-- **En un solo paso:** se eligen **dos o más** residuos, el tipo del resultado, sus cantidades y la instalación de destino. Hace falta el permiso de **consolidar**.
+- **En un solo paso:** se eligen **dos o más** residuos, sus cantidades y la instalación de destino. Hace falta el permiso de **consolidar**.
+- **Qué se puede juntar:** residuos con saldo en la **misma instalación**, del **mismo tipo** y del **mismo dueño**. El resultado es de ese tipo. Para convertir residuos en otro tipo se usa la transformación que corresponda.
 - **Residuo:** los de origen quedan en cero; el resultante es nuevo.
 - **Comprometidos:** un residuo con cantidad comprometida en una solicitud abierta no se consolida, porque se consume entero. Primero se cancela o se ajusta la solicitud.
-- **Dueño del resultado:** *por definir.* Hoy, si se consolidan residuos de dueños distintos, el resultado queda a nombre del dueño del primero que se eligió.
-- **Con residuos de puntos generadores:** si alguno de los elegidos vino de una sede con QR, todos deben ser del **mismo material**, del **mismo dueño** y estar en el **mismo acopio**, y el resultado es de ese material. Las cifras empiezan siendo la **suma** y se pueden bajar: la diferencia queda como **merma** en el historial. El resultado conserva el **origen por punto**: cuánto aportó cada sede. Se hace en la App o en el WebApp. Ver [QR de sedes y pacas](etiquetas.md#_3-agrupar-por-material).
+- **Dueño del resultado:** el de los residuos que se juntan.
+- **Cantidades y origen:** las cifras empiezan siendo la **suma** y se pueden bajar: la diferencia queda como **merma** en el historial. El resultado conserva el **origen por punto**: cuánto aportó cada sede. Se hace en la App o en el WebApp. Ver [QR de sedes y pacas](etiquetas.md#_3-agrupar-por-material).
 
 ### 11. Refinación
 
@@ -331,7 +332,7 @@ Encierro **permanente** de lo que no se puede tratar ni disponer (celda de segur
 | 7. Procesamiento | Orden del día | Inicio (opcional) | No | Cambia forma o estado | Tratamiento | Certificado de clasificación |
 | 8. Tratamiento | Orden del día | — | No | Se cierra; nacen los resultantes | Tratamiento | Certificado de tratamiento |
 | 9. Segregación | Un paso | — | No | 1 → varios | Tratamiento | Certificado de clasificación |
-| 10. Consolidación | Un paso | — | Por definir | Varios → 1 | Tratamiento | — |
+| 10. Consolidación | Un paso | — | No | Varios → 1 | Tratamiento | — |
 | 11. Refinación | Un paso | — | No | 1 → 1 de otro tipo | Tratamiento | Certificado de tratamiento |
 | 12. Digestión | Un paso | — | No | 1 → varios | Tratamiento | Certificado de tratamiento |
 | 13. Acopio | Un paso | — | No | Se mueve y queda almacenado | Acopio | — |

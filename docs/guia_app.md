@@ -73,17 +73,20 @@ Después las juntas por material en **Más → Planta → Agrupar residuos**. To
 
 Lo que hay en tu sede y, si llevas carga, en tu vehículo. Tiene dos pestañas, **Residuos** y **Materiales**, y agrupa por tipo y antigüedad. Cada línea muestra la cantidad, lo **disponible** y lo **comprometido** en solicitudes, y las marcas **Peligroso** y **Más de N días**. Lo que registraste sin señal aparece como **por enviar**.
 
-### Marcar varios residuos
+### Agrupar varios residuos
 
-Entra a los residuos de un material en una sede y **mantén presionado** uno: queda marcado y aparece una barra abajo con cuántos marcaste y sus kilos. Con un toque marcas o desmarcas otros; al desmarcar el último, o con **Cancelar**, sales. Se marcan hasta 100 a la vez.
+Entra a los residuos de un material en una sede y **mantén presionado** uno: queda marcado y aparece una barra abajo con cuántos marcaste, sus kilos y **Agrupar**. Con un toque marcas o desmarcas otros; al desmarcar el último, o con **Cancelar**, sales. Se marcan hasta 100 a la vez.
 
-La barra ofrece lo que tu cuenta tiene habilitado y tú puedes hacer. Si lo marcado no lo permite, el botón queda desactivado con el motivo, con las mismas reglas del [WebApp](guia_webapp.md#marcar-varios-residuos):
+Se agrupan dos o más residuos del **mismo material** y del **mismo dueño**, en cualquiera de tus sedes, y ninguno comprometido en una solicitud abierta. Si lo marcado no lo permite, el botón queda desactivado con el motivo. **Agrupar** abre **Agrupar residuos** con lo marcado: las cifras empiezan siendo la suma y la diferencia que dejes queda como merma. Se llega a la misma pantalla desde **Más → Planta → Agrupar residuos**.
 
-- **Agrupar:** dos o más, en un acopio, ninguno comprometido en una solicitud abierta. Abre **Agrupar residuos** con lo marcado: las cifras empiezan siendo la suma y la diferencia que dejes queda como merma.
+### Entregar o disponer un residuo
+
+Toca un residuo para abrirlo: además de su origen ves, según lo que tu cuenta tiene habilitado y tú puedes hacer:
+
 - **Entregar:** a un tercero. Eliges dónde lo recibe.
 - **Disponer:** en una planta que disponga residuos.
 
-Al entregar o disponer, cada residuo empieza con lo **disponible** y lo puedes bajar; agregas notas si quieres. Todo queda como **una sola** captura con el día de hoy: también sin señal, y Gresst la acepta o la rechaza entera ([Capturas no aceptadas](#capturas-no-aceptadas)). Mientras espera, sus residuos dicen **por enviar** y no se pueden marcar otra vez.
+Se hace de a un residuo. Empieza con lo **disponible** y lo puedes bajar; agregas notas si quieres. Queda con el día de hoy, también sin señal, y si Gresst no lo acepta lo ves en [Capturas no aceptadas](#capturas-no-aceptadas). Mientras espera, el residuo dice **por enviar** y no se puede marcar ni sacar otra vez.
 
 ---
 
@@ -99,7 +102,7 @@ Tu perfil, las **capturas no aceptadas**, **Operaciones** (tus rutas) y **Planta
 
 ### Lo que se hace desde la web
 
-Algunas operaciones se administran desde el [WebApp](guia_webapp.md): planear, transformar (segregar, consolidar, refinar, digerir), guardar y dar salida (acopio, ajuste, donación, aprovechamiento, confinamiento), la importación de registros desde un archivo, los certificados y los indicadores. La App se concentra en registrar, consultar lo que tienes y ejecutar tu ruta o tu planta.
+Algunas operaciones se administran desde el [WebApp](guia_webapp.md): planear, transformar (segregar, refinar, digerir), guardar y dar salida (acopio, ajuste, donación, aprovechamiento, confinamiento), la importación de registros desde un archivo, los certificados y los indicadores. La App se concentra en registrar, consultar lo que tienes y ejecutar tu ruta o tu planta.
 
 ---
 

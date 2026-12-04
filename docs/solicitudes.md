@@ -11,7 +11,7 @@ En **Solicitudes** hay una sola lista con dos pestañas:
 | **Recibidas** | Las que te piden tus clientes. Muestra cuántas están sin confirmar |
 | **Enviadas** | Las que tú pides a tus proveedores |
 
-El **tipo de servicio** (Transporte o Recepción) es un filtro de la lista. Desde **Residuos**, **¿Qué hago con esto? → Programar recogida** te lleva a pedir la recogida de un residuo, con tu propia operación o con un proveedor.
+El **tipo de servicio** (Transporte o Recepción) es un filtro de la lista. Desde **Residuos**, **¿Qué hago con esto?** te lleva a recoger un residuo con tu propia operación, o a **Pedir recogida** o **Pedir recepción** a un proveedor; para pedirlas por varios, [márcalos](guia_webapp.md#marcar-varios-residuos).
 
 Cada pestaña tiene sus propias subpestañas **Abiertas / Cerradas**. Cada solicitud aparece en una sola:
 
