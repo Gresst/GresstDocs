@@ -50,7 +50,7 @@ Inicio u Operaciones → Operación → Paradas → Residuos de la parada → Co
 
 El botón del centro reúne lo que puedes crear, según tus permisos:
 
-- **Leer QR** de una sede, para registrar pacas en un acopio.
+- **Leer QR**: el de una sede sirve para registrar pacas en un acopio; el de otro registro dice qué es.
 - **Registrar generación**.
 - **Registrar recepción** de lo que llega sin programar, si tu cuenta lo permite.
 - Planear **Tratamiento**, **Clasificación**, **Transferencia** o **Disposición** en planta.
@@ -74,9 +74,17 @@ Si solo puedes hacer una de estas cosas, el botón lleva su nombre y la abre dir
 
 Si no hay señal, el registro se guarda en el teléfono, dice **"Sin señal: se envía solo cuando vuelva"** y se marca **por enviar** mientras tanto. Al volver la conexión se envía solo, y un reintento nunca lo duplica.
 
-### Leer el QR de una sede
+### Leer un QR
 
-En el acopio, **Nuevo → Leer QR** (o **Leer QR de la sede** en la pantalla de registro) lee el código que traen las pacas. Si no hay permiso de cámara o el sticker está dañado, escribe el código de 9 caracteres. Por cada paca anotas sus materiales y pesos y tocas **Guardar paca**; al **Terminar** ves el resumen del punto. Sin señal queda **por enviar**.
+En el acopio, **Nuevo → Leer QR** (o **Leer QR de la sede** en la pantalla de registro) lee un [código QR](catalogos.md#código-qr-de-un-registro). Si no hay permiso de cámara o el sticker está dañado, escribe el código de 9 caracteres.
+
+| Lees el QR de… | Qué pasa |
+|----------------|----------|
+| **Una sede** | Registras sus pacas: por cada una anotas materiales y pesos y tocas **Guardar paca**; al **Terminar** ves el resumen del punto |
+| **Otro registro** (vehículo, empleado, tipo de residuo…) | Ves su tipo y su nombre, y si está desactivado. Por ahora no hay nada más que hacer con él en la App |
+| **Un registro que no puedes ver** | Solo de qué tipo es |
+
+Sin señal, la App reconoce las sedes que ya conoce y lo que registres queda **por enviar**; para cualquier otro código hace falta conexión.
 
 Después las juntas por material en **Operaciones → Agrupar residuos**. Todo el recorrido está en [QR de sedes y pacas](etiquetas.md).
 

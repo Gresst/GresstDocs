@@ -13,6 +13,25 @@ Los registros no se borran: se **desactivan** y quedan en la pestaña de elimina
 
 ---
 
+## Código QR de un registro
+
+Cada registro de **Instalaciones, Vehículos, Terceros, Empleados, Residuos, Materiales, Embalajes, Insumos y Tratamientos** puede tener su **código QR**, para pegarlo en el objeto o en su lugar (un vehículo, una bodega, un contenedor, un estante) y reconocerlo al leerlo. El código tiene 9 caracteres, se escribe como `XXXX-XXXXX` y cada registro tiene **uno solo activo**.
+
+| Dónde | Qué haces |
+|-------|-----------|
+| **Ficha del registro** (*Código QR*) | Ves el QR y su texto. **Crear QR**, **Imprimir** y **Reemplazar** |
+| **Lista del catálogo** | La columna y el filtro **QR** dicen cuáles tienen código. Marcas hasta 100 para **Crear QR** a los que no tienen o **Imprimir QR** de todos |
+| **Buscar por código** (encabezado del WebApp) | Escribes un código y llegas al registro |
+| **App** | [Lees el QR](guia_app.md#leer-un-qr) con la cámara |
+
+- **Imprimir:** eliges **hoja carta** (10 por hoja) o **impresora térmica** (100 × 50 mm) y cuántas copias de cada registro (hasta 100 por registro y 500 en total). Cada copia lleva el QR, el código, el **tipo** y el nombre del registro y tu cuenta; la de un empleado no lleva documento ni cargo. El PDF se prepara aparte y te avisamos en la campana cuando esté listo. Un registro sin código lo recibe al imprimir.
+- **Reemplazar:** si el código se perdió, se copió o se dañó, escribe el **motivo**. El código anterior queda anulado para siempre y el registro recibe uno nuevo. Hay que cambiar los stickers.
+- Un registro **desactivado** no recibe código nuevo. Si ya lo tenía, se sigue leyendo y se avisa que está desactivado.
+- Ver el código de un registro requiere el permiso de **ver** su catálogo; crear, imprimir y reemplazar, el de **administrarlo**. Quien lee un código sin permiso solo sabe de qué tipo es (quien registra generación sí puede leer el de una sede).
+- El código es de **tu cuenta**: otra cuenta no lo reconoce.
+
+---
+
 ## Instalaciones
 
 Una instalación es cualquier lugar donde puede estar un residuo: una sede, una planta, una bodega, una celda, un contenedor dentro de una bodega.
@@ -40,7 +59,7 @@ Cada instalación declara qué se puede hacer en ella. Las operaciones solo ofre
 
 ### Sedes que generan
 
-Para registrar generación en una sede, la sede tiene que ser de tu cuenta y tener activa la capacidad **Genera**. El administrador la activa o desactiva en la ficha de la sede; las sedes que ya tenían **Acopio** empiezan con **Genera** activa. Con **Genera** (con o sin **Acopio**) también se pueden pedir etiquetas para las pacas de esa sede. Registrar en una sede sin **Genera**, o que no es de la cuenta, se rechaza sin registrar nada.
+Para registrar generación en una sede, la sede tiene que ser de tu cuenta y tener activa la capacidad **Genera**. El administrador la activa o desactiva en la ficha de la sede; las sedes que ya tenían **Acopio** empiezan con **Genera** activa. Con **Genera** (con o sin **Acopio**), las pacas que llevan el [QR de la sede](etiquetas.md) se pueden registrar a su nombre. El filtro **Genera** de Instalaciones muestra solo las sedes que generan. Registrar en una sede sin **Genera**, o que no es de la cuenta, se rechaza sin registrar nada.
 
 **Tipos fijados por sede.** En la ficha de una sede con **Genera**, el administrador puede fijar hasta **6 tipos de residuo**. Son los primeros atajos que ve quien registra en la App y en el WebApp; después aparecen los que la sede más registró en los últimos 90 días, hasta completar 6.
 

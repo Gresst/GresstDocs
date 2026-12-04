@@ -52,7 +52,7 @@ A la izquierda hay una columna de **secciones**; al elegir una se abren sus opci
 | Sección | Para qué | Opciones |
 |---------|----------|----------|
 | **Inicio** | Lo que te toca hoy y cómo vas | Una sola página con bloques |
-| **Residuos** | Lo que tu cuenta tiene | Residuos y materiales · Generación · Trazabilidad |
+| **Residuos** | Lo que tu cuenta tiene | Residuos y materiales · Trazabilidad |
 | **Operaciones** | Lo que haces con los residuos, agrupado por verbo | Recoger y transportar · Recibir · Transformar · Guardar · Dar salida |
 | **Solicitudes** | Los servicios que te piden y los que tú pides | Recibidas · Enviadas |
 | **Documentos** | Certificados y manifiestos | Los que emites y los que te publican tus proveedores |
@@ -62,6 +62,10 @@ A la izquierda hay una columna de **secciones**; al elegir una se abren sus opci
 | **Administración** | Solo el propietario de la cuenta | Cuenta · Propietario · Usuarios · Roles · Parámetros · Operaciones · Integraciones |
 
 Si solo tienes acceso a Inicio, la columna de secciones no se muestra. Puedes dejar el menú abierto junto al contenido con el botón de anclar, o dejar que se abra y se cierre al elegir una opción.
+
+### Buscar por código
+
+En el encabezado, **Buscar por código** recibe el texto de un [código QR](catalogos.md#código-qr-de-un-registro) y te lleva al registro: la ficha del tercero o del empleado, o el formulario sobre la lista de su catálogo. Si el código está anulado ves el motivo; si no es de tu cuenta, *Código no reconocido*; y si no tienes permiso para ver ese registro, solo de qué tipo es.
 
 ### Selector de área
 
@@ -94,7 +98,7 @@ Aquí está lo que tu cuenta tiene.
 
 ![Catálogo de Residuos con su clasificación, características y tratamientos](img/webapp-residuos.png)
 
-**Generación** es la lista de lo que se ha registrado, con el botón **Agregar residuo**.
+Lo que se genera se anota aquí mismo, con **[Registrar residuos](#registrar-residuos)**. Si solo puedes registrar, **Residuos** te ofrece únicamente esa acción.
 
 **Comprometido:** hoy reservan cantidad las solicitudes a un proveedor conectado que nombran residuos tuyos. Las solicitudes a proveedores sin conexión y lo cargado en una ruta no comprometen nada.
 
@@ -136,15 +140,15 @@ Al terminar, la lista se actualiza, lo marcado se limpia y ves el resultado, con
 
 ### Registrar residuos
 
-**Registrar residuos** (en Inicio y en Generación) abre un panel con tres formas de hacerlo. Las sedes que ofrece son las de tu cuenta con la capacidad **Genera** ([Catálogos](catalogos.md#capacidades)) que además tienes asignadas.
+**Registrar residuos** (en Inicio y en Residuos) abre un panel con tres formas de hacerlo. Las sedes que ofrece son las de tu cuenta con la capacidad **Genera** ([Catálogos](catalogos.md#capacidades)) que además tienes asignadas.
 
 - **En una sede:** los tipos que la sede suele registrar aparecen como atajos (primero los que el administrador fijó, luego los más registrados en los últimos 90 días); con la búsqueda agregas cualquier tipo del catálogo. Cada tipo es una línea con su cantidad (con **−** y **+**, en la unidad del tipo), su peso (se estima con el peso por unidad del catálogo hasta que lo escribas), su fecha y notas o adjuntos. Los tipos peligrosos traen sus datos prellenados. Un solo **Guardar** registra todas las líneas juntas, o ninguna; si una falla, ves cuál y por qué.
 - **En varias sedes:** igual, con la sede en cada línea, para quien coordina varias sedes en un mismo registro. Solo aparece si puedes registrar en más de una sede.
 - **Desde un archivo:** descargas la **plantilla** (sede, tipo, fecha, cantidad y peso), la llenas y la subes. Antes de guardar ves una **vista previa**: cuántas filas son válidas, cuáles tienen errores y el motivo de cada una (puedes mostrar solo las que fallan). **Registrar N filas válidas** guarda las buenas con las mismas reglas del registro manual; importar el mismo archivo otra vez no duplica nada. Si algún bloque falla, puedes reintentarlo.
 
-La fecha nunca puede ser futura.
+La fecha nunca puede ser futura. En Inicio, un registro **programado para hoy** abre Residuos con el panel ya puesto en su sede.
 
-**QR de sedes** (en esta misma sección) muestra el código de cada sede que genera, para crearlo o reemplazarlo. Las pacas se registran leyéndolo desde la [App](guia_app.md#leer-el-qr-de-una-sede). En **Residuos** y en la consolidación ves el **origen por punto** de cada residuo. El recorrido completo está en [QR de sedes y pacas](etiquetas.md).
+El **QR de cada sede** se crea e imprime en **Configuración → Instalaciones** y las pacas se registran leyéndolo desde la [App](guia_app.md#leer-un-qr). En **Residuos** y en la consolidación ves el **origen por punto** de cada residuo. El recorrido completo está en [QR de sedes y pacas](etiquetas.md).
 
 ---
 
@@ -262,7 +266,7 @@ Ver [Certificados y documentos](certificados.md).
 ## Indicadores
 
 - **Tableros:** el tablero operativo y ambiental, con solicitudes activas, toneladas gestionadas y tasa de aprovechamiento.
-- **Reportes:** en **Reportes → Trazabilidad** ves la historia de cada residuo y, si pasó por cuentas conectadas, su **recorrido entre empresas** ([Trazabilidad](trazabilidad.md)).
+- **Reportes:** en **Reportes → Trazabilidad** ves la historia de cada residuo y, si pasó por cuentas conectadas, su **recorrido entre empresas** ([Trazabilidad](trazabilidad.md)). De lo que generó tu cuenta ves además las **notas y adjuntos** con que se registró.
 
   En **Reportes → Por punto** ves, por periodo, lo que cada [punto generador](etiquetas.md#_6-totales-por-punto) registró y lo que de ello salió de la cuenta.
 

@@ -13,6 +13,7 @@ Gresst guarda la historia completa de cada residuo: de dónde salió, por qué m
 ## Dónde se consulta
 
 - **Residuos:** en el menú **⋮** de un residuo, **Ver trazabilidad**.
+- De lo que **generó tu cuenta**, la historia muestra además la fecha, la sede, las cifras, las **notas** y los **adjuntos** con que se registró. Las demás cuentas no los ven.
 - **Control → Reportes → Trazabilidad:** eliges el residuo y ves, en orden, cada acción con su documento, persona, responsables, fecha, cantidad, peso, volumen y usuario.
 
 ## Entre cuentas conectadas

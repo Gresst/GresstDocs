@@ -153,7 +153,7 @@ Puede tratarse de residuos programados o no programados en todos los casos.
 
 **Punto de vista de quien genera.** La Generación **es** el origen del residuo, así que siempre lo crea. No hay solicitud previa: la cuenta declara un residuo que ya está físicamente en su instalación.
 
-- **Se registra en un solo paso**, en el WebApp (Operaciones → Generación) y en la App: instalación, tipo de residuo, cantidades, fecha de generación, fotos, adjuntos y observaciones.
+- **Se registra en un solo paso**, en el WebApp (Residuos → Registrar residuos) y en la App: instalación, tipo de residuo, cantidades, fecha de generación, fotos, adjuntos y observaciones.
 - **Instalación:** propia, con la capacidad **Genera**.
 - **Dueño:** la propia cuenta.
 - **Firma:** ninguna; no hay contraparte que entregue o reciba.

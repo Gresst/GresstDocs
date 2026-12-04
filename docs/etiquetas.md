@@ -23,7 +23,7 @@ El QR no identifica una paca en particular: sabes de qué punto viene cada kilo,
 
 ## El recorrido
 
-1. **Crear el código** de cada sede que genera (WebApp).
+1. **Crear e imprimir el código** de cada sede que genera (WebApp).
 2. **Pegarlo** en las pacas, en la sede. Allí nadie usa Gresst.
 3. **Llevar** las pacas al acopio. Ese traslado se organiza por fuera de Gresst.
 4. **Leer el QR y pesar** cada paca por material (App, en el acopio).
@@ -35,12 +35,15 @@ El QR no identifica una paca en particular: sabes de qué punto viene cada kilo,
 
 ## 1. El QR de cada sede
 
-En el WebApp, **Residuos → QR de sedes**, ves las sedes que generan, con su código y desde cuándo lo tienen. Con **Crear código** la sede recibe el suyo. El mismo código aparece en la ficha de la sede.
+En el WebApp, **Configuración → Instalaciones**, el filtro **Genera → Solo las que generan** reúne tus puntos. La columna **QR** dice cuáles tienen código.
 
-- Una sede tiene **un solo código activo**. A una sede sin **Genera** no se le crea código: actívalo primero.
-- Si el código se perdió, se copió o se dañó, usa **Reemplazar** y escribe el **motivo**. El código queda anulado para siempre y la sede recibe uno nuevo. Hay que cambiar los stickers.
+- **Una sede:** en su ficha, en **Código QR**, usa **Crear QR**.
+- **Varias a la vez:** márcalas en la lista y usa **Crear QR** o **Imprimir QR**.
+- **Stickers:** **Imprimir** arma un PDF en hoja carta (10 por hoja) o para impresora térmica de 100 × 50 mm, con las copias que pidas. Cada copia lleva el QR, el código y el nombre de la sede.
+- Una sede tiene **un solo código activo**. Si el código se perdió, se copió o se dañó, usa **Reemplazar** y escribe el **motivo**. El código queda anulado para siempre y la sede recibe uno nuevo. Hay que cambiar los stickers.
+- Cualquier instalación puede tener código, pero las pacas solo se registran contra una sede con **Genera**.
 
-El QR contiene únicamente los 9 caracteres del código. Gresst todavía **no imprime los stickers**: puedes producirlos con tu herramienta de impresión a partir del código, y en la App el código también se puede escribir.
+El QR contiene únicamente los 9 caracteres del código, así que en la App también se puede escribir. Los demás catálogos tienen códigos iguales: [Código QR de un registro](catalogos.md#código-qr-de-un-registro).
 
 ## 2. Leer y registrar las pacas
 
@@ -61,13 +64,17 @@ No necesitas tener asignada la sede del QR: el código demuestra la procedencia.
 
 | El código… | Qué pasa |
 |------------|----------|
-| **No existe o es de otra cuenta** | «No reconocemos ese código». Revisa que sea el QR de una sede |
+| **No existe o es de otra cuenta** | «No reconocemos ese código». Revisa que sea un QR de Gresst |
 | **Está anulado** | La App lo dice y no registra nada. Pide el QR vigente de la sede |
+| **Es de otro registro** (un vehículo, un empleado…) | La App dice qué es y no registra nada |
+| **Es de una sede sin Genera** | La paca no se acepta al enviarla; la encuentras en [Capturas no aceptadas](guia_app.md#capturas-no-aceptadas) |
 | **Es del mismo acopio** donde estás recibiendo | Elige otro acopio o lee otro QR |
 
 ### Sin señal
 
-Puedes registrar igual. La App guarda la lista de sedes con QR de tu cuenta para mostrar el nombre; si el código está bien escrito pero no está en la lista, lo ves como **Sede por confirmar**. Las pacas quedan **por enviar** y salen solas al volver la conexión, conservando el día en que leíste el código. Envíalas antes de 30 días. Un reintento nunca duplica una paca.
+La App guarda la lista de sedes con QR de tu cuenta: si el código está en ella, ves el nombre de la sede y puedes registrar. Las pacas quedan **por enviar** y salen solas al volver la conexión, conservando el día en que leíste el código. Envíalas antes de 30 días. Un reintento nunca duplica una paca.
+
+Un código que no está en la lista no se puede registrar sin señal: la App dice que hace falta conexión para saber qué es.
 
 Si al enviar Gresst no acepta una, la encuentras en [Capturas no aceptadas](guia_app.md#capturas-no-aceptadas) con el motivo.
 
@@ -114,8 +121,8 @@ En el WebApp, **Indicadores → Reportes → Por punto**: eliges el periodo y, s
 
 | Para… | Necesitas poder… |
 |-------|------------------|
-| Ver los códigos de las sedes | **Ver el inventario de residuos** |
-| Crear y reemplazar códigos | **Administrar los residuos del inventario** |
+| Ver los códigos de las sedes | **Ver instalaciones** |
+| Crear, imprimir y reemplazar códigos | **Administrar instalaciones** |
 | Leer un QR y registrar pacas | **Registrar generación**, y tener asignado el acopio |
 | Agrupar | **Consolidar** |
 | Pedir la disposición | **Administrar solicitudes enviadas** |
