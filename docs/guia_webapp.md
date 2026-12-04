@@ -73,9 +73,10 @@ Inicio es una página de bloques; cada bloque aparece solo si tiene algo para ti
 Aquí está lo que tu cuenta tiene.
 
 - **Residuos y Materiales** son dos pestañas sobre el mismo inventario. Para pasar un tipo de un lado al otro usa el menú de la fila (**Convertir a material / residuo**).
-- **Agrupar por** sede, tipo o antigüedad. Cada grupo muestra cantidad, kilos, lo más antiguo, lo **comprometido** en solicitudes abiertas y lo **disponible**. Los totales cuentan toda el área elegida; la lista de detalle se pagina sin alterarlos.
+- **Filtrar** por sede, tipo de residuo, peligrosidad y antigüedad. Cada opción dice cuántas líneas tiene; las tarjetas de arriba y la tabla siguen los filtros.
+- **Agrupar por** sede, tipo o antigüedad (o **Sin agrupar**). Cada grupo muestra cantidad, kilos, lo más antiguo, lo **comprometido** en solicitudes abiertas y lo **disponible**. Los totales cuentan toda el área elegida; la lista de detalle se pagina sin alterarlos.
 - **Marcas:** un residuo peligroso, o que lleva más días que el umbral de la cuenta, aparece marcado (**Peligroso**, **Más de N días**). El umbral lo define el propietario en [Parámetros](#administración) (15 días por defecto).
-- **¿Qué hago con esto?:** el menú **⋮** de cada fila ofrece, según tus permisos y las operaciones habilitadas: *Pedir recogida a un proveedor*, *Transformar* (agrupar, segregar, refinar, digerir, tratar, procesar), *Guardar*, *Dar salida* (transferencia, donación, aprovechamiento, disposición, confinamiento), *Ver historia* y *Corregir cantidades*. Cada opción abre su formulario con ese residuo ya elegido.
+- **¿Qué hago con esto?:** el menú **⋮** de cada fila actúa **solo sobre ese residuo**, aunque haya otros marcados, y ofrece, según tus permisos y las operaciones habilitadas: *Pedir recogida a un proveedor*, *Transformar* (agrupar, segregar, refinar, digerir, tratar, procesar), *Guardar*, *Dar salida* (transferencia, donación, aprovechamiento, disposición, confinamiento), *Ver historia* y *Corregir cantidades*. Cada opción abre su formulario con ese residuo ya elegido.
 - **Varios a la vez:** marca residuos y aplícales una operación de una vez ([más abajo](#marcar-varios-residuos)).
 
 ![Catálogo de Residuos con su clasificación, características y tratamientos](img/webapp-residuos.png)
@@ -86,12 +87,12 @@ Aquí está lo que tu cuenta tiene.
 
 ### Marcar varios residuos
 
-Marca los residuos con la casilla de cada fila. También puedes marcar todos los que ves con la casilla del encabezado, o todos los de un grupo con **Marcar** en su fila. Sobre la tabla aparece una barra con cuántos marcaste y sus kilos, **Acciones** y **Desmarcar todo**.
+Marca los residuos con la casilla de cada fila. También puedes marcar todos los que ves con la casilla del encabezado, o todos los de un grupo con **Marcar todos** en su fila. En lugar del encabezado de la tabla aparece una barra con cuántos marcaste y sus kilos, **Pedir recogida**, **Agrupar**, **Guardar**, los menús **Dar salida** y **Más**, y **Desmarcar todo**.
 
 - Se marcan **hasta 100** residuos a la vez. Si pasas el límite, la lista te lo dice y no marca más.
 - Lo marcado se conserva al cambiar de página. Se limpia al cambiar de pestaña, de área o de filtro, y después de registrar una acción.
 
-**Acciones** muestra solo lo que tu cuenta tiene habilitado y tú puedes hacer. Si lo marcado no permite una acción, aparece desactivada con el motivo (por ejemplo, *Solo se agrupan residuos del mismo material*).
+La barra muestra solo lo que tu cuenta tiene habilitado y tú puedes hacer. Si lo marcado no permite una acción, aparece desactivada con el motivo (por ejemplo, *Solo se agrupan residuos del mismo material*).
 
 | Acción | Cuántos | Regla |
 |---|---|---|

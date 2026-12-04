@@ -76,7 +76,7 @@ Si al enviar Gresst no acepta una, la encuentras en [Capturas no aceptadas](guia
 | Dónde | Cómo |
 |-------|------|
 | **App** | **Más → Planta → Agrupar residuos**. Eliges el acopio, el material y al menos dos residuos. O en **Lo que tengo**, mantén presionado un residuo, marca los demás y toca **Agrupar** |
-| **WebApp** | **Operaciones → Transformar → Consolidación**. Filtras por depósito y material y marcas los residuos. O en **Residuos**, márcalos y elige **Acciones → Agrupar** |
+| **WebApp** | **Operaciones → Transformar → Consolidación**. Filtras por depósito y material y marcas los residuos. O en **Residuos**, márcalos y toca **Agrupar** en la barra |
 
 - Cuando entre lo elegido hay algo que vino de un punto con QR, todos tienen que ser del **mismo material**, del **mismo dueño** y estar en el **mismo acopio**, y el resultado es de ese material.
 - Se pueden juntar con residuos del acopio que no vinieron con QR, si cumplen lo mismo. Aportan con la sede donde se generaron.
