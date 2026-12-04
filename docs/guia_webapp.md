@@ -75,13 +75,42 @@ Aquí está lo que tu cuenta tiene.
 - **Residuos y Materiales** son dos pestañas sobre el mismo inventario. Para pasar un tipo de un lado al otro usa el menú de la fila (**Convertir a material / residuo**).
 - **Agrupar por** sede, tipo o antigüedad. Cada grupo muestra cantidad, kilos, lo más antiguo, lo **comprometido** en solicitudes abiertas y lo **disponible**. Los totales cuentan toda el área elegida; la lista de detalle se pagina sin alterarlos.
 - **Marcas:** un residuo peligroso, o que lleva más días que el umbral de la cuenta, aparece marcado (**Peligroso**, **Más de N días**). El umbral lo define el propietario en [Parámetros](#administración) (15 días por defecto).
-- **¿Qué hago con esto?:** el menú **⋮** de cada fila ofrece, según tus permisos y las operaciones habilitadas: *Programar recogida*, *Transformar*, *Guardar*, *Dar salida*, *Ver historia* y *Corregir cantidades*. Cada opción abre la operación correspondiente para ese residuo.
+- **¿Qué hago con esto?:** el menú **⋮** de cada fila ofrece, según tus permisos y las operaciones habilitadas: *Pedir recogida a un proveedor*, *Transformar* (agrupar, segregar, refinar, digerir, tratar, procesar), *Guardar*, *Dar salida* (transferencia, donación, aprovechamiento, disposición, confinamiento), *Ver historia* y *Corregir cantidades*. Cada opción abre su formulario con ese residuo ya elegido.
+- **Varios a la vez:** marca residuos y aplícales una operación de una vez ([más abajo](#marcar-varios-residuos)).
 
 ![Catálogo de Residuos con su clasificación, características y tratamientos](img/webapp-residuos.png)
 
 **Generación** es la lista de lo que se ha registrado, con el botón **Agregar residuo**.
 
 **Comprometido:** hoy reservan cantidad las solicitudes a un proveedor conectado que nombran residuos tuyos. Las solicitudes a proveedores sin conexión y lo cargado en una ruta no comprometen nada.
+
+### Marcar varios residuos
+
+Marca los residuos con la casilla de cada fila. También puedes marcar todos los que ves con la casilla del encabezado, o todos los de un grupo con **Marcar** en su fila. Sobre la tabla aparece una barra con cuántos marcaste y sus kilos, **Acciones** y **Desmarcar todo**.
+
+- Se marcan **hasta 100** residuos a la vez. Si pasas el límite, la lista te lo dice y no marca más.
+- Lo marcado se conserva al cambiar de página. Se limpia al cambiar de pestaña, de área o de filtro, y después de registrar una acción.
+
+**Acciones** muestra solo lo que tu cuenta tiene habilitado y tú puedes hacer. Si lo marcado no permite una acción, aparece desactivada con el motivo (por ejemplo, *Solo se agrupan residuos del mismo material*).
+
+| Acción | Cuántos | Regla |
+|---|---|---|
+| **Agrupar** | 2 o más | Ninguno puede estar comprometido en una solicitud abierta: se agrupan enteros. Si alguno vino de una sede con QR, todos deben ser del mismo material, del mismo dueño y estar en el mismo acopio |
+| **Guardar** (mover a un acopio) | 1 o más | El destino es un acopio de tu cuenta, distinto de la sede de cada residuo. Pueden estar en sedes distintas |
+| **Transferencia** · **Donación** | 1 o más | Un solo receptor. Pueden estar en sedes distintas |
+| **Aprovechamiento** · **Disposición** · **Confinamiento** | 1 o más | Todos en **una sola sede**, y una planta de destino que haga esa operación |
+| **Pedir recogida a un proveedor** | 1 o más | Necesita un proveedor conectado que recoja. Todos en **una sola sede**, que es el punto de recolección |
+
+Segregar, refinar, digerir, tratar, procesar, ver la historia y corregir cantidades se hacen de a un residuo, desde el menú de su fila.
+
+**El formulario** trae los residuos marcados, cada uno con su material, su sede y sus cantidades. Cada cantidad empieza en lo **disponible** y la puedes bajar, no subir: lo comprometido en una solicitud abierta no se usa (para usarlo, primero cancela o ajusta la solicitud). Puedes quitar un residuo sin volver a la lista. El destino, el receptor, la fecha, las notas y los soportes se piden una sola vez; en aprovechamiento, disposición y confinamiento puedes además agregar notas, fotos y un soporte a cada residuo.
+
+- **Todo o nada:** al confirmar quedan registrados todos los residuos, o ninguno. Si uno falla, el formulario lo marca y dice por qué.
+- **Sin pasos previos:** una salida queda registrada como hecha, hoy o el día anterior que elijas. La fecha nunca puede ser futura.
+- **Sin duplicados:** confirmar otra vez lo mismo, por ejemplo tras un corte de conexión, no lo registra dos veces.
+- **Pedir recogida** abre una solicitud nueva con un ítem por residuo y su sede como punto de recolección; la envías como cualquier [solicitud](#solicitudes).
+
+Al terminar, la lista se actualiza, lo marcado se limpia y ves el resultado con el enlace a la operación.
 
 ### Registrar residuos
 
@@ -172,7 +201,7 @@ Una sola opción para los seis tipos de transformación. Con **Todos** ves en un
 
 ### Guardar y dar salida
 
-Acopio, Ajuste, Transferencia, Donación, Aprovechamiento, Disposición y Confinamiento tienen cada una su pantalla. En cada residuo de la lista, el menú **⋮** tiene la acción principal (**Transferir**, **Disponer**, …): pide lo necesario (destino, fecha, cantidades) y la registra de una vez, sin pasos previos.
+Acopio, Ajuste, Transferencia, Donación, Aprovechamiento, Disposición y Confinamiento tienen cada una su pantalla. En cada residuo de la lista, el menú **⋮** tiene la acción principal (**Transferir**, **Disponer**, …): pide lo necesario (destino, fecha, cantidades) y la registra de una vez, sin pasos previos. Para varios residuos a la vez, márcalos en [Residuos](#marcar-varios-residuos).
 
 **Retorno** todavía no tiene captura: si tu cuenta lo tiene habilitado, verás la pantalla vacía.
 

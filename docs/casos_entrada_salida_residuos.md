@@ -201,6 +201,7 @@ Juntar varios residuos compatibles en uno (por ejemplo, aceites antes de re-refi
 
 - **En un solo paso:** se eligen **dos o más** residuos, el tipo del resultado, sus cantidades y la instalación de destino. Hace falta el permiso de **consolidar**.
 - **Residuo:** los de origen quedan en cero; el resultante es nuevo.
+- **Comprometidos:** un residuo con cantidad comprometida en una solicitud abierta no se consolida, porque se consume entero. Primero se cancela o se ajusta la solicitud.
 - **Dueño del resultado:** *por definir.* Hoy, si se consolidan residuos de dueños distintos, el resultado queda a nombre del dueño del primero que se eligió.
 - **Con residuos de puntos generadores:** si alguno de los elegidos vino de una sede con QR, todos deben ser del **mismo material**, del **mismo dueño** y estar en el **mismo acopio**, y el resultado es de ese material. Las cifras empiezan siendo la **suma** y se pueden bajar: la diferencia queda como **merma** en el historial. El resultado conserva el **origen por punto**: cuánto aportó cada sede. Se hace en la App o en el WebApp. Ver [QR de sedes y pacas](etiquetas.md#_3-agrupar-por-material).
 

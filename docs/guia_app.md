@@ -73,6 +73,18 @@ Después las juntas por material en **Más → Planta → Agrupar residuos**. To
 
 Lo que hay en tu sede y, si llevas carga, en tu vehículo. Tiene dos pestañas, **Residuos** y **Materiales**, y agrupa por tipo y antigüedad. Cada línea muestra la cantidad, lo **disponible** y lo **comprometido** en solicitudes, y las marcas **Peligroso** y **Más de N días**. Lo que registraste sin señal aparece como **por enviar**.
 
+### Marcar varios residuos
+
+Entra a los residuos de un material en una sede y **mantén presionado** uno: queda marcado y aparece una barra abajo con cuántos marcaste y sus kilos. Con un toque marcas o desmarcas otros; al desmarcar el último, o con **Cancelar**, sales. Se marcan hasta 100 a la vez.
+
+La barra ofrece lo que tu cuenta tiene habilitado y tú puedes hacer. Si lo marcado no lo permite, el botón queda desactivado con el motivo, con las mismas reglas del [WebApp](guia_webapp.md#marcar-varios-residuos):
+
+- **Agrupar:** dos o más, en un acopio, ninguno comprometido en una solicitud abierta. Abre **Agrupar residuos** con lo marcado: las cifras empiezan siendo la suma y la diferencia que dejes queda como merma.
+- **Entregar:** a un tercero. Eliges dónde lo recibe.
+- **Disponer:** en una planta que disponga residuos.
+
+Al entregar o disponer, cada residuo empieza con lo **disponible** y lo puedes bajar; agregas notas si quieres. Todo queda como **una sola** captura con el día de hoy: también sin señal, y Gresst la acepta o la rechaza entera ([Capturas no aceptadas](#capturas-no-aceptadas)). Mientras espera, sus residuos dicen **por enviar** y no se pueden marcar otra vez.
+
 ---
 
 ## Actividad
