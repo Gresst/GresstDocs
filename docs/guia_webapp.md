@@ -20,15 +20,28 @@ En cada operación (Recepción, Transporte, Tratamiento, Disposición…) un rol
 |-----|----|--------|---------|-----------|
 | **Propietario de la cuenta** | Todo | Sí | Sí | Sí |
 | **Coordinador** | Sí | Sí | Sí | Sí |
-| **Operario o conductor** | Sí | — | Sí | — |
-| **Consulta** | Sí | — | — | — |
+| **Operario** (`Operator`) | Todas las operaciones | — | Todas menos Ajuste | — |
+| **Rol de puesto** (tabla siguiente) | Las de su puesto | — | Las de su puesto | — |
+| **Consulta** (`Viewer`) | Sí | — | — | — |
+
+Los roles de puesto dan a cada persona solo lo de su trabajo. En pantalla aparecen con el nombre entre paréntesis.
+
+| Puesto | Operaciones que ve y ejecuta | Además ve |
+|--------|------------------------------|-----------|
+| **Conductor** (`Driver`) | Recolección · Transporte · Retorno | Lo que lleva en su vehículo, en la [App](guia_app.md) |
+| **Generación** (`Generator`) | Generación | Los residuos de la cuenta |
+| **Recepción** (`Receiver`) | Recepción · Segregación · Acopio | Solicitudes recibidas y residuos |
+| **Planta** (`Plant`) | Procesamiento · Tratamiento · Segregación · Consolidación · Refinación · Digestión · Acopio · Confinamiento | Residuos y materiales |
+| **Salidas** (`Dispatch`) | Transferencia · Donación · Aprovechamiento · Disposición | Residuos y materiales |
+
+Una persona puede tener varios roles: suma lo de todos. **Operario** es el rol amplio, para cuentas pequeñas donde una persona hace de todo. **Ajuste** (corregir cantidades del inventario) lo ejecutan Coordinador y Administrador.
 
 - **Planear:** programar operaciones y rutas.
 - **Ejecutar:** capturar lo que pasa (recibir, cargar, tratar, cerrar lo que tú hiciste) y reabrir una ruta o una recepción que cerraste tú.
 - **Supervisar:** corregir, cancelar, reabrir lo que cerró otro o el sistema, y **Cerrar (supervisor)** con pendientes ([Cierres y vencimientos](guia_cierres.md)).
 - Sin permiso para ver una operación, sus listas aparecen vacías.
 - Si te asignaron **sedes**, solo ves y usas esas sedes (residuos, operaciones, solicitudes y registro). Sin sedes asignadas ves todas las de la cuenta.
-- Todo usuario nuevo empieza como **Operario**. El propietario cambia los roles en **Administración → Roles** (abajo).
+- Al crear un usuario eliges sus roles; viene marcado **Consulta**, y sin elegir ninguno queda de consulta. El propietario cambia los roles después en **Administración → Roles** (abajo).
 
 ---
 
@@ -292,7 +305,7 @@ Catálogos con búsqueda, grilla y alta/edición.
 
 ## Administración
 
-Solo para el propietario de la cuenta: **Cuenta** (datos y licencias), **Propietario**, **Usuarios** (a cada uno puedes asignarle las **sedes** en las que trabaja), **Roles** (permisos de cada rol), **Parámetros** (entre ellos el **umbral de antigüedad** de los residuos, en días, y **Compartir la dirección de los puntos generadores**), **Operaciones** (qué operaciones tiene habilitadas la cuenta y cómo se configura cada una: ciclo de vida, solicitudes y cierres) e **Integraciones** (correo, SIESA).
+Solo para el propietario de la cuenta: **Cuenta** (datos y licencias), **Propietario**, **Usuarios** (al crear uno eliges sus roles; a cada uno puedes asignarle las **sedes** en las que trabaja), **Roles** (permisos de cada rol), **Parámetros** (entre ellos el **umbral de antigüedad** de los residuos, en días, y **Compartir la dirección de los puntos generadores**), **Operaciones** (qué operaciones tiene habilitadas la cuenta y cómo se configura cada una: ciclo de vida, solicitudes y cierres) e **Integraciones** (correo, SIESA).
 
 ![Usuarios de la cuenta, activos e inactivos](img/webapp-usuarios.png)
 

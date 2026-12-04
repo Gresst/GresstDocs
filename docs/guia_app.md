@@ -18,7 +18,7 @@ Al abrir la app con sesión iniciada, verás abajo estas pestañas. Nadie te pre
 - **Actividad** — lo que registraste y si ya se envió.
 - **Más** — tu cuenta, operaciones, catálogos y ayuda.
 
-La App muestra solo lo que tu rol permite: un **Operario o conductor** ve y ejecuta su trabajo; planear, reabrir una ruta o una recepción y cancelar aparecen solo si tu rol lo permite ([qué permite cada rol](guia_webapp.md#qué-permite-cada-rol)). Si algo que capturaste sin conexión se rechaza por permisos, queda como **no aceptado** con el motivo (ver más abajo).
+La App muestra solo lo que tu rol permite: un **Conductor** ve sus rutas y lo que lleva en el vehículo, quien tiene **Generación** registra en su sede, y el **Operario** ejecuta cualquier operación menos Ajuste; planear, reabrir una ruta o una recepción y cancelar aparecen solo si tu rol lo permite ([qué permite cada rol](guia_webapp.md#qué-permite-cada-rol)). Si algo que capturaste sin conexión se rechaza por permisos, queda como **no aceptado** con el motivo (ver más abajo).
 
 ### Selector de sede
 
