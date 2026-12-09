@@ -113,13 +113,13 @@ Se hace de a un residuo. Empieza con lo **disponible** y lo puedes bajar; agrega
 
 ## Operaciones
 
-Todas las operaciones que puedes ver, de cualquier tipo, en un solo lugar.
+Las operaciones abiertas que puedes ver, de cualquier tipo, en un solo lugar. Las cerradas no aparecen en la app: se consultan en la web.
 
-- **Abiertas:** se abre en **Hoy**: lo planeado para hoy y lo que está en ejecución, aunque sea de otro día. Arriba hay tres fichas con su número: **Hoy**, **Atrasadas** (planeadas antes de hoy y sin empezar) y **Próximas** (hasta 30 días, agrupadas por día: **Mañana** y luego cada fecha). Tocas la ficha para verlas. **Cerradas:** las completadas y canceladas de los últimos 30 días, agrupadas por su fecha planeada, de la más reciente a la más antigua (**Hoy**, **Ayer** y luego cada fecha).
+- Se abre en **Hoy**: lo planeado para hoy y lo que está en ejecución, aunque sea de otro día. Arriba hay tres fichas con su número: **Hoy**, **Atrasadas** (planeadas antes de hoy y sin empezar) y **Próximas** (hasta 30 días, agrupadas por día: **Mañana** y luego cada fecha). Tocas la ficha para verlas.
 - Quien supervisa puede alternar entre **Mío** y **Todo**.
 - Si tienes más de un tipo de trabajo, puedes filtrar por lo que se hace: **Recoger y transportar**, **Recibir**, **Transformar**, **Guardar** o **Dar salida**.
-- Cada tarjeta muestra el tipo, el estado, el avance y, en una ruta, sus paradas pendientes (en orden alfabético; el recorrido lo da el mapa). Una ruta se ve por su vehículo y su fecha, con el avance en paradas, como en Inicio. Al tocarla se abre su flujo; las que no se trabajan en el teléfono lo dicen. De las cerradas se pueden consultar las rutas y las recepciones completadas.
-- Debajo de las abiertas están las listas de cada proceso de planta que puedes usar y **Agrupar residuos** (ver [Planta](#planta)).
+- Cada tarjeta muestra el tipo, el estado, el avance y, en una ruta, sus paradas pendientes (en orden alfabético; el recorrido lo da el mapa). Una ruta se ve por su vehículo y su fecha, con el avance en paradas, como en Inicio. Al tocarla se abre su flujo; las que no se trabajan en el teléfono lo dicen.
+- Debajo están las listas de cada proceso de planta que puedes usar y **Agrupar residuos** (ver [Planta](#planta)).
 
 Sin señal ves lo último que se consultó, con un aviso, más lo que hayas capturado en el teléfono. Una ruta se puede abrir sin señal si la app ya la había consultado.
 
