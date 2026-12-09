@@ -137,7 +137,14 @@ Se abre desde el encabezado.
 
 ## Más
 
-Tu perfil; **Red** (terceros); **Configuración** (instalaciones, tipos de residuo y embalajes); y **Ayuda**: sincronizar ahora, idioma, apariencia (claro, oscuro o la del sistema) y enviar diagnóstico a soporte. Al final, cerrar sesión.
+Tu perfil y, justo debajo, **Sincronización y soporte**:
+
+- **Sincronizar ahora:** envía lo pendiente y actualiza los datos; muestra cuándo se sincronizó, cuánto falta por enviar y si no hay conexión.
+- **Capturas no aceptadas:** las que el servidor no aceptó.
+- **Enviar diagnóstico a soporte:** envía o comparte un archivo sin contraseñas, fotos ni firmas.
+- **Compartir cola pendiente:** un respaldo con lo que aún no ha llegado, incluidas fotos y firmas, para enviarlo a soporte. Se activa cuando hay algo pendiente o no aceptado.
+
+Después, **Red** (terceros), **Configuración** (instalaciones, tipos de residuo y embalajes) y **Ajustes** (idioma y apariencia: claro, oscuro o la del sistema). Al final, cerrar sesión.
 
 ### Lo que se hace desde la web
 
