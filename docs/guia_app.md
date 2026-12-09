@@ -31,6 +31,8 @@ A la derecha está **Actividad**, con el número de cosas que esperan por ti: ca
 - Lo que tiene una flecha **›** se abre tocándolo: una tarjeta entera (una operación, un residuo) o un enlace como **Ver la carga**. Cada cosa se abre por un solo camino; la lista completa de operaciones está en su pestaña.
 - Los botones rellenos hacen algo: registrar, confirmar, continuar tu ruta.
 - Lo que no tiene flecha solo informa; por ejemplo, una operación que se trabaja desde la web lo dice en la tarjeta.
+- Al tocar, la pantalla se abre de inmediato. Si los datos todavía vienen en camino, ves la forma de la pantalla en gris y se completa sola; una ruta abre con su placa, su fecha y su avance mientras llegan las paradas.
+- Las listas muestran primero lo que viste la última vez y se actualizan solas (arriba dice **Actualizando…**). Si lo que ves tiene más de una hora, dice de cuándo es, por ejemplo **Datos de las 8:15**.
 
 ---
 
