@@ -102,10 +102,14 @@ Después las juntas por material en **Operaciones → Agrupar residuos**. Todo e
 
 ## Residuos
 
-Lo que hay en un lugar: tu sede o tu vehículo. El vehículo cuenta como un lugar más, igual que una sede.
+Lo que hay en un lugar: una de tus sedes o uno de tus vehículos. El vehículo cuenta como un lugar más, igual que una sede.
 
-- Si solo manejas un vehículo, Residuos abre de una vez en su carga, con la placa arriba.
-- Si tienes sede y vehículo, arriba eliges el lugar: tu sede o la placa. Abre en el vehículo si llevas carga y en la sede si no, y recuerda tu última elección mientras no cierres sesión.
+- El lugar se elige en el encabezado. La lista tiene tus **Sedes** y tus **Vehículos**, cada uno con su ícono: un pin para la sede y un camión para el vehículo. El encabezado muestra el ícono y el nombre de lo que estás viendo, así sabes si es una sede o un vehículo.
+- Los vehículos son los de este teléfono: cada placa con carga, **Sin vehículo** si cargaste algo sin placa, y el vehículo de tu ruta aunque vaya vacío (**Sin carga**).
+- Elegir una sede la deja como tu sede para Nuevo y Operaciones. Elegir un vehículo no cambia tu sede: solo cambia lo que ves en Residuos.
+- Si solo tienes un lugar, se muestra fijo y no hay nada que elegir.
+- Residuos abre en el vehículo de tu ruta si lleva carga, si no en el primer vehículo con carga, y si no llevas nada, en tu sede. Recuerda tu última elección mientras no cierres sesión.
+- Desde Inicio, tocar una sede o un vehículo en *Dónde están tus residuos* abre Residuos en ese lugar.
 
 La lista es igual en los dos lugares: el total arriba y una tarjeta por tipo de residuo con la cantidad, los kilos, lo más antiguo y la marca **Peligroso**. Toca la tarjeta para ver los residuos de ese tipo.
 
