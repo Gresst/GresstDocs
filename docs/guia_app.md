@@ -28,7 +28,7 @@ A la derecha está **Actividad**, con el número de cosas que esperan por ti: ca
 
 ### Cómo se navega
 
-- Lo que tiene una flecha **›** se abre tocándolo: una tarjeta entera (una operación, un residuo) o un enlace como **Ir a Operaciones**.
+- Lo que tiene una flecha **›** se abre tocándolo: una tarjeta entera (una operación, un residuo) o un enlace como **Ver la carga**. Cada cosa se abre por un solo camino; la lista completa de operaciones está en su pestaña.
 - Los botones rellenos hacen algo: registrar, confirmar, continuar tu ruta.
 - Lo que no tiene flecha solo informa; por ejemplo, una operación que se trabaja desde la web lo dice en la tarjeta.
 
@@ -38,7 +38,7 @@ A la derecha está **Actividad**, con el número de cosas que esperan por ti: ca
 
 Inicio se arma con bloques, en este orden y solo los que te aplican:
 
-1. **Programado para hoy:** tus operaciones de hoy y las atrasadas que siguen abiertas, de cualquier tipo (ruta, recepción, planta). Primero las que están en curso y las atrasadas; cada una muestra su estado y te lleva a su flujo de trabajo. Una ruta se ve por su vehículo: la placa (y la descripción del vehículo) y debajo su fecha y lo que se hace; si no tiene vehículo asignado dice **Sin vehículo**. Su avance cuenta paradas, por ejemplo *1 de 3 paradas*. Toca la tarjeta para abrirla. Si solo tienes una, por ejemplo tu ruta, aparece desplegada con su avance y debajo un botón grande para continuarla. Las atrasadas que no has empezado no se listan aquí: una línea dice cuántas son y te lleva a **Operaciones → Atrasadas**. Quien supervisa puede alternar entre **Mío** y **Todo**; los demás ven lo suyo. **Ir a Operaciones** abre [Operaciones](#operaciones). Si no hay nada, el bloque no aparece.
+1. **Programado para hoy:** tus operaciones de hoy y las atrasadas que siguen abiertas, de cualquier tipo (ruta, recepción, planta). Primero las que están en curso y las atrasadas; cada una muestra su estado y te lleva a su flujo de trabajo. Una ruta se ve por su vehículo: la placa (y la descripción del vehículo) y debajo su fecha y lo que se hace; si no tiene vehículo asignado dice **Sin vehículo**. Su avance cuenta paradas, por ejemplo *1 de 3 paradas*. Toca la tarjeta para abrirla. Si solo tienes una, por ejemplo tu ruta, aparece destacada y con su avance. Las atrasadas que no has empezado no se listan aquí: una línea dice cuántas son y te lleva a **Operaciones → Atrasadas**. Quien supervisa puede alternar entre **Mío** y **Todo**; los demás ven lo suyo. La lista completa está en la pestaña [Operaciones](#operaciones). Si no hay nada, el bloque no aparece.
 2. **Tu sede:** un resumen de **lo que tienes aquí** (total aproximado, lo más antiguo y si pasó el umbral de días de la cuenta), con **Ver residuos de la sede**, que abre [Residuos](#residuos). Solo aparece a quien trabaja en una sede: un conductor sin sede asignada no tiene selector de sede ni este bloque.
 3. **En el vehículo:** cuántos residuos llevas cargados, con **Ver la carga**, y un aviso de los vehículos de tus rutas con **SOAT o tecnomecánica** vencidos, por vencer o sin registrar (hasta tres, y **Y N vehículos más**). Quien supervisa rutas ve el aviso de todos los vehículos. Solo si tienes un vehículo; si todo está en orden o no hay señal, el aviso no aparece.
 
