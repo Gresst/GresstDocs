@@ -32,7 +32,7 @@ A la derecha está **Actividad**, con el número de cosas que esperan por ti: ca
 
 Inicio se arma con bloques, en este orden y solo los que te aplican:
 
-1. **Programado para hoy:** tus operaciones de hoy y las atrasadas que siguen abiertas, de cualquier tipo (ruta, recepción, planta). Primero las que están en curso y las atrasadas; cada una muestra su estado y te lleva a su flujo de trabajo. Si solo tienes una, por ejemplo tu ruta, aparece desplegada con su avance y su siguiente paso. Quien supervisa puede alternar entre **Mío** y **Todo**; los demás ven lo suyo. **Ver todas** abre [Operaciones](#operaciones). Si no hay nada, el bloque no aparece.
+1. **Programado para hoy:** tus operaciones de hoy y las atrasadas que siguen abiertas, de cualquier tipo (ruta, recepción, planta). Primero las que están en curso y las atrasadas; cada una muestra su estado y te lleva a su flujo de trabajo. Una ruta se ve por su vehículo: la placa (y la descripción del vehículo) y debajo su fecha y lo que se hace; si no tiene vehículo asignado dice **Sin vehículo**. Su avance cuenta paradas, por ejemplo *1 de 3 paradas*. Si solo tienes una, por ejemplo tu ruta, aparece desplegada con su avance y su siguiente paso. Quien supervisa puede alternar entre **Mío** y **Todo**; los demás ven lo suyo. **Ver todas** abre [Operaciones](#operaciones). Si no hay nada, el bloque no aparece.
 2. **Tu sede:** un resumen de **lo que tienes aquí** (total aproximado, lo más antiguo y si pasó el umbral de días de la cuenta), con **Ver todo**, que abre [Residuos](#residuos).
 3. **En el vehículo:** cuántos residuos llevas cargados, con **Ver la carga**, y un aviso de los vehículos con **SOAT o tecnomecánica** vencidos, por vencer o sin registrar (hasta tres, y **Y N vehículos más**). Solo si tienes un vehículo; si todo está en orden o no hay señal, el aviso no aparece.
 
@@ -115,10 +115,10 @@ Se hace de a un residuo. Empieza con lo **disponible** y lo puedes bajar; agrega
 
 Todas las operaciones que puedes ver, de cualquier tipo, en un solo lugar.
 
-- **Abiertas:** las atrasadas, las de hoy y las de los próximos 30 días. **Cerradas:** las completadas y canceladas de los últimos 30 días.
+- **Abiertas:** las atrasadas, las de hoy y las de los próximos 30 días, agrupadas por día: **Atrasadas**, **Hoy**, **Mañana** y luego cada fecha. **Cerradas:** las completadas y canceladas de los últimos 30 días, agrupadas por su fecha planeada, de la más reciente a la más antigua (**Hoy**, **Ayer** y luego cada fecha).
 - Quien supervisa puede alternar entre **Mío** y **Todo**.
 - Puedes filtrar por lo que se hace: **Recoger y transportar**, **Recibir**, **Transformar**, **Guardar** o **Dar salida**.
-- Cada tarjeta muestra el tipo, el estado, el avance y la siguiente parada. Al tocarla se abre su flujo; las que no se trabajan en el teléfono lo dicen. De las cerradas se pueden consultar las rutas y las recepciones completadas.
+- Cada tarjeta muestra el tipo, el estado, el avance y la siguiente parada. Una ruta se ve por su vehículo y su fecha, con el avance en paradas, como en Inicio. Al tocarla se abre su flujo; las que no se trabajan en el teléfono lo dicen. De las cerradas se pueden consultar las rutas y las recepciones completadas.
 - Debajo de las abiertas están las listas de cada proceso de planta que puedes usar y **Agrupar residuos** (ver [Planta](#planta)).
 
 Sin señal ves lo último que se consultó, con un aviso, más lo que hayas capturado en el teléfono. Una ruta se puede abrir sin señal si la app ya la había consultado.
