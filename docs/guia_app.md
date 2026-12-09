@@ -130,7 +130,7 @@ Se hace de a un residuo. Empieza con lo **disponible** y lo puedes bajar; agrega
 
 Las operaciones abiertas que puedes ver, de cualquier tipo, en un solo lugar. Las cerradas no aparecen en la app: se consultan en la web.
 
-- Se abre en **Hoy**: lo planeado para hoy y lo que está en ejecución, aunque sea de otro día. Arriba hay tres fichas con su número: **Hoy**, **Atrasadas** (planeadas antes de hoy y sin empezar) y **Próximas** (hasta 30 días, agrupadas por día: **Mañana** y luego cada fecha). Tocas la ficha para verlas.
+- Se abre en **Hoy**: lo planeado para hoy y lo que está en ejecución, aunque sea de otro día. Arriba hay dos fichas con su número: **Hoy** y **Atrasadas** (planeadas antes de hoy y sin empezar); tocas la ficha para verlas. Lo planeado para días siguientes no aparece en la app: la app es para ejecutar lo pendiente, y lo próximo se consulta en la web.
 - Quien supervisa puede alternar entre **Mío** y **Todo**.
 - Si tienes más de un tipo de trabajo, puedes filtrar por lo que se hace: **Recoger y transportar**, **Recibir**, **Transformar**, **Guardar** o **Dar salida**.
 - Cada tarjeta muestra el tipo, el estado, el avance y, en una ruta, sus paradas pendientes (en orden alfabético; el recorrido lo da el mapa). Una ruta se ve por su vehículo y su fecha, con el avance en paradas: la tarjeta es igual a la de Inicio. El responsable aparece solo en **Todo**. Al tocar la tarjeta (con su flecha **›**) se abre su flujo; las que no se trabajan en el teléfono no tienen flecha y lo dicen.
