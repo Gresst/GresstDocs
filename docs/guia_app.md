@@ -16,7 +16,7 @@ Al abrir la app con sesión iniciada, verás abajo estas pestañas, con los mism
 - **Residuos** — lo que hay en tu sede y en tu vehículo. La ves si consultas el inventario de alguna sede o tienes un vehículo.
 - **Nuevo** (al centro) — crear algo: leer un QR, registrar generación, registrar una recepción o planear en planta. Aparece solo si puedes crear algo.
 - **Operaciones** — las operaciones abiertas y cerradas, de ruta y de planta. La ves si tienes rutas o planta.
-- **Más** — tu cuenta, terceros, configuración y ayuda.
+- **Más** — tu cuenta, terceros, configuración y ayuda. Su ícono son tus iniciales, así siempre ves con qué usuario estás conectado.
 
 La App muestra solo lo que tu rol permite: un **Conductor** ve sus rutas y lo que lleva en el vehículo, quien tiene **Generación** registra en su sede, y el **Operario** ejecuta cualquier operación menos Ajuste; planear, reabrir una ruta o una recepción y cancelar aparecen solo si tu rol lo permite ([qué permite cada rol](guia_webapp.md#qué-permite-cada-rol)). Si algo que capturaste sin conexión se rechaza por permisos, queda como **no aceptado** con el motivo (ver más abajo).
 
