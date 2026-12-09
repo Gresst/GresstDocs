@@ -28,7 +28,7 @@ A la derecha está **Actividad**, con el número de cosas que esperan por ti: ca
 
 ### Cómo se navega
 
-- Lo que tiene una flecha **›** se abre tocándolo: una tarjeta entera (una operación, un residuo) o un enlace como **Ver la carga**. Cada cosa se abre por un solo camino; la lista completa de operaciones está en su pestaña.
+- Lo que tiene una flecha **›** se abre tocándolo: una tarjeta entera (una operación, un residuo, el bloque **Tu sede** o **En el vehículo** de Inicio) o un enlace suelto, fuera de una tarjeta, como **N atrasadas sin empezar**. Cada cosa se abre por un solo camino; la lista completa de operaciones está en su pestaña.
 - Los botones rellenos hacen algo: registrar, confirmar, continuar tu ruta.
 - Lo que no tiene flecha solo informa; por ejemplo, una operación que se trabaja desde la web lo dice en la tarjeta.
 - Al tocar, la pantalla se abre de inmediato. Si los datos todavía vienen en camino, ves la forma de la pantalla en gris y se completa sola; una ruta abre con su placa, su fecha y su avance mientras llegan las paradas.
@@ -41,8 +41,8 @@ A la derecha está **Actividad**, con el número de cosas que esperan por ti: ca
 Inicio se arma con bloques, en este orden y solo los que te aplican:
 
 1. **Programado para hoy:** tus operaciones de hoy y las atrasadas que siguen abiertas, de cualquier tipo (ruta, recepción, planta). Primero las que están en curso y las atrasadas; cada una muestra su estado y te lleva a su flujo de trabajo. Una ruta se ve por su vehículo: la placa (y la descripción del vehículo) y debajo su fecha y lo que se hace; si no tiene vehículo asignado dice **Sin vehículo**. Su avance cuenta paradas, por ejemplo *1 de 3 paradas*. Toca la tarjeta para abrirla. Si solo tienes una, por ejemplo tu ruta, aparece destacada y con su avance. Las atrasadas que no has empezado no se listan aquí: una línea dice cuántas son y te lleva a **Operaciones → Atrasadas**. Quien supervisa puede alternar entre **Mío** y **Todo**; los demás ven lo suyo. La lista completa está en la pestaña [Operaciones](#operaciones). Si no hay nada, el bloque no aparece.
-2. **Tu sede:** un resumen de **lo que tienes aquí** (total aproximado, lo más antiguo y si pasó el umbral de días de la cuenta), con **Ver residuos de la sede**, que abre [Residuos](#residuos). Solo aparece a quien trabaja en una sede: un conductor sin sede asignada no tiene selector de sede ni este bloque.
-3. **En el vehículo:** cuántos residuos llevas cargados, con **Ver la carga**, y un aviso de los vehículos de tus rutas con **SOAT o tecnomecánica** vencidos, por vencer o sin registrar (hasta tres, y **Y N vehículos más**). Quien supervisa rutas ve el aviso de todos los vehículos. Solo si tienes un vehículo; si todo está en orden o no hay señal, el aviso no aparece.
+2. **Tu sede:** un resumen de **lo que tienes aquí** (total aproximado, lo más antiguo y si pasó el umbral de días de la cuenta), Toca la tarjeta para abrir [Residuos](#residuos) en tu sede. Solo aparece a quien trabaja en una sede: un conductor sin sede asignada no tiene selector de sede ni este bloque.
+3. **En el vehículo:** cuántos residuos llevas cargados (toca la tarjeta para abrir [Residuos](#residuos) en el vehículo) y un aviso de los vehículos de tus rutas con **SOAT o tecnomecánica** vencidos, por vencer o sin registrar (hasta tres, y **Y N vehículos más**). Quien supervisa rutas ve el aviso de todos los vehículos. Solo si tienes un vehículo; si todo está en orden o no hay señal, el aviso no aparece.
 
 Si todavía no tienes rutas, sede ni vehículo asignados, Inicio te lo dice: se llena con lo que te asignen.
 
@@ -100,7 +100,14 @@ Después las juntas por material en **Operaciones → Agrupar residuos**. Todo e
 
 ## Residuos
 
-Lo que hay en tu sede y, si llevas carga, en tu vehículo. Tiene dos pestañas, **Residuos** y **Materiales**, y agrupa por tipo y antigüedad. Cada línea muestra la cantidad, lo **disponible** y lo **comprometido** en solicitudes, y las marcas **Peligroso** y **Más de N días**. Lo que registraste sin señal aparece como **por enviar**.
+Lo que hay en un lugar: tu sede o tu vehículo. El vehículo cuenta como un lugar más, igual que una sede.
+
+- Si solo manejas un vehículo, Residuos abre de una vez en su carga, con la placa arriba.
+- Si tienes sede y vehículo, arriba eliges el lugar: tu sede o la placa. Abre en el vehículo si llevas carga y en la sede si no, y recuerda tu última elección mientras no cierres sesión.
+
+La lista es igual en los dos lugares: el total arriba y una tarjeta por tipo de residuo con la cantidad, los kilos, lo más antiguo y la marca **Peligroso**. Toca la tarjeta para ver los residuos de ese tipo.
+
+En la sede hay dos pestañas, **Residuos** y **Materiales**; cada tarjeta muestra lo **disponible** y lo **comprometido** en solicitudes y la marca **Más de N días**, y lo que registraste sin señal aparece como **por enviar**. En el vehículo, cada residuo dice dónde se recogió (tercero y sede), sus cantidades, adónde va y hace cuánto se recogió; si algo no se registró, lo dice (**Sin tipo**, **Origen sin registrar**). La carga del vehículo sale del teléfono: funciona sin señal y cambia al recoger y entregar en las paradas.
 
 ### Agrupar varios residuos
 
@@ -209,12 +216,6 @@ También puedes agregar un **residuo no planeado** con el botón "+": es un resi
 El mapa muestra cada parada como un pin (con color según su estado) y la ruta calculada desde tu ubicación actual hasta las paradas pendientes. Tocar un pin abre los residuos de esa parada; también puedes agregar una parada no planeada desde aquí.
 
 **Importante:** si usas la app en **Expo Go** (sin instalación nativa completa) o en la **versión web**, el mapa no está disponible — verás un mensaje indicándolo en vez del mapa real. Para tener mapa y GPS necesitas la versión instalada de la app (build nativa).
-
----
-
-## Inventario del camión
-
-En **Residuos** y en el bloque **En el vehículo** de Inicio ves lo que llevas cargado: tipo de residuo, tercero/instalación de origen y cantidades. Tiene buscador y puedes deslizar hacia abajo para actualizar ("pull to refresh").
 
 ---
 
