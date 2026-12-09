@@ -22,7 +22,7 @@ La App muestra solo lo que tu rol permite: un **Conductor** ve sus rutas y lo qu
 
 ### Encabezado: sede y Actividad
 
-Si tienes varias sedes asignadas, eliges la sede en el encabezado. Con una sola sede, viene fija y no hay selector.
+Si tienes varias sedes asignadas, eliges la sede en el encabezado. Con una sola sede, viene fija y no hay selector. Si no trabajas en una sede (por ejemplo, solo conduces), el encabezado muestra el nombre de la pestaña.
 
 A la derecha está **Actividad**, con el número de cosas que esperan por ti: capturas por enviar y capturas no aceptadas (ver [Actividad](#actividad)). Dentro de cualquier pantalla, el encabezado muestra además cómo volver.
 
@@ -124,7 +124,7 @@ Las operaciones abiertas que puedes ver, de cualquier tipo, en un solo lugar. La
 - Se abre en **Hoy**: lo planeado para hoy y lo que está en ejecución, aunque sea de otro día. Arriba hay tres fichas con su número: **Hoy**, **Atrasadas** (planeadas antes de hoy y sin empezar) y **Próximas** (hasta 30 días, agrupadas por día: **Mañana** y luego cada fecha). Tocas la ficha para verlas.
 - Quien supervisa puede alternar entre **Mío** y **Todo**.
 - Si tienes más de un tipo de trabajo, puedes filtrar por lo que se hace: **Recoger y transportar**, **Recibir**, **Transformar**, **Guardar** o **Dar salida**.
-- Cada tarjeta muestra el tipo, el estado, el avance y, en una ruta, sus paradas pendientes (en orden alfabético; el recorrido lo da el mapa). Una ruta se ve por su vehículo y su fecha, con el avance en paradas, como en Inicio. Al tocar la tarjeta (con su flecha **›**) se abre su flujo; las que no se trabajan en el teléfono no tienen flecha y lo dicen.
+- Cada tarjeta muestra el tipo, el estado, el avance y, en una ruta, sus paradas pendientes (en orden alfabético; el recorrido lo da el mapa). Una ruta se ve por su vehículo y su fecha, con el avance en paradas: la tarjeta es igual a la de Inicio. El responsable aparece solo en **Todo**. Al tocar la tarjeta (con su flecha **›**) se abre su flujo; las que no se trabajan en el teléfono no tienen flecha y lo dicen.
 - Debajo están las listas de cada proceso de planta que puedes usar y **Agrupar residuos** (ver [Planta](#planta)).
 
 Sin señal ves lo último que se consultó, con un aviso, más lo que hayas capturado en el teléfono. Una ruta se puede abrir sin señal si la app ya la había consultado.
