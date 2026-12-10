@@ -125,17 +125,17 @@ Si atiendes las sedes de un cliente, puedes hacer todo el recorrido **a su nombr
 
 ### Preparar las sedes
 
-En **Configuración → Terceros**, abre la ficha del cliente y entra a **Instalaciones**:
+En **Red → Terceros**, abre la ficha del cliente y entra a **Instalaciones**:
 
 - Activa **Genera** en las sedes donde se arman pacas y **Acopio** en la sede del cliente donde se guardan.
 - Crea e imprime el **QR** de cada punto, igual que el de [tus propias sedes](#_1-el-qr-de-cada-sede).
 
 ### Leer, pesar y agrupar
 
-- Al leer el QR de un punto de un cliente, la App muestra **de qué cliente es** y ofrece solo los **acopios de ese cliente**. Si no tienes ninguno de sus acopios asignado, lo dice y no registra.
+- Al leer el QR de un punto de un cliente, la App pasa a **trabajar para ese cliente** (lo dice en un aviso), muestra **de qué cliente es** y ofrece solo los **acopios de ese cliente**. Si no tienes ninguno de sus acopios asignado, lo dice y no registra. Leer después el QR de una sede tuya te devuelve a **Mi empresa**.
 - Las pacas quedan registradas a nombre del cliente, en su acopio. El punto y el acopio tienen que ser del mismo cliente.
 - Se agrupan como los demás: misma sede, mismo material y mismo dueño. Nunca se juntan residuos de dos clientes, ni los tuyos con los de un cliente.
-- En el WebApp, **Residuos** muestra la columna **Cliente** y se puede filtrar por cliente.
+- Para ver sus residuos, elige el cliente en **Trabajando para**, en el encabezado del [WebApp](guia_webapp.md#trabajando-para) o de la [App](guia_app.md#trabajando-para-un-cliente): Residuos muestra entonces solo sus sedes. En **Mi empresa** aparecen solo cuando ya van en tus vehículos o están en tus plantas, con la columna **Cliente**.
 
 ### Pedir el transporte
 
@@ -143,14 +143,14 @@ La solicitud de transporte la creas tú para el cliente, con origen en su acopio
 
 | Acción | Dónde | Qué hace |
 |--------|-------|----------|
-| **Agrupar y pedir transporte** | App y WebApp, en **Residuos** | Agrupa cada material y lo deja en la solicitud, en un solo paso |
-| **Pedir transporte** | WebApp, en **Residuos** o desde el formulario de la solicitud | Pide los residuos tal como están |
+| **Agrupar y pedir transporte** | App y WebApp, en **Residuos**, trabajando para el cliente | Agrupa cada material y lo deja en la solicitud, en un solo paso |
+| **Pedir transporte** | WebApp, desde el formulario de la solicitud | Pide los residuos tal como están |
 
 Cómo funciona está en [Pedir transporte para un cliente](solicitudes.md#pedir-transporte-para-un-cliente). Al cargar en el acopio se carga ese mismo residuo, con su origen por punto, y sigue a nombre del cliente en el vehículo y en la planta.
 
 ### Certificado y totales
 
-El [certificado](certificados.md#anexo-por-punto-generador) que le emites puede traer los kilos por punto y material. En **Indicadores → Reportes → Por punto** puedes filtrar por cliente.
+El [certificado](certificados.md#anexo-por-punto-generador) que le emites puede traer los kilos por punto y material. Trabajando para el cliente, **Indicadores → Reportes → Por punto** muestra solo lo suyo.
 
 ---
 

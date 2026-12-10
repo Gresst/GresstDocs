@@ -67,9 +67,33 @@ Si solo tienes acceso a Inicio, la columna de secciones no se muestra. Puedes de
 
 En el encabezado, **Buscar por código** recibe el texto de un [código QR](catalogos.md#código-qr-de-un-registro) y te lleva al registro: la ficha del tercero o del empleado, o el formulario sobre la lista de su catálogo. Si el código está anulado ves el motivo; si no es de tu cuenta, *Código no reconocido*; y si no tienes permiso para ver ese registro, solo de qué tipo es.
 
+### Trabajando para
+
+Si atiendes sedes de clientes, a la izquierda del encabezado aparece **Trabajando para**. Ahí eliges desde qué empresa ves toda la aplicación: **Mi empresa** o uno de tus **Clientes que operas**, cada uno con el número de sus sedes. Con muchos clientes tiene búsqueda y muestra primero los últimos que usaste; **Ver todos en Red** abre la lista completa.
+
+- **Mi empresa:** lo tuyo. Las sedes de tus clientes y los residuos que están en ellas no aparecen. Lo que llevas de un cliente en tus vehículos o tienes en tus plantas sí, porque transportar y recibir es tu trabajo: en Residuos lleva la columna **Cliente**, con su filtro.
+- **Un cliente:** toda la aplicación muestra solo lo de ese cliente. Debajo del encabezado una franja dice *Trabajando para* y su nombre, con **Volver a Mi empresa**, que te deja en la misma página.
+
+| Sección | Trabajando para un cliente |
+|---|---|
+| **Inicio** | Sus sedes y los kilos de cada una |
+| **Residuos** | Sus sedes y lo que hay en ellas, con el punto de origen. Para lo marcado: **Agrupar** y **Agrupar y pedir transporte** |
+| **Solicitudes** | Las que creaste para ese cliente |
+| **Documentos** | Los certificados que le emitiste |
+| **Indicadores** | **Reportes → Por punto**, de ese cliente |
+| **Operaciones**, **Red**, **Configuración**, **Administración** | No aparecen: son de tu empresa |
+
+Si abres un enlace a una sección que no aparece, ves *Esta sección es de Mi empresa* con **Ir a Mi empresa**. Lo que haces trabajando para un cliente queda a su nombre.
+
+Lo que elijas se recuerda en ese navegador. La dirección de la página lleva el cliente: si la copias y la compartes, se abre trabajando para ese cliente; si quien la abre no atiende a ese cliente, entra en **Mi empresa** con el aviso *No tienes acceso a ese cliente*. Si todas tus sedes son de un mismo cliente, entras trabajando para él y no hay nada que elegir. Si no atiendes sedes de clientes, no hay selector.
+
+También entras a un cliente desde **Red → Terceros**, en su ficha ([más abajo](#red)).
+
+Si tu cuenta trabaja para varios proveedores, el mismo control los lista bajo *Gestores para los que trabajas*: ahí eliges con cuál trabajas ([Subcuentas](guia_subcuentas.md#trabajar-con-varios-proveedores)).
+
 ### Selector de área
 
-Si puedes ver más de una sede, arriba aparece el **selector de área**: **Toda la cuenta**, o un departamento, un municipio o una sede (cada grupo tiene búsqueda, útil con cientos de sedes). Lo que elijas filtra Inicio y Residuos, y se recuerda la próxima vez que entres. Solo ofrece sedes que puedes ver. Si solo ves una sede, no hay selector.
+Si puedes ver más de una sede, arriba aparece el **selector de área**: **Toda la cuenta**, o un departamento, un municipio o una sede (cada grupo tiene búsqueda, útil con cientos de sedes). Lo que elijas filtra Inicio y Residuos, y se recuerda la próxima vez que entres. Solo ofrece sedes que puedes ver, y solo las de la empresa para la que trabajas. Si solo ves una sede, no hay selector.
 
 ---
 
@@ -116,10 +140,8 @@ La barra tiene solo lo que se hace de una vez, sin confirmar ni tomar evidencias
 | **Agrupar** | 2 o más | Todos de la **misma sede**, el **mismo material** y el **mismo dueño**. Ninguno puede estar comprometido en una solicitud abierta: se agrupan enteros |
 | **Pedir recogida** | 1 o más | Necesita un proveedor conectado que recoja. Todos en **una sola sede**, que es el punto de recolección |
 | **Pedir recepción** | 1 o más | Necesita un proveedor conectado que reciba. Todos en **una sola sede**, que es desde donde los llevas |
-| **Pedir transporte** | 1 o más | Residuos de **un solo cliente** en **una sede suya** |
-| **Agrupar y pedir transporte** | 1 o más | Igual que el anterior; agrupa cada material, así que admite varios materiales a la vez |
 
-Los residuos de un cliente no se piden a un proveedor: para ellos están las dos últimas acciones ([Pedir transporte para un cliente](solicitudes.md#pedir-transporte-para-un-cliente)). Cuando en la lista hay residuos de clientes aparece la columna **Cliente**, con su filtro.
+Trabajando para un cliente, la barra tiene solo **Agrupar** y **Agrupar y pedir transporte**, que agrupa cada material y lo deja en una solicitud de transporte para ese cliente; admite varios materiales a la vez y, con un solo residuo marcado, solo pide el transporte ([Pedir transporte para un cliente](solicitudes.md#pedir-transporte-para-un-cliente)). Los residuos de un cliente no se piden a un proveedor.
 
 - **Agrupar** abre un formulario con los residuos marcados. El resultado es del mismo material y no se elige; sus cifras empiezan siendo la **suma** y las puedes bajar (la diferencia queda como **merma**). Puedes quitar un residuo sin volver a la lista.
 - **Pedir recogida** y **Pedir recepción** abren una solicitud nueva con un ítem por residuo y su sede como origen; la completas y la envías como cualquier [solicitud](#solicitudes). En una recepción indicas además quién entrega y con qué vehículo.
@@ -284,10 +306,12 @@ Ver [Certificados y documentos](certificados.md).
 
 **Terceros** es la ficha de cada empresa con la que trabajas, sea cliente, proveedor o ambos. Cada tarjeta de la lista lleva una insignia (**Conectado**, **Invitación enviada**, **Por responder**, **Subcuenta**) que dice cómo estás relacionado con esa empresa; sus acciones están en la ficha, en **Resumen → Relación**. En la ficha de un tercero conectado, el nombre y la identificación vienen de su cuenta. También ahí revisas lo que ese cliente te envía (correspondencias) y lo que tu proveedor tiene registrado de tu empresa, que puedes adoptar como propio. Ver [Empresas e identidad](identidad.md) y [Trabajar conectados](guia_conexiones.md).
 
+La pestaña **Tipos de residuo** de la ficha es el catálogo de ese tercero, no sus residuos. Si atiendes sedes de ese cliente, su **Resumen** muestra lo que tienes con él: sus sedes, los kilos de sus residuos, sus solicitudes abiertas y sus certificados. Cada cifra abre esa sección [trabajando para el cliente](#trabajando-para), y **Trabajar para este cliente** abre sus Residuos.
+
 ![Listado de terceros con identificación, tipo, dirección, contacto y relación](img/webapp-configuracion-persona.png)
 
 - **Nueva subcuenta** (solo Administrador) crea la cuenta de un cliente que tú administras; **Convertir en subcuenta** (en la tarjeta **Relación** de su ficha) hace lo mismo con un tercero que ya tienes. En la lista, su tarjeta lleva la insignia **Subcuenta** y su ficha ofrece **Cuenta propia** en lugar de invitarla. Su ficha es de solo lectura; en **Resumen**, la tarjeta **Subcuenta** tiene los botones **Cuenta propia** y **Desactivar**. Ver [Subcuentas](guia_subcuentas.md).
-- **Si tu cuenta es una subcuenta:** el menú se reduce a lo que usa una subcuenta, y **Residuos** es el catálogo de tu proveedor, en solo lectura, con el aviso *Tu catálogo lo administra [proveedor]*. Si trabajas con varios proveedores, al entrar eliges uno y lo cambias desde el menú de usuario. Ver [Subcuentas](guia_subcuentas.md#si-eres-la-subcuenta).
+- **Si tu cuenta es una subcuenta:** el menú se reduce a lo que usa una subcuenta, y **Residuos** es el catálogo de tu proveedor, en solo lectura, con el aviso *Tu catálogo lo administra [proveedor]*. Si trabajas con varios proveedores, al entrar eliges uno y lo cambias en el encabezado, en [Trabajando para](#trabajando-para). Ver [Subcuentas](guia_subcuentas.md#si-eres-la-subcuenta).
 
 ---
 
