@@ -119,8 +119,8 @@ Si la cuenta no configuró nada, el formulario ofrece todas las opciones.
 
 Cuando guardas residuos de un cliente en una sede suya, creas la solicitud de transporte **por él**, con origen en esa sede y un ítem por residuo. Cada ítem reserva su saldo mientras la solicitud está abierta. Los residuos de un cliente no se piden a un proveedor.
 
-- **Pedir transporte** (WebApp): desde **Residuos**, marca residuos de un solo cliente en una sola sede; se abre la solicitud con esos ítems. También puedes elegirlos desde el formulario de la solicitud.
-- **Agrupar y pedir transporte** (App y WebApp): agrupa cada material (uno con un solo residuo va tal cual) y lo deja en la solicitud, todo junto o nada. Solo eliges la **fecha de recolección**, hoy por defecto y nunca pasada.
+- **Pedir transporte** (WebApp): en el formulario de la solicitud, elige residuos de un solo cliente en una sola sede; cada uno es un ítem.
+- **Agrupar y pedir transporte** (App y WebApp, en **Residuos** [trabajando para el cliente](guia_webapp.md#trabajando-para)): agrupa cada material (uno con un solo residuo va tal cual) y lo deja en la solicitud, todo junto o nada. Solo eliges la **fecha de recolección**, hoy por defecto y nunca pasada.
 
 Con **Agrupar y pedir transporte** Gresst decide a qué solicitud va:
 

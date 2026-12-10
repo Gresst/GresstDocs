@@ -82,7 +82,7 @@ Tu menú muestra lo que necesitas para trabajar con tus proveedores: almacenamie
 - Otro proveedor puede **conectarse** con tu subcuenta: te invita, como a cualquier cuenta. Tu proveedor principal sigue administrando tu cuenta y tu catálogo.
 - Con ese otro proveedor trabajas como un [cliente conectado](guia_conexiones.md): tus tipos de residuo (los de tu proveedor principal) se corresponden con los suyos, y esa correspondencia la confirma él, que recibe.
 - Si tienes varios proveedores, al entrar Gresst te pide **elegir con cuál trabajas**. Lo que cada proveedor tiene de ti (solicitudes, entregas, certificados y sus registros de tu empresa) solo se ve mientras trabajas con él; tus propios datos se ven siempre.
-- Para cambiar de proveedor, elígelo en el **menú de usuario**: la aplicación se recarga con el nuevo.
+- Para cambiar de proveedor, elígelo en el encabezado, en **Trabajando para**, bajo *Gestores para los que trabajas*: la aplicación se recarga con el nuevo.
 - Debajo del encabezado verás *Conectado a [proveedor]*: el proveedor con el que trabajas en esa sesión.
 
 ---
@@ -101,4 +101,4 @@ Tu menú muestra lo que necesitas para trabajar con tus proveedores: almacenamie
 
 **Quiero trabajar con otro proveedor.** Ese proveedor puede invitar a tu cuenta y conectarse contigo; tu proveedor principal sigue administrándola. Si prefieres llevar tu propio catálogo, pídele a tu proveedor principal que la haga independiente.
 
-**No veo las solicitudes o los certificados de uno de mis proveedores.** Estás trabajando con otro. Cambia de proveedor en el menú de usuario.
+**No veo las solicitudes o los certificados de uno de mis proveedores.** Estás trabajando con otro. Cambia de proveedor en **Trabajando para**, en el encabezado.

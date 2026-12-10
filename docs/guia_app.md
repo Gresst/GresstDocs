@@ -24,6 +24,15 @@ La App muestra solo lo que tu rol permite: un **Conductor** ve sus rutas y lo qu
 
 Si tienes varias sedes asignadas, eliges la sede en el encabezado de Residuos, Nuevo y Operaciones. Con una sola sede, viene fija y no hay selector. Si no trabajas en una sede (por ejemplo, solo conduces), el encabezado muestra el nombre de la pestaña. Inicio no tiene selector: muestra todas tus sedes a la vez.
 
+### Trabajando para un cliente
+
+Si atiendes sedes de clientes, el selector del encabezado empieza por **Trabajando para**: **Mi empresa** o uno de tus **Clientes que operas**, cada uno con su número de sedes. Después eliges la sede de esa empresa. En Inicio el selector muestra solo la empresa.
+
+- **Mi empresa:** tus sedes y tus vehículos. Las sedes de tus clientes no aparecen.
+- **Un cliente:** la App muestra solo lo de ese cliente, y en todas las pantallas una franja dice *Trabajando para* y su nombre, con **Volver a Mi empresa**. Las pestañas son **Inicio** (sus sedes y sus kilos), **Residuos** (lo que hay en sus sedes; con lo marcado, **Agrupar** y **Agrupar y pedir transporte**), **Nuevo** solo si tiene un acopio (leer el QR y registrar pacas) y **Más** (tu perfil, sincronización, ajustes y cerrar sesión). Operaciones, Red y Configuración son de tu empresa.
+
+Cada empresa recuerda su última sede, y el teléfono recuerda para quién trabajabas. Lo que capturas sin señal se envía a nombre de la empresa para la que trabajabas al capturarlo, aunque después cambies. Leer el QR de una sede también te cambia de empresa ([Leer un QR](#leer-un-qr)). Si todas tus sedes son de un mismo cliente, la App entra trabajando para él y no hay nada que elegir.
+
 A la derecha está **Actividad**, con el número de cosas que esperan por ti: capturas por enviar y capturas no aceptadas (ver [Actividad](#actividad)). Dentro de cualquier pantalla, el encabezado muestra además cómo volver.
 
 ### Cómo se navega
@@ -97,7 +106,7 @@ En el acopio, **Nuevo → Leer QR** (o **Leer QR de la sede** en la pantalla de 
 
 Sin señal, la App reconoce las sedes que ya conoce y lo que registres queda **por enviar**; para cualquier otro código hace falta conexión.
 
-Si la sede es de un **cliente**, la App dice de cuál y ofrece solo los acopios de ese cliente.
+Si la sede es de un **cliente** y no estás trabajando para él, la App pasa a ese cliente y a esa sede y te lo dice (*Ahora trabajas para* y su nombre); solo ofrece los acopios de ese cliente. Si lees el QR de una sede tuya mientras trabajas para un cliente, vuelves a **Mi empresa** con el mismo aviso.
 
 Después las juntas por material en **Operaciones → Agrupar residuos**. Todo el recorrido está en [QR de sedes y pacas](etiquetas.md).
 
@@ -132,7 +141,7 @@ Se agrupan dos o más residuos del **mismo material** y del **mismo dueño**, en
 
 ### Agrupar y pedir transporte
 
-En el acopio de un **cliente**, la barra de lo marcado tiene además **Agrupar y pedir transporte**. Con un solo residuo marcado no agrupa: solo pide el transporte.
+[Trabajando para un cliente](#trabajando-para-un-cliente), la barra de lo marcado tiene además **Agrupar y pedir transporte**. Con un solo residuo marcado no agrupa: solo pide el transporte.
 
 1. Entra al material (o usa **Sin agrupar**), **mantén presionado** un residuo y marca los demás.
 2. Toca **Agrupar y pedir transporte** y elige la **fecha de recolección** (hoy por defecto).
