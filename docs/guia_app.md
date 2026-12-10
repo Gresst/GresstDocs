@@ -114,13 +114,19 @@ Lo que hay en un lugar: una de tus sedes o uno de tus vehículos. El vehículo c
 - Residuos abre en el vehículo de tu ruta si lleva carga, si no en el primer vehículo con carga, y si no llevas nada, en tu sede. Recuerda tu última elección mientras no cierres sesión.
 - Desde Inicio, tocar una sede o un vehículo en *Dónde están tus residuos* abre Residuos en ese lugar.
 
-La lista es igual en los dos lugares: el total arriba y una tarjeta por tipo de residuo con la cantidad, los kilos, lo más antiguo y la marca **Peligroso**. Toca la tarjeta para ver los residuos de ese tipo.
+Arriba está el total del lugar. Debajo, **Agrupar por** elige cómo ves la lista, igual que en la web; no cambia el total y se recuerda mientras no cierres sesión:
+
+- **Tipo** (así abre): una tarjeta por tipo de residuo con la cantidad, los kilos, lo más antiguo y la marca **Peligroso**. Toca la tarjeta para ver los residuos de ese tipo.
+- **Antigüedad** (solo en una sede): una tarjeta por tramo de días, según el umbral de la cuenta, del más viejo al más nuevo. Con un umbral de 15 días son **Más de 30 días**, **De 16 a 30 días** y **Hasta 15 días**; un tramo sin residuos no aparece. Cada tarjeta dice cuántos kilos son peligrosos. Tócala para ver los residuos de ese tramo, cada uno con su tipo.
+- **Sin agrupar**: los residuos uno por uno, cada uno con su tipo. En una sede se cargan más a medida que bajas.
+
+**Agrupar por** solo cambia cómo se ve la lista. Para juntar varios residuos en uno, mira [Agrupar varios residuos](#agrupar-varios-residuos).
 
 En la sede hay dos pestañas, **Residuos** y **Materiales**; cada tarjeta muestra lo **disponible** y lo **comprometido** en solicitudes y la marca **Más de N días**, y lo que registraste sin señal aparece como **por enviar**. En el vehículo, cada residuo dice dónde se recogió (tercero y sede), sus cantidades, adónde va y hace cuánto se recogió; si algo no se registró, lo dice (**Sin tipo**, **Origen sin registrar**). La carga del vehículo sale del teléfono: funciona sin señal y cambia al recoger y entregar en las paradas.
 
 ### Agrupar varios residuos
 
-Entra a los residuos de un material en una sede y **mantén presionado** uno: queda marcado y aparece una barra abajo con cuántos marcaste, sus kilos y **Agrupar**. Con un toque marcas o desmarcas otros; al desmarcar el último, o con **Cancelar**, sales. Se marcan hasta 100 a la vez.
+En una sede, entra a los residuos de un tipo o de un tramo de antigüedad, o usa **Sin agrupar**, y **mantén presionado** uno: queda marcado y aparece una barra abajo con cuántos marcaste, sus kilos y **Agrupar**. Con un toque marcas o desmarcas otros; al desmarcar el último, o con **Cancelar**, sales. Se marcan hasta 100 a la vez, y lo marcado sigue marcado mientras bajas y se cargan más residuos.
 
 Se agrupan dos o más residuos del **mismo material** y del **mismo dueño**, en cualquiera de tus sedes, y ninguno comprometido en una solicitud abierta. Si lo marcado no lo permite, el botón queda desactivado con el motivo. **Agrupar** abre **Agrupar residuos** con lo marcado: las cifras empiezan siendo la suma y la diferencia que dejes queda como merma. Se llega a la misma pantalla desde **Operaciones → Agrupar residuos**.
 
@@ -128,7 +134,7 @@ Se agrupan dos o más residuos del **mismo material** y del **mismo dueño**, en
 
 En el acopio de un **cliente**, la barra de lo marcado tiene además **Agrupar y pedir transporte**. Con un solo residuo marcado no agrupa: solo pide el transporte.
 
-1. Entra al material, **mantén presionado** un residuo y marca los demás.
+1. Entra al material (o usa **Sin agrupar**), **mantén presionado** un residuo y marca los demás.
 2. Toca **Agrupar y pedir transporte** y elige la **fecha de recolección** (hoy por defecto).
 3. Toca **Pedir transporte**. Al terminar ves el número de la solicitud, si se creó o se amplió, y los kilos por punto.
 
