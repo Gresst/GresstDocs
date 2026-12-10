@@ -132,8 +132,10 @@ Toca un residuo: se abre una hoja con sus cifras, su dueño y de dónde viene, y
 - **Disponer:** en una planta que dispone residuos.
 - **Confinar:** en una de tus sedes que confina residuos.
 - **Corregir:** cambia sus cifras por las que tiene en realidad; pueden subir o bajar.
+- **Segregar** o **Digerir:** el residuo se convierte en otros; agregas cada uno con su tipo, sus cifras y, si quieres, otra de tus sedes donde queda.
+- **Refinar:** el residuo se convierte en otro de un tipo que eliges, con sus cifras.
 
-Si el residuo no tiene nada disponible, el botón aparece desactivado con el motivo (corregir siempre se puede). Se hace de a un residuo. Al mover o dar salida empieza con lo **disponible** y lo puedes bajar; al corregir empieza con lo que tiene; agregas notas si quieres. Queda con el día de hoy, también sin señal, y si Gresst no lo acepta lo ves en [Capturas no aceptadas](#capturas-no-aceptadas). Mientras espera, el residuo dice **por enviar** y no se puede marcar ni sacar otra vez.
+Si el residuo no tiene nada disponible, el botón aparece desactivado con el motivo (corregir siempre se puede). Se hace de a un residuo. Al mover o dar salida empieza con lo **disponible** y lo puedes bajar; al corregir empieza con lo que tiene; al segregar, refinar o digerir, el residuo se usa completo; agregas notas si quieres. Queda con el día de hoy, también sin señal, y si Gresst no lo acepta lo ves en [Capturas no aceptadas](#capturas-no-aceptadas). Mientras espera, el residuo dice **por enviar** y no se puede marcar ni sacar otra vez; los residuos que salen y las cifras corregidas aparecen al sincronizar.
 
 Tratar o procesar un residuo se programa en la web; en la app se ejecuta desde **Operaciones** cuando está programado.
 
