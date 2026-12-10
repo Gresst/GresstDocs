@@ -126,12 +126,14 @@ Se agrupan dos o más residuos del **mismo material** y del **mismo dueño**, en
 
 Toca un residuo: se abre una hoja con sus cifras, su dueño y de dónde viene, y debajo un botón por cada cosa que puedes hacer con él, según lo que tu cuenta tiene habilitado y tú puedes hacer:
 
+- **Mover a un acopio:** a otra de tus sedes que acopia residuos.
 - **Entregar** o **Donar:** a un tercero. Eliges dónde lo recibe.
 - **Aprovechar:** en una planta que aprovecha residuos.
 - **Disponer:** en una planta que dispone residuos.
 - **Confinar:** en una de tus sedes que confina residuos.
+- **Corregir:** cambia sus cifras por las que tiene en realidad; pueden subir o bajar.
 
-Si el residuo no tiene nada disponible, el botón aparece desactivado con el motivo. Se hace de a un residuo. Empieza con lo **disponible** y lo puedes bajar; agregas notas si quieres. Queda con el día de hoy, también sin señal, y si Gresst no lo acepta lo ves en [Capturas no aceptadas](#capturas-no-aceptadas). Mientras espera, el residuo dice **por enviar** y no se puede marcar ni sacar otra vez.
+Si el residuo no tiene nada disponible, el botón aparece desactivado con el motivo (corregir siempre se puede). Se hace de a un residuo. Al mover o dar salida empieza con lo **disponible** y lo puedes bajar; al corregir empieza con lo que tiene; agregas notas si quieres. Queda con el día de hoy, también sin señal, y si Gresst no lo acepta lo ves en [Capturas no aceptadas](#capturas-no-aceptadas). Mientras espera, el residuo dice **por enviar** y no se puede marcar ni sacar otra vez.
 
 Tratar o procesar un residuo se programa en la web; en la app se ejecuta desde **Operaciones** cuando está programado.
 
