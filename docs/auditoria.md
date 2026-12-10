@@ -40,11 +40,30 @@ Cada cuenta ve **solo su propio historial**. Una cuenta conectada no ve los camb
 
 ## Cómo se consulta
 
+### Los cambios de un registro
+
 1. Entra al registro que quieres revisar (detalle de un tercero o de una instalación) y abre la pestaña **Historial**; en materiales, vehículos, embalajes y tratamientos usa **⋮ → Historial**.
 2. Los cambios aparecen del **más reciente al más antiguo**.
 3. Si hay muchos, usa **Ver más** para cargar los anteriores.
 
 Si el registro no tiene cambios, verás *Aún no hay cambios registrados para este registro*.
+
+### Todos los cambios de la cuenta
+
+Quien administra la cuenta tiene en el menú **Administración → Auditoría** una tabla con los cambios de todos los registros de la lista de arriba, del más reciente al más antiguo. Cada fila muestra:
+
+- **Fecha** del cambio.
+- **Registro:** de qué tipo es (tercero, instalación, material, vehículo, embalaje o tratamiento) y cuál.
+- **Usuario** que lo hizo, o *Sistema*, con *suplantado por* cuando aplica.
+- **Acción** y **Cambios** (cada campo con su valor anterior → su valor nuevo).
+
+Para encontrar un cambio:
+
+- **Tipo de registro:** muestra solo un tipo, por ejemplo solo vehículos.
+- **Desde** y **Hasta:** limitan las fechas.
+- **Buscar:** filtra por usuario, registro o campo.
+
+Si ningún cambio cumple los filtros, verás *No hay cambios registrados para los filtros elegidos*.
 
 ## Características
 
@@ -54,4 +73,4 @@ Si el registro no tiene cambios, verás *Aún no hay cambios registrados para es
 
 ## Para soporte
 
-Si alguien reporta que "un dato cambió solo", revisa primero la pestaña **Historial** del registro: indica el usuario, la fecha y el valor anterior. Si el cambio aparece como *Sistema* o no aparece, puede venir de una operación automática o de un cambio hecho fuera de Gresst; escálalo a ingeniería con el registro y la fecha aproximada.
+Si alguien reporta que "un dato cambió solo", revisa primero la pestaña **Historial** del registro: indica el usuario, la fecha y el valor anterior. Si no sabes qué registro fue, búscalo en **Administración → Auditoría** filtrando por tipo de registro y fechas. Si el cambio aparece como *Sistema* o no aparece, puede venir de una operación automática o de un cambio hecho fuera de Gresst; escálalo a ingeniería con el registro y la fecha aproximada.
