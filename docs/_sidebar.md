@@ -11,6 +11,7 @@
   * [Solicitudes](solicitudes.md)
   * [Certificados y documentos](certificados.md)
   * [Trazabilidad](trazabilidad.md)
+  * [Auditoría de cambios](auditoria.md)
 * Guías
   * [WebApp](guia_webapp.md)
   * [App móvil](guia_app.md)
@@ -21,4 +22,3 @@
 * Ayuda
   * [Soporte](procesos_operativos.md)
   * [Qué cubre este sitio](ownership.md)
-  * [Documentación de ingeniería](guia_tecnica.md)
