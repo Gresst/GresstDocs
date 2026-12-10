@@ -14,11 +14,11 @@ Al abrir la app con sesión iniciada, verás abajo estas pestañas, con los mism
 
 - **Inicio** — lo que te toca hoy, tu sede y tu vehículo.
 - **Residuos** — lo que hay en tu sede y en tu vehículo. La ves si consultas el inventario de alguna sede o tienes un vehículo.
-- **Nuevo** (al centro) — crear algo: leer un QR, registrar generación, registrar una recepción o planear en planta. Aparece solo si puedes crear algo.
+- **Nuevo** (al centro) — empezar algo: leer un QR, registrar generación o registrar una recepción. Aparece solo si puedes hacer alguna de esas cosas.
 - **Operaciones** — las operaciones abiertas y cerradas, de ruta y de planta. La ves si tienes rutas o planta.
 - **Más** — tu cuenta, terceros, configuración y ayuda. Su ícono son tus iniciales, así siempre ves con qué usuario estás conectado.
 
-La App muestra solo lo que tu rol permite: un **Conductor** ve sus rutas y lo que lleva en el vehículo, quien tiene **Generación** registra en su sede, y el **Operario** ejecuta cualquier operación menos Ajuste; planear, reabrir una ruta o una recepción y cancelar aparecen solo si tu rol lo permite ([qué permite cada rol](guia_webapp.md#qué-permite-cada-rol)). Si algo que capturaste sin conexión se rechaza por permisos, queda como **no aceptado** con el motivo (ver más abajo).
+La App muestra solo lo que tu rol permite: un **Conductor** ve sus rutas y lo que lleva en el vehículo, quien tiene **Generación** registra en su sede, y el **Operario** ejecuta cualquier operación menos Ajuste; reabrir una ruta o una recepción y cancelar aparecen solo si tu rol lo permite. La App ejecuta lo programado y lo que haces con tus residuos: planear y programar se hacen en la web, aunque tu rol permita planear ([qué permite cada rol](guia_webapp.md#qué-permite-cada-rol)). Si algo que capturaste sin conexión se rechaza por permisos, queda como **no aceptado** con el motivo (ver más abajo).
 
 ### Encabezado: sede y Actividad
 
@@ -58,12 +58,13 @@ Inicio u Operaciones → Operación → Paradas → Residuos de la parada → Co
 
 ## Nuevo
 
-El botón del centro reúne lo que puedes crear, según tus permisos:
+El botón del centro reúne lo que puedes empezar, según tus permisos:
 
 - **Leer QR**: el de una sede sirve para registrar pacas en un acopio; el de otro registro dice qué es.
 - **Registrar generación**.
 - **Registrar recepción** de lo que llega sin programar, si tu cuenta lo permite.
-- Planear **Tratamiento**, **Clasificación**, **Transferencia** o **Disposición** en planta.
+
+Tratar, clasificar, transferir o disponer se ejecuta en la App cuando está programado; se programa en la web. Para entregar o disponer residuos sueltos, márcalos en **Residuos**.
 
 Si solo puedes hacer una de estas cosas, el botón lleva su nombre y la abre directamente. Si puedes varias, dice **Nuevo** y las ofrece en una lista. La pantalla se abre sobre donde estabas, y al volver regresas al mismo lugar.
 
@@ -169,7 +170,7 @@ Después, **Red** (terceros), **Configuración** (instalaciones, tipos de residu
 
 ### Lo que se hace desde la web
 
-Algunas cosas se hacen desde el [WebApp](guia_webapp.md): pedir recolección o recepción, planear rutas, transformar (segregar, refinar, digerir), guardar y dar salida (acopio, ajuste, donación, aprovechamiento, confinamiento), la importación de registros desde un archivo, los certificados, los indicadores y la administración. La App se concentra en registrar, consultar lo que tienes y ejecutar tu ruta o tu planta.
+Algunas cosas se hacen desde el [WebApp](guia_webapp.md): pedir recolección o recepción, planear rutas y operaciones de planta, transformar (segregar, refinar, digerir), guardar y dar salida (acopio, ajuste, donación, aprovechamiento, confinamiento), la importación de registros desde un archivo, los certificados, los indicadores y la administración. La App se concentra en registrar, consultar lo que tienes y ejecutar tu ruta o tu planta.
 
 ---
 
@@ -250,12 +251,11 @@ En planta pasa lo mismo: al **Ejecutar**, la pantalla se cierra al instante y vu
 
 ## Planta
 
-Recepción, transferencia, disposición, tratamiento (y clasificación si tu cuenta la tiene). Una orden se abre desde **Inicio** o desde **Operaciones**; la lista de cada proceso está debajo de las operaciones abiertas, y planear o registrar una recepción sin programar está también en **Nuevo**. No es una ruta con paradas:
+Recepción, transferencia, disposición, tratamiento (y clasificación si tu cuenta la tiene). Una orden se abre desde **Inicio** o desde **Operaciones**; la lista de cada proceso está debajo de las operaciones abiertas, y registrar una recepción sin programar está también en **Nuevo**. No es una ruta con paradas:
 
-1. Ves las **órdenes** de ese proceso (planta + fecha).
-2. Si hace falta, **planeas** líneas sueltas a una planta y un día.
-3. **Capturas** cantidades (y composición en tratamiento/clasificación) en el teléfono, también **sin red**.
-4. **Cierras** la orden de una vez (todas las líneas capturadas); no se cierra residuo a residuo como el transporte. Al tocar **Ejecutar** la pantalla se cierra al instante; la orden dice **"Enviando…"** hasta que Gresst la recibe (ver [Capturas no aceptadas](#capturas-no-aceptadas) si algo no se acepta).
+1. Ves las **órdenes** de ese proceso (planta + fecha), programadas en la web.
+2. **Capturas** cantidades (y composición en tratamiento/clasificación) en el teléfono, también **sin red**.
+3. **Cierras** la orden de una vez (todas las líneas capturadas); no se cierra residuo a residuo como el transporte. Al tocar **Ejecutar** la pantalla se cierra al instante; la orden dice **"Enviando…"** hasta que Gresst la recibe (ver [Capturas no aceptadas](#capturas-no-aceptadas) si algo no se acepta).
 
 La descarga en un depósito propio **no** se hace aquí ni en tus rutas: la cierra **Recepción** de planta en WebApp ([§1.2.a](casos_entrada_salida_residuos.md)).
 
