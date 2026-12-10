@@ -85,6 +85,8 @@ Si atiendes sedes de clientes, a la izquierda del encabezado aparece **Trabajand
 
 Si abres un enlace a una sección que no aparece, ves *Esta sección es de Mi empresa* con **Ir a Mi empresa**. Lo que haces trabajando para un cliente queda a su nombre.
 
+En la historia del residuo (**Reportes → Trazabilidad** o *Ver historia*), la columna **Usuario** dice quién hizo cada acción y para quién: *Juan Pérez, para Alimentos HHH*.
+
 Lo que elijas se recuerda en ese navegador. La dirección de la página lleva el cliente: si la copias y la compartes, se abre trabajando para ese cliente; si quien la abre no atiende a ese cliente, entra en **Mi empresa** con el aviso *No tienes acceso a ese cliente*. Si todas tus sedes son de un mismo cliente, entras trabajando para él y no hay nada que elegir. Si no atiendes sedes de clientes, no hay selector.
 
 También entras a un cliente desde **Red → Terceros**, en su ficha ([más abajo](#red)).
