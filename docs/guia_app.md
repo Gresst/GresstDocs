@@ -28,8 +28,8 @@ A la derecha está **Actividad**, con el número de cosas que esperan por ti: ca
 
 ### Cómo se navega
 
-- Lo que tiene una flecha **›** se abre tocándolo: una tarjeta entera (una operación, un residuo, el bloque **Tu sede** o **En el vehículo** de Inicio) o un enlace suelto, fuera de una tarjeta, como **N atrasadas sin empezar**. Cada cosa se abre por un solo camino; la lista completa de operaciones está en su pestaña.
-- Los botones rellenos hacen algo: registrar, confirmar, continuar tu ruta.
+- Lo que tiene una flecha **›** se abre para verlo: una tarjeta entera (una operación, un residuo, una sede o un vehículo de Inicio, la lista de un proceso de planta) o una fila como **N operaciones atrasadas sin empezar**. Cada cosa se abre por un solo camino; la lista completa de operaciones está en su pestaña.
+- Lo que empieza o hace algo es un botón, con su ícono y un verbo: leer un QR, registrar, agrupar, confirmar. Los botones no llevan flecha.
 - Lo que no tiene flecha solo informa; por ejemplo, una operación que se trabaja desde la web lo dice en la tarjeta.
 - Al tocar, la pantalla se abre de inmediato. Si los datos todavía vienen en camino, ves la forma de la pantalla en gris y se completa sola; una ruta abre con su placa, su fecha y su avance mientras llegan las paradas.
 - Las listas muestran primero lo que viste la última vez y se actualizan solas (arriba dice **Actualizando…**). Si lo que ves tiene más de una hora, dice de cuándo es, por ejemplo **Datos de las 8:15**.
@@ -58,11 +58,11 @@ Inicio u Operaciones → Operación → Paradas → Residuos de la parada → Co
 
 ## Nuevo
 
-El botón del centro reúne lo que puedes empezar, según tus permisos:
+El botón del centro abre una hoja con un botón por cada cosa que puedes empezar, según tus permisos:
 
 - **Leer QR**: el de una sede sirve para registrar pacas en un acopio; el de otro registro dice qué es.
 - **Registrar generación**.
-- **Registrar recepción** de lo que llega sin programar, si tu cuenta lo permite.
+- **Registrar recepción sin programar**, de lo que llega sin estar programado, si tu cuenta lo permite.
 
 Tratar, clasificar, transferir o disponer se ejecuta en la App cuando está programado; se programa en la web. Para entregar o disponer residuos sueltos, márcalos en **Residuos**.
 
@@ -141,7 +141,7 @@ Las operaciones abiertas que puedes ver, de cualquier tipo, en un solo lugar. La
 - Quien supervisa puede alternar entre **Mío** y **Todo**.
 - Si tienes más de un tipo de trabajo, puedes filtrar por lo que se hace: **Recoger y transportar**, **Recibir**, **Transformar**, **Guardar** o **Dar salida**.
 - Cada tarjeta muestra el tipo, el estado, el avance y, en una ruta, sus paradas pendientes (en orden alfabético; el recorrido lo da el mapa). Una ruta se ve por su vehículo y su fecha, con el avance en paradas: la tarjeta es igual a la de Inicio. El responsable aparece solo en **Todo**. Al tocar la tarjeta (con su flecha **›**) se abre su flujo; las que no se trabajan en el teléfono no tienen flecha y lo dicen.
-- Debajo están las listas de cada proceso de planta que puedes usar y **Agrupar residuos** (ver [Planta](#planta)).
+- Debajo, en **Procesos de planta**, están las listas de cada proceso que puedes usar (el filtro de arriba decide cuáles se ven), y después el botón **Agrupar residuos** (ver [Planta](#planta)).
 
 Sin señal ves lo último que se consultó, con un aviso, más lo que hayas capturado en el teléfono. Una ruta se puede abrir sin señal si la app ya la había consultado.
 
