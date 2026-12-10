@@ -74,6 +74,15 @@ Tienes **3 días hábiles** (lunes a viernes). Si no respondes, la solicitud **s
 
 Aprobar y rechazar requiere el permiso de gestionar solicitudes a proveedores; ver la lista, el de consultarlas.
 
+### Crear solicitudes sin aprobación
+
+Si tu proveedor opera tus sedes y no quieres aprobar cada solicitud, abre su ficha en **Configuración → Terceros** y activa **El gestor crea mis solicitudes sin mi aprobación**. Conviene hacerlo al poner en marcha el servicio.
+
+- Desde ese momento, lo que tu proveedor confirme a tu nombre queda **listo para planear**.
+- Las solicitudes que ya estaban esperando tu aprobación **siguen esperándola**.
+- Solo tú puedes activarlo o apagarlo; tu proveedor ve si está activo. Empieza apagado.
+- Vale mientras estén conectados.
+
 ### El origen por punto de lo que pides
 
 Si lo que pides viene de [pacas de tus sedes](etiquetas.md), tu proveedor ve en cada ítem y en su entrega los kilos por punto:
@@ -118,6 +127,8 @@ Cuando confirmas una solicitud para un cliente conectado:
 - Queda **Esperando aprobación del cliente** y **no se puede ejecutar**.
 - El cliente recibe un correo y tiene **3 días hábiles** para aprobarla o rechazarla. Si no responde, se cancela.
 - Las solicitudes que el propio cliente te envía llegan como **borrador** a tu lista: no necesitan su aprobación. Cada ítem trae la correspondencia que él propuso con un tipo tuyo. La confirmas o la corriges antes de ejecutarla. Al corregir, Gresst sugiere los tipos que configuraste para ese cliente, los que comparten códigos (LER, Y, A/B, UN) o crear un tipo tuyo rellenado con el nombre y los códigos que él envió. Si el de él está marcado como peligroso y el tuyo no, hace falta una justificación.
+
+Si tu cliente [permitió crear solicitudes sin su aprobación](#crear-solicitudes-sin-aprobación), no espera: queda activa al confirmarla. Se activa una sola vez, desde su cuenta; inclúyelo en la puesta en marcha del servicio.
 
 Con clientes **sin cuenta** o no conectados, la solicitud queda activa al confirmarla.
 

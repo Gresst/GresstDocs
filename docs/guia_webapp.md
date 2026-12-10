@@ -116,6 +116,10 @@ La barra tiene solo lo que se hace de una vez, sin confirmar ni tomar evidencias
 | **Agrupar** | 2 o más | Todos de la **misma sede**, el **mismo material** y el **mismo dueño**. Ninguno puede estar comprometido en una solicitud abierta: se agrupan enteros |
 | **Pedir recogida** | 1 o más | Necesita un proveedor conectado que recoja. Todos en **una sola sede**, que es el punto de recolección |
 | **Pedir recepción** | 1 o más | Necesita un proveedor conectado que reciba. Todos en **una sola sede**, que es desde donde los llevas |
+| **Pedir transporte** | 1 o más | Residuos de **un solo cliente** en **una sede suya** |
+| **Agrupar y pedir transporte** | 1 o más | Igual que el anterior; agrupa cada material, así que admite varios materiales a la vez |
+
+Los residuos de un cliente no se piden a un proveedor: para ellos están las dos últimas acciones ([Pedir transporte para un cliente](solicitudes.md#pedir-transporte-para-un-cliente)). Cuando en la lista hay residuos de clientes aparece la columna **Cliente**, con su filtro.
 
 - **Agrupar** abre un formulario con los residuos marcados. El resultado es del mismo material y no se elige; sus cifras empiezan siendo la **suma** y las puedes bajar (la diferencia queda como **merma**). Puedes quitar un residuo sin volver a la lista.
 - **Pedir recogida** y **Pedir recepción** abren una solicitud nueva con un ítem por residuo y su sede como origen; la completas y la envías como cualquier [solicitud](#solicitudes). En una recepción indicas además quién entrega y con qué vehículo.

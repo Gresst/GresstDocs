@@ -23,6 +23,8 @@ El QR no identifica una paca en particular: sabes de qué punto viene cada kilo,
 
 ## El recorrido
 
+Este es el recorrido en tus sedes. Si las sedes son de un cliente que atiendes, mira [Las sedes de tus clientes](#las-sedes-de-tus-clientes).
+
 1. **Crear e imprimir el código** de cada sede que genera (WebApp).
 2. **Pegarlo** en las pacas, en la sede. Allí nadie usa Gresst.
 3. **Llevar** las pacas al acopio. Ese traslado se organiza por fuera de Gresst.
@@ -117,6 +119,41 @@ En el WebApp, **Indicadores → Reportes → Por punto**: eliges el periodo y, s
 
 ---
 
+## Las sedes de tus clientes
+
+Si atiendes las sedes de un cliente, puedes hacer todo el recorrido **a su nombre**, sin que nadie de su empresa tenga que registrar nada. Las sedes son suyas y los residuos quedan a su nombre; tú capturas.
+
+### Preparar las sedes
+
+En **Configuración → Terceros**, abre la ficha del cliente y entra a **Instalaciones**:
+
+- Activa **Genera** en las sedes donde se arman pacas y **Acopio** en la sede del cliente donde se guardan.
+- Crea e imprime el **QR** de cada punto, igual que el de [tus propias sedes](#_1-el-qr-de-cada-sede).
+
+### Leer, pesar y agrupar
+
+- Al leer el QR de un punto de un cliente, la App muestra **de qué cliente es** y ofrece solo los **acopios de ese cliente**. Si no tienes ninguno de sus acopios asignado, lo dice y no registra.
+- Las pacas quedan registradas a nombre del cliente, en su acopio. El punto y el acopio tienen que ser del mismo cliente.
+- Se agrupan como los demás: misma sede, mismo material y mismo dueño. Nunca se juntan residuos de dos clientes, ni los tuyos con los de un cliente.
+- En el WebApp, **Residuos** muestra la columna **Cliente** y se puede filtrar por cliente.
+
+### Pedir el transporte
+
+La solicitud de transporte la creas tú para el cliente, con origen en su acopio:
+
+| Acción | Dónde | Qué hace |
+|--------|-------|----------|
+| **Agrupar y pedir transporte** | App y WebApp, en **Residuos** | Agrupa cada material y lo deja en la solicitud, en un solo paso |
+| **Pedir transporte** | WebApp, en **Residuos** o desde el formulario de la solicitud | Pide los residuos tal como están |
+
+Cómo funciona está en [Pedir transporte para un cliente](solicitudes.md#pedir-transporte-para-un-cliente). Al cargar en el acopio se carga ese mismo residuo, con su origen por punto, y sigue a nombre del cliente en el vehículo y en la planta.
+
+### Certificado y totales
+
+El [certificado](certificados.md#anexo-por-punto-generador) que le emites puede traer los kilos por punto y material. En **Indicadores → Reportes → Por punto** puedes filtrar por cliente.
+
+---
+
 ## Quién puede qué
 
 | Para… | Necesitas poder… |
@@ -126,6 +163,7 @@ En el WebApp, **Indicadores → Reportes → Por punto**: eliges el periodo y, s
 | Leer un QR y registrar pacas | **Registrar generación**, y tener asignado el acopio |
 | Agrupar | **Consolidar** |
 | Pedir la disposición | **Administrar solicitudes enviadas** |
+| Pedir transporte para un cliente | **Administrar solicitudes recibidas** (y **Consolidar** si además agrupas), con Transporte habilitado |
 | Ver los totales por punto | **Ver la trazabilidad** |
 
 ## Cosas que conviene saber

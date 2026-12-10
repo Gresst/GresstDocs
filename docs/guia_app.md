@@ -97,6 +97,8 @@ En el acopio, **Nuevo → Leer QR** (o **Leer QR de la sede** en la pantalla de 
 
 Sin señal, la App reconoce las sedes que ya conoce y lo que registres queda **por enviar**; para cualquier otro código hace falta conexión.
 
+Si la sede es de un **cliente**, la App dice de cuál y ofrece solo los acopios de ese cliente.
+
 Después las juntas por material en **Operaciones → Agrupar residuos**. Todo el recorrido está en [QR de sedes y pacas](etiquetas.md).
 
 ---
@@ -121,6 +123,16 @@ En la sede hay dos pestañas, **Residuos** y **Materiales**; cada tarjeta muestr
 Entra a los residuos de un material en una sede y **mantén presionado** uno: queda marcado y aparece una barra abajo con cuántos marcaste, sus kilos y **Agrupar**. Con un toque marcas o desmarcas otros; al desmarcar el último, o con **Cancelar**, sales. Se marcan hasta 100 a la vez.
 
 Se agrupan dos o más residuos del **mismo material** y del **mismo dueño**, en cualquiera de tus sedes, y ninguno comprometido en una solicitud abierta. Si lo marcado no lo permite, el botón queda desactivado con el motivo. **Agrupar** abre **Agrupar residuos** con lo marcado: las cifras empiezan siendo la suma y la diferencia que dejes queda como merma. Se llega a la misma pantalla desde **Operaciones → Agrupar residuos**.
+
+### Agrupar y pedir transporte
+
+En el acopio de un **cliente**, la barra de lo marcado tiene además **Agrupar y pedir transporte**. Con un solo residuo marcado no agrupa: solo pide el transporte.
+
+1. Entra al material, **mantén presionado** un residuo y marca los demás.
+2. Toca **Agrupar y pedir transporte** y elige la **fecha de recolección** (hoy por defecto).
+3. Toca **Pedir transporte**. Al terminar ves el número de la solicitud, si se creó o se amplió, y los kilos por punto.
+
+Cada vez pides un material; si pides otro para la misma fecha, entra en la misma solicitud. Sin señal queda **por enviar** y el resumen sale cuando se envía; si no se acepta, la encuentras en [Capturas no aceptadas](#capturas-no-aceptadas). La regla completa está en [Solicitudes](solicitudes.md#pedir-transporte-para-un-cliente).
 
 ### Qué hacer con un residuo
 

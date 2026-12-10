@@ -115,6 +115,22 @@ Además:
 
 Si la cuenta no configuró nada, el formulario ofrece todas las opciones.
 
+## Pedir transporte para un cliente
+
+Cuando guardas residuos de un cliente en una sede suya, creas la solicitud de transporte **por él**, con origen en esa sede y un ítem por residuo. Cada ítem reserva su saldo mientras la solicitud está abierta. Los residuos de un cliente no se piden a un proveedor.
+
+- **Pedir transporte** (WebApp): desde **Residuos**, marca residuos de un solo cliente en una sola sede; se abre la solicitud con esos ítems. También puedes elegirlos desde el formulario de la solicitud.
+- **Agrupar y pedir transporte** (App y WebApp): agrupa cada material (uno con un solo residuo va tal cual) y lo deja en la solicitud, todo junto o nada. Solo eliges la **fecha de recolección**, hoy por defecto y nunca pasada.
+
+Con **Agrupar y pedir transporte** Gresst decide a qué solicitud va:
+
+- Si ya hay una **abierta** del mismo cliente, la misma sede y la misma fecha, y la recogida en esa sede **no ha empezado**, los ítems **se agregan** a ella (si ya está en una ruta, entran a la ruta). Si hay varias, a la más antigua.
+- Si no, **se crea** una.
+
+Al terminar ves el número de la solicitud, si se creó o se amplió, y los kilos de cada material por punto.
+
+Si el cliente tiene cuenta conectada, la solicitud espera su aprobación, salvo que haya [permitido crearlas sin ella](guia_conexiones.md#crear-solicitudes-sin-aprobación).
+
 ## ¿Hay que programar antes de ejecutar?
 
 La cuenta decide, por separado para transporte y para recepción, si un residuo tiene que estar en una solicitud programada antes de cargarlo o recibirlo:
