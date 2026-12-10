@@ -58,7 +58,7 @@ Inicio u Operaciones → Operación → Paradas → Residuos de la parada → Co
 
 ## Nuevo
 
-El botón del centro abre una hoja con un botón por cada cosa que puedes empezar, según tus permisos:
+El botón del centro abre una hoja con un botón por cada cosa que puedes empezar, según tus permisos; tócalo fuera de la hoja o en **Cancelar** para cerrarla:
 
 - **Leer QR**: el de una sede sirve para registrar pacas en un acopio; el de otro registro dice qué es.
 - **Registrar generación**.
