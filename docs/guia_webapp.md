@@ -47,13 +47,13 @@ Una persona puede tener varios roles: suma lo de todos. **Operario** es el rol a
 
 ## El menú
 
-A la izquierda hay una columna de **secciones**; al elegir una se abren sus opciones. Solo aparecen las secciones que tienen al menos una opción para ti: una operación que tu cuenta no tiene habilitada, o que tu rol no permite, no se muestra en ningún menú. La búsqueda (**Ctrl/⌘ + K**) encuentra opciones de todas las secciones.
+A la izquierda hay una columna de **secciones**; al elegir una se abren sus opciones. Si una sección tiene una sola página para ti (por ejemplo **Solicitudes** o **Red**), se abre directamente. Solo aparecen las secciones que tienen al menos una opción para ti: una operación que tu cuenta no tiene habilitada, o que tu rol no permite, no se muestra en ningún menú. La búsqueda (**Ctrl/⌘ + K**) encuentra opciones de todas las secciones.
 
 | Sección | Para qué | Opciones |
 |---------|----------|----------|
 | **Inicio** | Lo que te toca hoy y cómo vas | Una sola página con bloques |
 | **Residuos** | Lo que tu cuenta tiene | Residuos y materiales · Trazabilidad |
-| **Operaciones** | Lo que haces con los residuos, agrupado por verbo | Recoger y transportar · Recibir · Transformar · Guardar · Dar salida |
+| **Operaciones** | Lo que haces con los residuos | Recolección · Transporte · Retorno · Recepción · Transformar · Acopio · Ajuste · Transferencia · Donación · Aprovechamiento · Disposición · Confinamiento |
 | **Solicitudes** | Los servicios que te piden y los que tú pides | Recibidas · Enviadas |
 | **Documentos** | Certificados y manifiestos | Los que emites y los que te publican tus proveedores |
 | **Indicadores** | Cómo vas | Tableros · Reportes |
