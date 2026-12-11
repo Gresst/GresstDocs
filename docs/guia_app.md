@@ -255,6 +255,10 @@ Las acciones de más abajo en la hoja (Segregar, Refinar, Digerir y Corregir) se
 
 ![Hoja de un residuo, parte de abajo: Segregar, Refinar, Digerir y Corregir](img/app-residuo-acciones-fin.png ':size=280')
 
+**Corregir** cambia las cifras del residuo por las que tiene en realidad: lo que escribas queda como el **saldo nuevo** (viene con el actual y puede subir o bajar). Agregas notas si quieres y tocas **Corregir**:
+
+![Corregir cantidades: saldo corregido en unidades, peso y volumen](img/app-residuo-corregir.png ':size=280')
+
 Una paca registrada no es un objeto aparte: lo que queda en el inventario son sus materiales, y la hoja del residuo dice de qué punto vino en **Origen por punto**, con los kilos de cada uno. Si el residuo está comprometido en una solicitud, en vez de los botones dice que no hay acciones que puedas hacer con él:
 
 ![Hoja de un residuo que viene de una paca: Origen por punto](img/app-residuo-paca-detalle.png ':size=280')
