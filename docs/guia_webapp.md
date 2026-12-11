@@ -1,6 +1,6 @@
 # Guía WebApp
 
-El **WebApp** es donde ves lo que tu cuenta tiene, lo que te toca hoy y cómo vas: registras residuos, coordinas y operas, pides servicios a otras cuentas y administras la cuenta. Los conductores trabajan en la [App móvil](guia_app.md).
+El **WebApp** es donde ves lo que tu cuenta tiene, lo que te toca hoy y cómo vas: registras residuos, coordinas y operas, pides servicios a otras cuentas y administras la cuenta. Los conductores trabajan en la [App móvil](guia_app.md). También puedes consultar tu cuenta desde un [asistente de IA](guia_asistentes.md).
 
 Reglas de negocio de cada operación (quién firma, cuándo cambia el dueño del residuo): [Casos por operación](casos_entrada_salida_residuos.md).
 

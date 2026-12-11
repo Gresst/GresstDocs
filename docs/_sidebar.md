@@ -15,6 +15,7 @@
 * Guías
   * [WebApp](guia_webapp.md)
   * [App móvil](guia_app.md)
+  * [Asistentes de IA (Claude, ChatGPT)](guia_asistentes.md)
   * [Trabajar conectados](guia_conexiones.md)
   * [Subcuentas](guia_subcuentas.md)
   * [Cierres y vencimientos](guia_cierres.md)
