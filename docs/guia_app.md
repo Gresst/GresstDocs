@@ -235,6 +235,14 @@ Toca un residuo: se abre una hoja con sus cifras, su dueño y de dónde viene, y
 - **Segregar** o **Digerir:** el residuo se convierte en otros; agregas cada uno con su tipo, sus cifras y, si quieres, otra de tus sedes donde queda.
 - **Refinar:** el residuo se convierte en otro de un tipo que eliges, con sus cifras.
 
+La hoja de un residuo, con todas sus acciones (el botón de cada una aparece solo si tu cuenta la tiene habilitada):
+
+![Hoja de un residuo con sus acciones](img/app-residuo-acciones.png ':size=280')
+
+Así se ve **Segregar**: el residuo se usa completo y agregas cada residuo que sale con su tipo, unidades, peso, volumen y la sede donde se guarda (por defecto, la misma). **Agregar otro residuo** suma otro renglón y **Segregar** lo registra:
+
+![Segregar: residuos que salen del residuo elegido](img/app-residuo-segregar.png ':size=280')
+
 Una paca registrada no es un objeto aparte: lo que queda en el inventario son sus materiales, y la hoja del residuo dice de qué punto vino en **Origen por punto**, con los kilos de cada uno. Si el residuo está comprometido en una solicitud, en vez de los botones dice que no hay acciones que puedas hacer con él:
 
 ![Hoja de un residuo que viene de una paca: Origen por punto](img/app-residuo-paca-detalle.png ':size=280')
