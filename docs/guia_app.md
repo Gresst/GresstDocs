@@ -243,9 +243,15 @@ La hoja de un residuo, con todas sus acciones (el botón de cada una aparece sol
 
 ![Confinar residuo: sede, cantidades y notas](img/app-residuo-confinar.png ':size=280')
 
-**Aprovechar** lleva el residuo a una planta que aprovecha residuos, en un solo paso: eliges la **planta**, ajustas unidades, peso y volumen (vienen con el saldo) y agregas notas si quieres. **Entregar**, **Donar** y **Disponer** funcionan igual, cada uno con su destino:
+**Aprovechar** lleva el residuo a una planta que aprovecha residuos, en un solo paso: eliges la **planta**, ajustas unidades, peso y volumen (vienen con el saldo) y agregas notas si quieres. **Disponer** funciona igual, con una planta que dispone:
 
 ![Aprovechar residuo: planta, cantidades y notas](img/app-residuo-aprovechar.png ':size=280')
+
+**Entregar** y **Donar** van a un tercero: en vez de una sede propia, eliges **a quién y dónde** de la lista de terceros de tu cuenta (cada opción trae el punto y la empresa o persona) y el botón dice cuántos residuos mandas. Las cantidades y las notas se ajustan abajo, igual que en las otras salidas:
+
+![Entregar residuo: a quién y dónde](img/app-residuo-entregar.png ':size=280')
+
+![Donar residuo: a quién y dónde](img/app-residuo-donar.png ':size=280')
 
 Así se ve **Segregar**: el residuo se usa completo y agregas cada residuo que sale con su tipo, unidades, peso, volumen y la sede donde se guarda (por defecto, la misma). **Agregar otro residuo** suma otro renglón y **Segregar** lo registra:
 
