@@ -73,6 +73,8 @@ Inicio u Operaciones → Operación → Paradas → Residuos de la parada → Co
 
 ## Nuevo
 
+![Hoja Nuevo de la App](img/app-nuevo.png ':size=280')
+
 El botón del centro abre una hoja con un botón por cada cosa que puedes empezar, según tus permisos; tócalo fuera de la hoja o en **Cancelar** para cerrarla:
 
 - **Leer QR**: el de una sede o un vehículo te lleva a lo que puedes hacer con él; el de otro registro dice qué es ([Leer un QR](#leer-un-qr)).
@@ -101,6 +103,8 @@ Si solo puedes hacer una de estas cosas, el botón lleva su nombre y la abre dir
 Si no hay señal, el registro se guarda en el teléfono, dice **"Sin señal: se envía solo cuando vuelva"** y se marca **por enviar** mientras tanto. Al volver la conexión se envía solo, y un reintento nunca lo duplica.
 
 ### Leer un QR
+
+![Pantalla Leer QR de la App, con el campo para escribir el código](img/app-leer-qr.png ':size=280')
 
 El lector está a un toque desde cualquier pestaña: el ícono de QR del encabezado, junto a **Actividad**, o **Nuevo → Leer QR** (o **Leer QR de la sede** en la pantalla de registro; si leer es lo único que puedes empezar, el botón del centro se llama **Leer QR**). Lee el [código QR](catalogos.md#código-qr-de-un-registro) de una sede o de un vehículo y te lleva a lo que puedes hacer con él. Si no hay permiso de cámara o el sticker está dañado, escribe el código de 9 caracteres.
 
