@@ -58,6 +58,19 @@ const SCREENS = [
   { name: 'tableros', path: '/consulta-dashboard' },
   { name: 'terceros', path: '/third-parties', pii: true },
   { name: 'terceros-menu-fila', path: '/third-parties', pii: true, steps: async (page) => { await page.locator('.ag-row').first().getByRole('button', { name: /acciones|menú|⋮/i }).first().click(); await page.waitForTimeout(500); } },
+  // Asistentes de IA (guía_asistentes). Needs the connector switched on for the test account.
+  { name: 'asistentes-interruptor', path: '/account-settings/parameters', steps: async (page) => {
+      const card = page.locator('form', { hasText: 'Asistentes de IA' });
+      await card.waitFor({ timeout: 60000 }); // the first load after a cold start can take ~30 s
+      await card.scrollIntoViewIfNeeded();
+      await page.waitForTimeout(500);
+    } },
+  { name: 'asistentes-conectados', path: '/profile/security', steps: async (page) => {
+      const card = page.getByText('Asistentes conectados').first();
+      await card.waitFor({ timeout: 60000 });
+      await card.scrollIntoViewIfNeeded();
+      await page.waitForTimeout(500);
+    } },
 ];
 
 if (!USER || !PASS) throw new Error('Define GRESST_USER y GRESST_PASS (cuenta de prueba).');
