@@ -20,6 +20,8 @@ Al abrir la app con sesión iniciada, verás abajo estas pestañas, con los mism
 - **Operaciones** — las operaciones abiertas y cerradas, de ruta y de planta. La ves si tienes rutas o planta.
 - **Más** — tu cuenta, terceros, configuración y ayuda. Su ícono son tus iniciales, así siempre ves con qué usuario estás conectado.
 
+Mientras la App no ha podido cargar tus permisos (la primera vez, sin señal), solo muestra **Inicio** y **Más**, con un aviso y un botón para reintentar; no muestra de más para quitarlo después. Los permisos se guardan **para cada empresa para la que trabajas**: al cambiar de empresa se cargan los de esa empresa.
+
 La App muestra solo lo que tu rol permite: un **Conductor** ve sus rutas y lo que lleva en el vehículo, quien tiene **Generación** registra en su sede, y el **Operario** ejecuta cualquier operación menos Ajuste; reabrir una ruta o una recepción y cancelar aparecen solo si tu rol lo permite. La App ejecuta lo programado y lo que haces con tus residuos: planear y programar se hacen en la web, aunque tu rol permita planear ([qué permite cada rol](guia_webapp.md#qué-permite-cada-rol)). Si algo que capturaste sin conexión se rechaza por permisos, queda como **no aceptado** con el motivo (ver más abajo).
 
 ### Encabezado: sede y Actividad
@@ -30,7 +32,7 @@ Si tienes varias sedes asignadas, eliges la sede en el encabezado de Residuos, N
 
 Si atiendes sedes de clientes, el selector del encabezado empieza por **Trabajando para**: **Mi empresa** o uno de tus **Clientes que operas**, cada uno con su número de sedes. Después eliges la sede de esa empresa. En Inicio el selector muestra solo la empresa.
 
-- **Mi empresa:** tus sedes y tus vehículos. Las sedes de tus clientes no aparecen.
+- **Mi empresa:** tus sedes y tus vehículos. Las sedes de tus clientes no aparecen. Si ninguno de tus roles vale para tu empresa, no aparece: entras trabajando para un cliente (el recordado o el primero), y si es uno solo queda fijo.
 - **Un cliente:** la App muestra solo lo de ese cliente, y en todas las pantallas una franja dice *Trabajando para* y su nombre, con **Volver a Mi empresa**. Las pestañas son **Inicio** (sus sedes y sus kilos), **Residuos** (lo que hay en sus sedes; con lo marcado, **Agrupar** y **Agrupar y pedir transporte**), **Nuevo** solo si tiene un acopio (leer el QR y registrar pacas) y **Más** (tu perfil, sincronización, ajustes y cerrar sesión). Operaciones, Red y Configuración son de tu empresa.
 
 Cada empresa recuerda su última sede, y el teléfono recuerda para quién trabajabas. Lo que capturas sin señal se envía a nombre de la empresa para la que trabajabas al capturarlo, aunque después cambies. Leer el QR de una sede también te cambia de empresa ([Leer un QR](#leer-un-qr)). Si todas tus sedes son de un mismo cliente, la App entra trabajando para él y no hay nada que elegir.

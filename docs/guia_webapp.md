@@ -43,6 +43,17 @@ Una persona puede tener varios roles: suma lo de todos. **Operario** es el rol a
 - Si te asignaron **sedes**, solo ves y usas esas sedes (residuos, operaciones, solicitudes y registro). Sin sedes asignadas ves todas las de la cuenta.
 - Al crear un usuario eliges sus roles; viene marcado **Consulta**, y sin elegir ninguno queda de consulta. El propietario cambia los roles después en **Administración → Roles** (abajo).
 
+**Para quién vale cada rol.** Cada rol de un usuario se da **para quién** vale:
+
+| Para quién | Qué significa |
+|---|---|
+| **Todo** | Vale para tu empresa y para todos tus clientes. Es lo que viene marcado |
+| **Mi empresa** | Vale solo en lo tuyo. Trabajando para un cliente, ese rol no cuenta |
+| **Todos los clientes** | Vale para cualquier cliente que operas, no para tu empresa |
+| **Un cliente** | Vale solo para ese cliente |
+
+Así una persona puede, por ejemplo, ver y registrar residuos de un cliente sin tener ningún permiso sobre tu empresa. Al cambiar el *para quién* de un rol, la pantalla avisa qué sedes asignadas dejan de aplicar y las quita al guardar. Solo se ofrece un cliente para un rol que tenga algo que hacer en un cliente (residuos, agrupar y pedir transporte, solicitudes, certificados, indicadores e instalaciones); las rutas y las operaciones de planta son siempre de tu empresa. Lo que ves y puedes hacer **trabajando para un cliente** son los permisos de los roles que valen para ese cliente.
+
 ---
 
 ## El menú
@@ -82,6 +93,10 @@ Si atiendes sedes de clientes, a la izquierda del encabezado aparece **Trabajand
 | **Documentos** | Los certificados que le emitiste |
 | **Indicadores** | **Reportes → Por punto**, de ese cliente |
 | **Operaciones**, **Red**, **Configuración**, **Administración** | No aparecen: son de tu empresa |
+
+Si ninguno de tus roles vale para tu empresa, **Mi empresa** no aparece en el selector: entras trabajando para un cliente, y si es uno solo queda fijo y no hay nada que elegir.
+
+En **Configuración → Instalaciones** puedes crear y editar las sedes de un cliente trabajando para él, si tienes el permiso de administrar instalaciones en ese cliente: la sede nueva queda a su nombre. Una sede de otra empresa no se abre ni se edita desde ahí.
 
 Si abres un enlace a una sección que no aparece, ves *Esta sección es de Mi empresa* con **Ir a Mi empresa**. Lo que haces trabajando para un cliente queda a su nombre.
 
@@ -332,7 +347,7 @@ Catálogos con búsqueda, grilla y alta/edición.
 - **Instalaciones:** nombre, instalación padre, dirección, contactos, capacidades (**Genera**, recolectar, almacenar, disponer, entregar, recibir, tratar) y activo. En la ficha de una sede con **Genera** el administrador fija hasta 6 tipos de residuo frecuentes para el registro rápido. Ver [Catálogos](catalogos.md#capacidades).
 
   ![Catálogo de Instalaciones con sus capacidades y pestañas Activos y Eliminados](img/webapp-instalaciones.png)
-- **Vehículos:** la placa identifica al vehículo. Los datos técnicos los administra la cuenta propietaria verificada; cada cuenta administra su uso y su depósito. Ver [Vehículos](catalogos.md#vehículos).
+- **Vehículos:** la placa identifica al vehículo. Los vehículos de tu cuenta tienen un **Responsable**, un empleado de la cuenta (opcional): si el usuario de ese empleado no puede ejecutar rutas, el formulario avisa que no verá las rutas del vehículo en la App, y si el empleado no tiene usuario, avisa que no podrá verlas. Los datos técnicos los administra la cuenta propietaria verificada; cada cuenta administra su uso y su depósito. Ver [Vehículos](catalogos.md#vehículos).
 
   ![Catálogo de Vehículos por tipo, con placa, modelo y capacidad](img/webapp-configuracion-vehiculo.png)
 - **Terceros** está en la sección [Red](#red).
