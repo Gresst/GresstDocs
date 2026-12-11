@@ -200,6 +200,8 @@ Desde **Operaciones → Agrupar residuos** eliges la sede y el material, marcas 
 
 3. Toca **Pedir transporte**. Al terminar ves el número de la solicitud, si se creó o se amplió, y los kilos por punto.
 
+![Resumen: Se creó la solicitud, con los kilos por punto](img/app-agrupar-pedir-resumen.png ':size=280')
+
 Cada vez pides un material; si pides otro para la misma fecha, entra en la misma solicitud. Sin señal queda **por enviar** y el resumen sale cuando se envía; si no se acepta, la encuentras en [Capturas no aceptadas](#capturas-no-aceptadas). La regla completa está en [Solicitudes](solicitudes.md#pedir-transporte-para-un-cliente).
 
 ### Qué hacer con un residuo
