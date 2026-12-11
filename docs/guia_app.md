@@ -232,7 +232,7 @@ Toca un residuo: se abre una hoja con sus cifras, su dueño y de dónde viene, y
 - **Disponer:** en una planta que dispone residuos.
 - **Confinar:** en una de tus sedes que confina residuos.
 - **Corregir:** cambia sus cifras por las que tiene en realidad; pueden subir o bajar.
-- **Segregar** o **Digerir:** el residuo se convierte en otros; agregas cada uno con su tipo, sus cifras y, si quieres, otra de tus sedes donde queda.
+- **Segregar** o **Digerir:** el residuo se convierte en otros; agregas cada uno con su tipo y sus cifras (al segregar, además, puedes elegir otra de tus sedes donde queda).
 - **Refinar:** el residuo se convierte en otro de un tipo que eliges, con sus cifras.
 
 La hoja de un residuo, con todas sus acciones (el botón de cada una aparece solo si tu cuenta la tiene habilitada):
@@ -242,6 +242,18 @@ La hoja de un residuo, con todas sus acciones (el botón de cada una aparece sol
 Así se ve **Segregar**: el residuo se usa completo y agregas cada residuo que sale con su tipo, unidades, peso, volumen y la sede donde se guarda (por defecto, la misma). **Agregar otro residuo** suma otro renglón y **Segregar** lo registra:
 
 ![Segregar: residuos que salen del residuo elegido](img/app-residuo-segregar.png ':size=280')
+
+**Digerir** es igual, pero sin elegir sede: agregas cada residuo que sale con su tipo, unidades, peso y volumen:
+
+![Digerir: residuos que salen del residuo elegido](img/app-residuo-digerir.png ':size=280')
+
+**Refinar** convierte el residuo en **uno solo** de otro tipo que eliges. Las unidades y el peso vienen con los del saldo y los puedes ajustar; también eliges la sede donde queda (por defecto, la misma):
+
+![Refinar: el residuo se convierte en uno de otro tipo](img/app-residuo-refinar.png ':size=280')
+
+Las acciones de más abajo en la hoja (Segregar, Refinar, Digerir y Corregir) se alcanzan deslizando hacia arriba:
+
+![Hoja de un residuo, parte de abajo: Segregar, Refinar, Digerir y Corregir](img/app-residuo-acciones-fin.png ':size=280')
 
 Una paca registrada no es un objeto aparte: lo que queda en el inventario son sus materiales, y la hoja del residuo dice de qué punto vino en **Origen por punto**, con los kilos de cada uno. Si el residuo está comprometido en una solicitud, en vez de los botones dice que no hay acciones que puedas hacer con él:
 
