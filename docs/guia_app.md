@@ -253,6 +253,16 @@ Las operaciones abiertas que puedes ver, de cualquier tipo, en un solo lugar. La
 - Cada tarjeta muestra el tipo, el estado, el avance y, en una ruta, sus paradas pendientes (en orden alfabético; el recorrido lo da el mapa). Una ruta se ve por su vehículo y su fecha, con el avance en paradas: la tarjeta es igual a la de Inicio. El responsable aparece solo en **Todo**. Al tocar la tarjeta (con su flecha **›**) se abre su flujo; las que no se trabajan en el teléfono no tienen flecha y lo dicen.
 - Debajo, en **Procesos de planta**, están las listas de cada proceso que puedes usar (el filtro de arriba decide cuáles se ven), y después el botón **Agrupar residuos** (ver [Planta](#planta)).
 
+Con el filtro **Recoger y transportar** ves solo las rutas, tarjeta por tarjeta con su vehículo, fecha, estado, responsable y avance en paradas:
+
+![Operaciones con todo y con el filtro Recoger y transportar](img/app-operaciones-todas.png ':size=280')
+
+![Solo las rutas de transporte de hoy](img/app-operaciones-transporte.png ':size=280')
+
+En **Atrasadas** una ruta planeada antes de hoy y sin empezar lleva la etiqueta **Atrasada**:
+
+![Una ruta atrasada](img/app-operaciones-atrasadas.png ':size=280')
+
 Sin señal ves lo último que se consultó, con un aviso, más lo que hayas capturado en el teléfono. Una ruta se puede abrir sin señal si la app ya la había consultado.
 
 ---
