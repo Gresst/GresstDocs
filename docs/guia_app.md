@@ -271,6 +271,8 @@ Sin señal ves lo último que se consultó, con un aviso, más lo que hayas capt
 
 Se abre desde el encabezado.
 
+![Actividad: lo que registraste, con su estado](img/app-actividad.png ':size=280')
+
 - **Lo que registraste:** tus registros de generación recientes con su estado: **Por enviar**, **Enviada** o **No aceptada**. Una registración no aceptada se toca para reenviarla o descartarla. Sin conexión, solo se muestra lo registrado en ese teléfono.
 - **Enviar ahora:** envía lo que está por enviar, sin esperar.
 - **Capturas no aceptadas:** lleva a la lista (ver [Capturas no aceptadas](#capturas-no-aceptadas)).
