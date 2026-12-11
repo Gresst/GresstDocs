@@ -347,6 +347,18 @@ Recepción, transferencia, disposición, tratamiento (y clasificación si tu cue
 2. **Capturas** cantidades (y composición en tratamiento/clasificación) en el teléfono, también **sin red**.
 3. **Cierras** la orden de una vez (todas las líneas capturadas); no se cierra residuo a residuo como el transporte. Al tocar **Ejecutar** la pantalla se cierra al instante; la orden dice **"Enviando…"** hasta que Gresst la recibe (ver [Capturas no aceptadas](#capturas-no-aceptadas) si algo no se acepta).
 
+**Procesos de planta**, debajo de las operaciones abiertas, y la lista de uno de ellos (aquí Tratamiento y Recepción):
+
+![Procesos de planta en Operaciones](img/app-planta-procesos.png ':size=280')
+
+![Tratamiento: tu jornada en planta](img/app-planta-tratamiento.png ':size=280')
+
+![Recepción en planta, con el botón Registrar recepción](img/app-planta-recepcion.png ':size=280')
+
+Al abrir una orden en ejecución capturas sus cantidades y, al terminar, la finalizas:
+
+![Registrando un tratamiento: operador, notas y Finalizar tratamiento](img/app-planta-orden.png ':size=280')
+
 La descarga en un depósito propio **no** se hace aquí ni en tus rutas: la cierra **Recepción** de planta en WebApp ([§1.2.a](casos_entrada_salida_residuos.md)).
 
 ---
