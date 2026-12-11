@@ -196,6 +196,18 @@ Al terminar, la lista se actualiza, lo marcado se limpia y ves el resultado, con
 - **En varias sedes:** igual, con la sede en cada línea, para quien coordina varias sedes en un mismo registro. Solo aparece si puedes registrar en más de una sede.
 - **Desde un archivo:** descargas la **plantilla** (sede, tipo, fecha, cantidad y peso), la llenas y la subes. Antes de guardar ves una **vista previa**: cuántas filas son válidas, cuáles tienen errores y el motivo de cada una (puedes mostrar solo las que fallan). **Registrar N filas válidas** guarda las buenas con las mismas reglas del registro manual; importar el mismo archivo otra vez no duplica nada. Si algún bloque falla, puedes reintentarlo.
 
+Así se ve el panel **En una sede**: eliges la sede, tocas un tipo frecuente (o buscas uno) y se agrega su línea:
+
+![Registrar residuos: sede y tipos frecuentes](img/webapp-registrar-residuos-sede.png ':size=320')
+
+Cada línea pide la cantidad (con − y +), el peso, la fecha y, si quieres, notas y adjuntos:
+
+![Registrar residuos: una línea con cantidad, peso y fecha](img/webapp-registrar-residuos-linea.png ':size=320')
+
+Y **Desde un archivo**, con la descarga de la plantilla CSV (máx. 5 MB y 5.000 filas):
+
+![Registrar residuos desde un archivo](img/webapp-registrar-residuos-archivo.png ':size=320')
+
 La fecha nunca puede ser futura. En Inicio, un registro **programado para hoy** abre Residuos con el panel ya puesto en su sede.
 
 El **QR de cada sede** se crea e imprime en **Configuración → Instalaciones** y las pacas se registran leyéndolo desde la [App](guia_app.md#leer-un-qr). En **Residuos** y en la consolidación ves el **origen por punto** de cada residuo. El recorrido completo está en [QR de sedes y pacas](etiquetas.md).
