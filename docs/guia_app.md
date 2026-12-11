@@ -239,6 +239,10 @@ La hoja de un residuo, con todas sus acciones (el botón de cada una aparece sol
 
 ![Hoja de un residuo con sus acciones](img/app-residuo-acciones.png ':size=280')
 
+**Confinar** lleva el residuo a una de tus sedes que confina, en un solo paso: eliges **dónde se confina**, ajustas unidades, peso y volumen (vienen con el saldo) y agregas notas si quieres. El botón dice cuántos residuos confinas:
+
+![Confinar residuo: sede, cantidades y notas](img/app-residuo-confinar.png ':size=280')
+
 Así se ve **Segregar**: el residuo se usa completo y agregas cada residuo que sale con su tipo, unidades, peso, volumen y la sede donde se guarda (por defecto, la misma). **Agregar otro residuo** suma otro renglón y **Segregar** lo registra:
 
 ![Segregar: residuos que salen del residuo elegido](img/app-residuo-segregar.png ':size=280')
