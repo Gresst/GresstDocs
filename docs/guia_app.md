@@ -97,12 +97,22 @@ Si solo puedes hacer una de estas cosas, el botón lleva su nombre y la abre dir
 
 **Nuevo → Registrar generación** sirve para anotar lo que se generó sin escribir casi nada.
 
+![Registrar generación: sede, fecha y tarjetas de residuos](img/app-registrar-generacion.png ':size=280')
+
 1. **Sede y fecha** vienen puestas: tu sede y hoy. La fecha nunca puede ser futura.
 2. **Lo que registras siempre:** hasta 6 tarjetas con los tipos de residuo de la sede: primero los que el administrador fijó y luego los que más se registraron en los últimos 90 días. Sin historial, buscas en el catálogo de la cuenta. **Otro residuo…** abre la búsqueda para cualquier tipo.
 3. En cada tarjeta, **+** y **−** cambian la cantidad en la unidad del tipo. Si el catálogo conoce el peso por unidad, el **peso** se calcula (marcado como **estimado**) y puedes corregirlo.
 4. Si el tipo es **peligroso**, ves solo los datos que ese tipo pide, prellenados.
 5. Puedes **tomar una foto** de cada tipo (opcional).
 6. Puedes registrar **varios tipos a la vez**: **Guardar** los registra todos juntos, con un solo mensaje.
+
+Al sumar con **+** aparece **Agregar foto (opcional)** y, abajo, el resumen de lo que vas a guardar:
+
+![Una cantidad sumada, con foto opcional y el resumen](img/app-registrar-cantidad.png ':size=280')
+
+Con **Otro residuo…** buscas en el catálogo de la cuenta; los tipos peligrosos llevan la etiqueta **Peligroso**:
+
+![Buscar otro residuo en el catálogo de la cuenta](img/app-registrar-otro-residuo.png ':size=280')
 
 ### Sin señal y "por enviar"
 
