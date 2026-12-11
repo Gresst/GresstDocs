@@ -457,6 +457,18 @@ En cada línea registras las cantidades, activas **Procesar** y, si hace falta, 
 
 ![Capturar una línea de clasificación: cantidades, Procesar y composición](img/app-planta-clasificacion-capturar.png ':size=280')
 
+En **Transferencia** pasa igual: la orden aparece en la lista con su número, el destino y las líneas capturadas:
+
+![Transferencia con una orden asignada](img/app-planta-transferencia-orden.png ':size=280')
+
+Al abrirla ves cada línea (el residuo y su sede), el operador y las notas; **Finalizar transferencia** cierra la orden cuando todas están capturadas:
+
+![Registrando una transferencia, con su línea por capturar](img/app-planta-transferencia-registrando.png ':size=280')
+
+Cada línea solo pide las cantidades (no lleva composición); **Guardar captura** la deja lista:
+
+![Capturar una línea de transferencia: solo cantidades](img/app-planta-transferencia-capturar.png ':size=280')
+
 La descarga en un depósito propio **no** se hace aquí ni en tus rutas: la cierra **Recepción** de planta en WebApp ([§1.2.a](casos_entrada_salida_residuos.md)).
 
 ---
