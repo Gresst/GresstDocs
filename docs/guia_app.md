@@ -65,6 +65,12 @@ Inicio se arma por secciones, cada una con su título arriba, en este orden y so
 
 Si todavía no tienes rutas, sede ni vehículo asignados, Inicio te lo dice: se llena con lo que te asignen.
 
+Quien supervisa ve en **Hoy** un selector **Mío / Todo**. **Todo** incluye las operaciones de transporte de otras personas (aquí la ruta de un vehículo, con su estado, a quién está asignada y las paradas que lleva); **Mío** deja solo las que te asignaron a ti:
+
+![Hoy en Todo: una ruta de transporte en ejecución y otras operaciones](img/app-inicio-hoy-todo.png ':size=280')
+
+![Hoy en Mío: solo lo asignado a ti](img/app-inicio-hoy-mio.png ':size=280')
+
 Desde una operación de ruta navegas hacia el detalle de tu trabajo:
 
 ```
