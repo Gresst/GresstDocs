@@ -53,6 +53,7 @@ Cada instalación declara qué se puede hacer en ella. Las operaciones solo ofre
 | **Almacenamiento permanente** | Confinamiento final | Confinamiento |
 | **Entrega** | Entregar residuos a un tercero | Transferencia, Donación |
 
+- **Quién ve cada sede.** Al asignar sedes a un usuario solo se ofrecen las que sus roles usan: una sede con **Recepción** es para quien recibe, una con **Acopio** para quien recolecta, y así con las demás capacidades. Una sede que ninguna de las operaciones de ese usuario usa no se le puede asignar, y a quien solo trabaja en rutas no se le asigna ninguna. Quien administra la cuenta no tiene este recorte.
 - Una instalación **sin ninguna capacidad** es **administrativa** (oficinas, bodega de insumos): no aparece en ninguna operación con residuos.
 - El **Transporte** y el **Ajuste** no necesitan capacidad: el transporte mueve entre dos sitios que ya la tienen y el ajuste corrige donde el residuo ya está.
 - En la instalación de un **tercero** solo importan dos capacidades, vistas desde tu lado: donde él **entrega** es para ti un punto de **recolección**; donde él **recibe** es para ti un punto de **recepción**.
