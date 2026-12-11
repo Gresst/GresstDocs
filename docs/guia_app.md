@@ -256,6 +256,8 @@ Algunas cosas se hacen desde el [WebApp](guia_webapp.md): pedir recolección o r
 
 Antes de ver las paradas de una operación de transporte que aún no has iniciado, la app te pide completar una pantalla de inicio. Si la operación estaba programada para un día posterior a hoy, verás **"Planeada para el X · se registra hoy"**: puedes iniciarla hoy, y hasta que la inicies no se cargan residuos. Lo mismo ves en planta al ejecutar algo planeado para un día posterior.
 
+![Pantalla Iniciar operación: datos del transportador](img/app-transporte-inicio.png ':size=280')
+
 La pantalla de inicio pide:
 
 - Nombre del firmante
@@ -263,6 +265,8 @@ La pantalla de inicio pide:
 - Rol
 - Kilometraje
 - **Firma dibujada en pantalla**
+
+![Firma, Iniciar operación y Cancelar](img/app-transporte-inicio-firma.png ':size=280')
 
 Una vez firmado, pasas a la lista de paradas.
 
