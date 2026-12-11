@@ -264,6 +264,36 @@ Tu perfil y, justo debajo, **Sincronización y soporte**:
 
 Después, **Red** (terceros), **Configuración** (instalaciones, tipos de residuo y embalajes) y **Ajustes** (idioma y apariencia: claro, oscuro o la del sistema). Al final, cerrar sesión.
 
+![Red, Configuración y Ajustes en Más](img/app-mas-configuracion.png ':size=280')
+
+**Capturas no aceptadas** lista lo que el servidor no aceptó: se queda en el dispositivo con lo que ingresaste y la reenvías o la descartas.
+
+![Capturas no aceptadas, sin nada pendiente](img/app-mas-capturas-no-aceptadas.png ':size=280')
+
+Cada lista de **Configuración** y **Red** se busca por nombre, se sincroniza al iniciar sesión y se actualiza deslizando hacia abajo:
+
+![Terceros](img/app-mas-terceros.png ':size=280')
+
+![Instalaciones, agrupadas por tercero](img/app-mas-instalaciones.png ':size=280')
+
+![Tipos de residuo](img/app-mas-tipos-residuo.png ':size=280')
+
+![Embalajes](img/app-mas-embalajes.png ':size=280')
+
+En **Ajustes** eliges el idioma (español o inglés) y la apariencia:
+
+![Elegir el idioma](img/app-mas-idioma.png ':size=280')
+
+![Elegir la apariencia](img/app-mas-apariencia.png ':size=280')
+
+### Perfil y autenticación en dos pasos
+
+Toca tu nombre arriba en **Más** para abrir **Perfil**: tu nombre, correo y rol, y la versión de la App. **Actualizar perfil** vuelve a traer tus datos desde Gresst.
+
+![Perfil: datos del usuario y autenticación en dos pasos](img/app-perfil.png ':size=280')
+
+La **autenticación en dos pasos** es opcional: tus claves siguen en Gresst y solo se añade un código al entrar. Se activa con el botón **Activar**.
+
 ### Lo que se hace desde la web
 
 Algunas cosas se hacen desde el [WebApp](guia_webapp.md): pedir recolección o recepción, planear rutas y operaciones de planta, transformar (segregar, refinar, digerir), guardar y dar salida (acopio, ajuste, donación, aprovechamiento, confinamiento), la importación de registros desde un archivo, los certificados, los indicadores y la administración. La App se concentra en registrar, consultar lo que tienes y ejecutar tu ruta o tu planta.
