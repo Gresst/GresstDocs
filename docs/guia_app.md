@@ -154,9 +154,9 @@ Lo que hay en un lugar: una de tus sedes o uno de tus vehículos. El vehículo c
 
 Arriba está el total del lugar. Debajo, **Agrupar por** elige cómo ves la lista, igual que en la web; no cambia el total y se recuerda mientras no cierres sesión:
 
-- **Tipo** (así abre): una tarjeta por tipo de residuo con la cantidad, los kilos, lo más antiguo y la marca **Peligroso**. Toca la tarjeta para ver los residuos de ese tipo.
+- **Tipo**: una tarjeta por tipo de residuo con la cantidad, los kilos, lo más antiguo y la marca **Peligroso**. Toca la tarjeta para ver los residuos de ese tipo.
 - **Antigüedad** (solo en una sede): una tarjeta por tramo de días, según el umbral de la cuenta, del más viejo al más nuevo. Con un umbral de 15 días son **Más de 30 días**, **De 16 a 30 días** y **Hasta 15 días**; un tramo sin residuos no aparece. Cada tarjeta dice cuántos kilos son peligrosos. Tócala para ver los residuos de ese tramo, cada uno con su tipo.
-- **Sin agrupar**: los residuos uno por uno, cada uno con su tipo. En una sede se cargan más a medida que bajas.
+- **Sin agrupar** (así abre): los residuos uno por uno, cada uno con su tipo. En una sede se cargan más a medida que bajas.
 
 **Agrupar por** solo cambia cómo se ve la lista. Para juntar varios residuos en uno, mira [Agrupar varios residuos](#agrupar-varios-residuos).
 
