@@ -69,7 +69,7 @@ En el encabezado, **Buscar por código** recibe el texto de un [código QR](cata
 
 ### Trabajando para
 
-Si atiendes sedes de clientes, a la izquierda del encabezado aparece **Trabajando para**. Ahí eliges desde qué empresa ves toda la aplicación: **Mi empresa** o uno de tus **Clientes que operas**, cada uno con el número de sus sedes. Con muchos clientes tiene búsqueda y muestra primero los últimos que usaste; **Ver todos en Red** abre la lista completa.
+Si atiendes sedes de clientes, a la izquierda del encabezado aparece **Trabajando para**. Ahí eliges desde qué empresa ves toda la aplicación: **Mi empresa** o uno de tus **Clientes que operas**, cada uno con el número de sus sedes. Con muchos clientes tiene búsqueda y muestra primero los últimos que usaste. Solo aparecen los clientes cuyas sedes atiende tu empresa y que tú puedes ver; la lista completa de terceros está en **Red**.
 
 - **Mi empresa:** lo tuyo. Las sedes de tus clientes y los residuos que están en ellas no aparecen. Lo que llevas de un cliente en tus vehículos o tienes en tus plantas sí, porque transportar y recibir es tu trabajo: en Residuos lleva la columna **Cliente**, con su filtro.
 - **Un cliente:** toda la aplicación muestra solo lo de ese cliente. Debajo del encabezado una franja dice *Trabajando para* y su nombre, con **Volver a Mi empresa**, que te deja en la misma página.
