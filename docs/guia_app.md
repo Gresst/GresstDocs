@@ -284,6 +284,14 @@ En **Ajustes** eliges el idioma (español o inglés) y la apariencia:
 
 ![Elegir la apariencia](img/app-mas-apariencia.png ':size=280')
 
+### Perfil y autenticación en dos pasos
+
+Toca tu nombre arriba en **Más** para abrir **Perfil**: tu nombre, correo y rol, y la versión de la App. **Actualizar perfil** vuelve a traer tus datos desde Gresst.
+
+![Perfil: datos del usuario y autenticación en dos pasos](img/app-perfil.png ':size=280')
+
+La **autenticación en dos pasos** es opcional: tus claves siguen en Gresst y solo se añade un código al entrar. Se activa con el botón **Activar**.
+
 ### Lo que se hace desde la web
 
 Algunas cosas se hacen desde el [WebApp](guia_webapp.md): pedir recolección o recepción, planear rutas y operaciones de planta, transformar (segregar, refinar, digerir), guardar y dar salida (acopio, ajuste, donación, aprovechamiento, confinamiento), la importación de registros desde un archivo, los certificados, los indicadores y la administración. La App se concentra en registrar, consultar lo que tienes y ejecutar tu ruta o tu planta.
