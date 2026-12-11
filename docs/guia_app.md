@@ -182,6 +182,10 @@ En una sede, entra a los residuos de un tipo o de un tramo de antigüedad, o usa
 
 Se agrupan dos o más residuos del **mismo material** y del **mismo dueño**, en cualquiera de tus sedes, y ninguno comprometido en una solicitud abierta. Si lo marcado no lo permite, el botón queda desactivado con el motivo. **Agrupar** abre **Agrupar residuos** con lo marcado: las cifras empiezan siendo la suma y la diferencia que dejes queda como merma. Se llega a la misma pantalla desde **Operaciones → Agrupar residuos**.
 
+Desde **Operaciones → Agrupar residuos** eliges la sede y el material, marcas los residuos y tocas **Agrupar**:
+
+![Agrupar residuos: sede, material y botón Agrupar](img/app-agrupar-residuos.png ':size=280')
+
 ### Agrupar y pedir transporte
 
 [Trabajando para un cliente](#trabajando-para-un-cliente), la barra de lo marcado tiene además **Agrupar y pedir transporte**. Con un solo residuo marcado no agrupa: solo pide el transporte.
