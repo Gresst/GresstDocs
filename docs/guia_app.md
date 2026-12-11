@@ -33,6 +33,8 @@ Si atiendes sedes de clientes, el selector del encabezado empieza por **Trabajan
 
 Cada empresa recuerda su última sede, y el teléfono recuerda para quién trabajabas. Lo que capturas sin señal se envía a nombre de la empresa para la que trabajabas al capturarlo, aunque después cambies. Leer el QR de una sede también te cambia de empresa ([Leer un QR](#leer-un-qr)). Si todas tus sedes son de un mismo cliente, la App entra trabajando para él y no hay nada que elegir.
 
+**Sedes de otra empresa.** Cuando eliges una sede que no es de tu empresa ni del cliente para el que trabajas, y en las sedes de Inicio, ves debajo de su nombre el de la empresa a la que pertenece.
+
 A la derecha está el ícono de QR, que abre el [lector](#leer-un-qr) desde cualquier pestaña, y **Actividad**, con el número de cosas que esperan por ti: capturas por enviar y capturas no aceptadas (ver [Actividad](#actividad)). Dentro de cualquier pantalla, el encabezado muestra además cómo volver.
 
 ### Cómo se navega
