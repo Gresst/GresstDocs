@@ -4,6 +4,8 @@
 
 ## Acceso al sistema
 
+![Pantalla de inicio de sesión de la App](img/app-login.png ':size=280')
+
 La pantalla de inicio de sesión pide **correo** y **contraseña**. Si olvidaste tu clave, el enlace **"¿Olvidaste tu contraseña?"** te guía por 3 pasos: ingresar tu correo → ingresar el código que te llega por email → definir una nueva clave.
 
 ---
@@ -48,6 +50,8 @@ A la derecha está el ícono de QR, que abre el [lector](#leer-un-qr) desde cual
 ---
 
 ## Inicio
+
+![Inicio de la App: lo que toca hoy](img/app-inicio.png ':size=280')
 
 Inicio se arma por secciones, cada una con su título arriba, en este orden y solo las que te aplican:
 
@@ -143,6 +147,8 @@ Las pacas las juntas después por material en **Operaciones → Agrupar residuos
 
 ## Residuos
 
+![Residuos de la App, agrupados por sede](img/app-residuos.png ':size=280')
+
 Lo que hay en un lugar: una de tus sedes o uno de tus vehículos. El vehículo cuenta como un lugar más, igual que una sede.
 
 - El lugar se elige en el encabezado. La lista tiene tus **Sedes** y tus **Vehículos**, cada uno con su ícono: un pin para la sede y un camión para el vehículo. El encabezado muestra el ícono y el nombre de lo que estás viendo, así sabes si es una sede o un vehículo.
@@ -199,6 +205,8 @@ Tratar o procesar un residuo se programa en la web; en la app se ejecuta desde *
 
 ## Operaciones
 
+![Operaciones de la App: hoy y atrasadas](img/app-operaciones.png ':size=280')
+
 Las operaciones abiertas que puedes ver, de cualquier tipo, en un solo lugar. Las cerradas no aparecen en la app: se consultan en la web.
 
 - Se abre en **Hoy**: lo planeado para hoy y lo que está en ejecución, aunque sea de otro día. Arriba hay dos fichas con su número: **Hoy** y **Atrasadas** (planeadas antes de hoy y sin empezar); tocas la ficha para verlas. Lo planeado para días siguientes no aparece en la app: la app es para ejecutar lo pendiente, y lo próximo se consulta en la web.
@@ -222,6 +230,8 @@ Se abre desde el encabezado.
 ---
 
 ## Más
+
+![Pestaña Más de la App](img/app-mas.png ':size=280')
 
 Tu perfil y, justo debajo, **Sincronización y soporte**:
 
