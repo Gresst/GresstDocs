@@ -33,7 +33,7 @@ Si atiendes sedes de clientes, el selector del encabezado empieza por **Trabajan
 
 Cada empresa recuerda su última sede, y el teléfono recuerda para quién trabajabas. Lo que capturas sin señal se envía a nombre de la empresa para la que trabajabas al capturarlo, aunque después cambies. Leer el QR de una sede también te cambia de empresa ([Leer un QR](#leer-un-qr)). Si todas tus sedes son de un mismo cliente, la App entra trabajando para él y no hay nada que elegir.
 
-A la derecha está **Actividad**, con el número de cosas que esperan por ti: capturas por enviar y capturas no aceptadas (ver [Actividad](#actividad)). Dentro de cualquier pantalla, el encabezado muestra además cómo volver.
+A la derecha está el ícono de QR, que abre el [lector](#leer-un-qr) desde cualquier pestaña, y **Actividad**, con el número de cosas que esperan por ti: capturas por enviar y capturas no aceptadas (ver [Actividad](#actividad)). Dentro de cualquier pantalla, el encabezado muestra además cómo volver.
 
 ### Cómo se navega
 
@@ -69,7 +69,7 @@ Inicio u Operaciones → Operación → Paradas → Residuos de la parada → Co
 
 El botón del centro abre una hoja con un botón por cada cosa que puedes empezar, según tus permisos; tócalo fuera de la hoja o en **Cancelar** para cerrarla:
 
-- **Leer QR**: el de una sede sirve para registrar pacas en un acopio; el de otro registro dice qué es.
+- **Leer QR**: el de una sede o un vehículo te lleva a lo que puedes hacer con él; el de otro registro dice qué es ([Leer un QR](#leer-un-qr)).
 - **Registrar generación**.
 - **Registrar recepción sin programar**, de lo que llega sin estar programado, si tu cuenta lo permite.
 
@@ -96,19 +96,46 @@ Si no hay señal, el registro se guarda en el teléfono, dice **"Sin señal: se 
 
 ### Leer un QR
 
-En el acopio, **Nuevo → Leer QR** (o **Leer QR de la sede** en la pantalla de registro) lee un [código QR](catalogos.md#código-qr-de-un-registro). Si no hay permiso de cámara o el sticker está dañado, escribe el código de 9 caracteres.
+El lector está a un toque desde cualquier pestaña: el ícono de QR del encabezado, junto a **Actividad**, o **Nuevo → Leer QR** (o **Leer QR de la sede** en la pantalla de registro; si leer es lo único que puedes empezar, el botón del centro se llama **Leer QR**). Lee el [código QR](catalogos.md#código-qr-de-un-registro) de una sede o de un vehículo y te lleva a lo que puedes hacer con él. Si no hay permiso de cámara o el sticker está dañado, escribe el código de 9 caracteres.
 
-| Lees el QR de… | Qué pasa |
-|----------------|----------|
-| **Una sede** | Registras sus pacas: por cada una anotas materiales y pesos y tocas **Guardar paca**; al **Terminar** ves el resumen del punto |
-| **Otro registro** (vehículo, empleado, tipo de residuo…) | Ves su tipo y su nombre, y si está desactivado. Por ahora no hay nada más que hacer con él en la App |
-| **Un registro que no puedes ver** | Solo de qué tipo es |
+Leer no registra nada: solo te dice qué es y te lleva. Lo que hagas después pide un toque.
 
-Sin señal, la App reconoce las sedes que ya conoce y lo que registres queda **por enviar**; para cualquier otro código hace falta conexión.
+- Si con ese registro puedes hacer **una sola cosa**, la App la abre directamente.
+- Si puedes hacer **varias**, ves el registro (su tipo, su nombre y su código) con un botón por cada cosa, la más probable primero.
+- Si **no puedes hacer nada** con él, la App dice qué es y por qué: no tienes el permiso, no hay un acopio de la misma empresa, el vehículo no tiene ruta hoy…
 
-Si la sede es de un **cliente** y no estás trabajando para él, la App pasa a ese cliente y a esa sede y te lo dice (*Ahora trabajas para* y su nombre); solo ofrece los acopios de ese cliente. Si lees el QR de una sede tuya mientras trabajas para un cliente, vuelves a **Mi empresa** con el mismo aviso.
+Siempre puedes tocar **Leer otro QR**.
 
-Después las juntas por material en **Operaciones → Agrupar residuos**. Todo el recorrido está en [QR de sedes y pacas](etiquetas.md).
+#### El QR de una sede
+
+| Botón | Cuándo aparece | Qué hace |
+|-------|----------------|----------|
+| **Registrar pacas** | La sede genera, puedes registrar pacas y hay un acopio de la misma empresa | Por cada paca anotas materiales y pesos y tocas **Guardar paca**; al **Terminar** ves el resumen del punto ([QR de sedes y pacas](etiquetas.md#_2-leer-y-registrar-las-pacas)) |
+| **Registrar residuo** | Puedes registrar generación | Abre [Registrar generación](#registrar-residuos) en esa sede |
+| **Ver los residuos de la sede** | Ves el inventario de la sede | Abre [Residuos](#residuos) con esa sede elegida |
+
+Quien solo registra pacas entra directo al registro al leer una sede que genera. Si la sede está desactivada o el código está anulado, la App lo dice y no ofrece nada.
+
+Si la sede es de un **cliente** y no estás trabajando para él, la App pasa a ese cliente y a esa sede y te lo dice (*Ahora trabajas para* y su nombre); solo ofrece los acopios de ese cliente. Si lees el QR de una sede tuya mientras trabajas para un cliente, vuelves a **Mi empresa** con el mismo aviso. Si todas tus sedes son de un mismo cliente (la App entra siempre trabajando para él), no se cambia nada: la App dice que la sede es de otra empresa.
+
+#### El QR de un vehículo
+
+| Botón | Cuándo aparece | Qué hace |
+|-------|----------------|----------|
+| **Abrir la ruta** | El vehículo tiene una ruta que puedes ver: de hoy, en ejecución o de un día anterior que sigue abierta | Abre la ruta como desde [Operaciones](#operaciones). Si hay varias, cada una muestra su fecha, su estado y su avance (*0 de 2 paradas*): primero las de hoy, luego las de días anteriores; las que no se han empezado dicen **Atrasada** |
+| **Ver residuos a bordo** | Conduces | Abre [Residuos](#residuos) en ese vehículo, sin cambiar tu sede |
+
+Las rutas de días siguientes no se ofrecen. Si el vehículo no tiene ruta para ti, la App dice que *no tiene ruta hoy*. Al abrir una ruta, **Volver** te lleva a donde estabas antes de leer, no al lector. Los vehículos son de tu empresa: si estabas trabajando para un cliente, la App vuelve a **Mi empresa** y te lo dice.
+
+#### Otros registros
+
+El QR de un tercero, un empleado, un tipo de residuo u otro catálogo muestra su tipo y su nombre, y si está desactivado. Por ahora no hay nada más que hacer con él en la App. De un registro que no puedes ver, solo dice de qué tipo es.
+
+#### Sin señal
+
+La App reconoce las sedes que ya conoce, y lo que registres queda **por enviar**. Reconoce también un vehículo si tiene guardada una de sus rutas y te la ofrece. Para cualquier otro código hace falta conexión.
+
+Las pacas las juntas después por material en **Operaciones → Agrupar residuos**. Todo el recorrido está en [QR de sedes y pacas](etiquetas.md).
 
 ---
 

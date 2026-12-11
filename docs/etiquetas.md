@@ -49,9 +49,9 @@ El QR contiene únicamente los 9 caracteres del código, así que en la App tamb
 
 ## 2. Leer y registrar las pacas
 
-En la App, **Nuevo → Leer QR** (o **Leer QR de la sede** en la pantalla de registro) abre la cámara. Si el sticker está dañado o no hay permiso de cámara, escribe el código.
+En la App, el ícono de QR del encabezado, **Nuevo → Leer QR** o **Leer QR de la sede** en la pantalla de registro abren la cámara. Si el sticker está dañado o no hay permiso de cámara, escribe el código.
 
-1. Gresst muestra **de qué sede** es.
+1. Gresst muestra **de qué sede** es. Si solo registras pacas, entras directo al registro; si además puedes registrar residuos o ver el inventario de la sede, toca **Registrar pacas** ([qué ofrece cada QR](guia_app.md#leer-un-qr)).
 2. Las pacas se reciben en tu **acopio**: la sede que tienes elegida si es de acopio; si no, la App te pide elegir una.
 3. Por cada paca eliges sus **materiales** (hasta 20) y anotas el **peso** de cada uno. Las unidades son 1 si no escribes otra cosa; el volumen, las fotos y las notas son opcionales.
 4. La **fecha de generación** es el día de la lectura. Puedes ponerla hasta 30 días antes, nunca en el futuro.
