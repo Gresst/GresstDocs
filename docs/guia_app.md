@@ -359,6 +359,8 @@ Recepción, transferencia, disposición, tratamiento (y clasificación si tu cue
 
 ![Transferencia: tu jornada en planta](img/app-planta-transferencia.png ':size=280')
 
+![Disposición: tu jornada en planta](img/app-planta-disposicion.png ':size=280')
+
 Al abrir una orden en ejecución capturas sus cantidades y, al terminar, la finalizas:
 
 ![Registrando un tratamiento: operador, notas y Finalizar tratamiento](img/app-planta-orden.png ':size=280')
