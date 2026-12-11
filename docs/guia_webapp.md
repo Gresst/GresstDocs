@@ -204,6 +204,10 @@ Cada línea pide la cantidad (con − y +), el peso, la fecha y, si quieres, not
 
 ![Registrar residuos: una línea con cantidad, peso y fecha](img/webapp-registrar-residuos-linea.png ':size=320')
 
+**En varias sedes** es igual, pero cada línea trae su propia **sede**: la que eliges arriba («Sede de las líneas nuevas») es la de las líneas que agregues desde ese momento, y puedes cambiarla en cada línea. Aquí, «Acero menor» queda en Almacenamiento Aprovechables y «Vena de acero» en Planta 2, en un mismo registro:
+
+![Registrar residuos en varias sedes: cada línea con su sede](img/webapp-registrar-residuos-varias-sedes.png ':size=320')
+
 Y **Desde un archivo**, con la descarga de la plantilla CSV (máx. 5 MB y 5.000 filas):
 
 ![Registrar residuos desde un archivo](img/webapp-registrar-residuos-archivo.png ':size=320')
