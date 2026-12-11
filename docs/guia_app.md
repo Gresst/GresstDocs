@@ -441,6 +441,8 @@ Recepción, transferencia, disposición, tratamiento (y clasificación si tu cue
 
 ![Disposición: tu jornada en planta](img/app-planta-disposicion.png ':size=280')
 
+> **Disposición no se programa:** en la web se registra de una vez desde **Residuos** (menú **⋮** del residuo → **Dar salida** → **Disposición**) y queda hecha al instante. Por eso esta lista suele estar vacía: solo aparece aquí una disposición que alguien dejó asignada para el día. Ver [Guía WebApp](guia_webapp.md).
+
 Al abrir una orden en ejecución capturas sus cantidades y, al terminar, la finalizas:
 
 ![Registrando un tratamiento: operador, notas y Finalizar tratamiento](img/app-planta-orden.png ':size=280')
