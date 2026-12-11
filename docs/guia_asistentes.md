@@ -46,6 +46,12 @@ Necesitas tres cosas:
 2. **Tu usuario de Gresst**, con el que ya entras al WebApp.
 3. **La dirección del conector de Gresst**, que termina en `/mcp`. Si no la tienes, pídela a [soporte](procesos_operativos.md).
 
+### Encender el conector (administrador)
+
+En **Cuenta → Parámetros → Asistentes de IA**, marca *Permitir que los usuarios de esta cuenta conecten asistentes de IA* y pulsa **Guardar**.
+
+![Interruptor de asistentes de IA en Parámetros](img/webapp-asistentes-interruptor.png)
+
 ### En Claude
 
 1. En claude.ai abre **Configuración → Conectores** y pulsa **Agregar conector personalizado**. (El nombre exacto del menú cambia entre versiones.)
@@ -96,6 +102,8 @@ Para algo más completo (notas, tratamiento, varios servicios), usa el [WebApp](
 ## Ver y desconectar
 
 En el WebApp, **tu perfil → Seguridad → Asistentes conectados** lista cada asistente con su dirección, lo que puede hacer, cuándo lo conectaste y su último uso. **Desconectar** (te pide confirmar) le quita el acceso en máximo 15 minutos; para volver a usarlo tendrá que pedirte permiso otra vez.
+
+![Asistentes conectados en el perfil](img/webapp-asistentes-conectados.png)
 
 La conexión también se cierra sola cuando:
 

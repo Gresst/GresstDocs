@@ -62,18 +62,19 @@ const SCREENS = [
   { name: 'asistentes-interruptor', path: '/account-settings/parameters', steps: async (page) => {
       const card = page.locator('form', { hasText: 'Asistentes de IA' });
       await card.waitFor({ timeout: 60000 }); // the first load after a cold start can take ~30 s
-      await card.scrollIntoViewIfNeeded();
+      await card.evaluate((el) => el.scrollIntoView({ block: 'center' }));
       await page.waitForTimeout(500);
     } },
   { name: 'asistentes-conectados', path: '/profile/security', steps: async (page) => {
       const card = page.getByText('Asistentes conectados').first();
       await card.waitFor({ timeout: 60000 });
-      await card.scrollIntoViewIfNeeded();
+      await card.evaluate((el) => el.scrollIntoView({ block: 'start' }));
       await page.waitForTimeout(500);
     } },
 ];
 
-if (!USER || !PASS) throw new Error('Define GRESST_USER y GRESST_PASS (cuenta de prueba).');
+const PROFILE = process.env.GRESST_PROFILE; // folder with a session saved by login-profile.mjs (no password needed)
+if (!PROFILE && (!USER || !PASS)) throw new Error('Define GRESST_USER y GRESST_PASS (cuenta de prueba) o GRESST_PROFILE.');
 const only = process.argv.slice(2);
 mkdirSync(OUT, { recursive: true });
 mkdirSync(DRAFT, { recursive: true });
@@ -93,11 +94,17 @@ function cachedChromium() {
   }
   return undefined;
 }
-const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH ?? cachedChromium() });
-const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, locale: 'es-CO', deviceScaleFactor: 1 });
+const opts = { viewport: { width: 1440, height: 900 }, locale: 'es-CO', deviceScaleFactor: 1 };
+const browser = PROFILE ? undefined : await chromium.launch({ executablePath: process.env.CHROMIUM_PATH ?? cachedChromium() });
+const ctx = PROFILE
+  ? await chromium.launchPersistentContext(PROFILE, { ...opts, channel: 'chrome', headless: true })
+  : await browser.newContext(opts);
 const page = await ctx.newPage();
 const shot = async (s) => {
-  await page.goto(BASE + s.path, { waitUntil: s.wait ?? 'networkidle' });
+  await page.goto(BASE + s.path, { waitUntil: 'domcontentloaded', timeout: 120000 });
+  // Staging can take ~30 s after a cold start: wait for the page itself, then for the network to settle (best effort).
+  await page.waitForSelector(s.auth === false ? '.login-form, #login-username' : 'main', { timeout: 120000 });
+  if ((s.wait ?? 'networkidle') === 'networkidle') await page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => {});
   await page.waitForTimeout(800);
   // Hide the "single admin" banner and any hover highlight.
   await page.locator('[role=alert], .app-banner').getByRole('button').first().click({ timeout: 500 }).catch(() => {});
@@ -117,13 +124,15 @@ const wanted = (s) => !only.length || only.includes(s.name);
 
 for (const s of SCREENS.filter((s) => s.auth === false && wanted(s))) await shot(s);
 
-await page.goto(BASE + '/login');
-await page.fill('#login-username', USER);
-await page.fill('#login-password', PASS);
-await page.click('button.login-form__submit');
-await page.waitForURL((u) => !u.pathname.includes('login'), { timeout: 20000 });
+if (!PROFILE) {
+  await page.goto(BASE + '/login');
+  await page.fill('#login-username', USER);
+  await page.fill('#login-password', PASS);
+  await page.click('button.login-form__submit');
+  await page.waitForURL((u) => !u.pathname.includes('login'), { timeout: 20000 });
+}
 
 for (const s of SCREENS.filter((s) => s.auth !== false && wanted(s))) {
   try { await shot(s); } catch (e) { console.error('fail', s.name, e.message); }
 }
-await browser.close();
+await (browser ?? ctx).close();
