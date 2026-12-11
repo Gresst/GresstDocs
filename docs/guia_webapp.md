@@ -54,6 +54,11 @@ Una persona puede tener varios roles: suma lo de todos. **Operario** es el rol a
 
 Así una persona puede, por ejemplo, ver y registrar residuos de un cliente sin tener ningún permiso sobre tu empresa. Al cambiar el *para quién* de un rol, la pantalla avisa qué sedes asignadas dejan de aplicar y las quita al guardar. Solo se ofrece un cliente para un rol que tenga algo que hacer en un cliente (residuos, agrupar y pedir transporte, solicitudes, certificados, indicadores e instalaciones); las rutas y las operaciones de planta son siempre de tu empresa. Lo que ves y puedes hacer **trabajando para un cliente** son los permisos de los roles que valen para ese cliente.
 
+**Al editar un usuario** (Administración → Usuarios), abajo de sus roles hay tres cosas:
+
+- **Qué hace este usuario:** una tarjeta, solo de lectura, que dice en palabras cada rol con su *para quién*, las operaciones que ejecuta, planea y supervisa, dónde trabaja (*Todas las sedes de la cuenta*, *Ninguna: solo rutas* o la lista de sus sedes) y los vehículos que tiene a cargo. Para el propietario o un administrador dice que puede hacerlo todo.
+- **Sedes del usuario:** solo aparece si sus roles trabajan en sedes, y solo ofrece las sedes que esos roles usan, cada una con la capacidad por la que aparece (por ejemplo *Recepción, Tratamiento*). Sin sedes asignadas, ve todas las que sus roles usan. Si sus roles son solo de rutas, en lugar del campo una línea lo explica: *Los roles de este usuario no trabajan en sedes*.
+
 ---
 
 ## El menú
