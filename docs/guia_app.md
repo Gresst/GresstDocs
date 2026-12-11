@@ -190,8 +190,14 @@ Desde **Operaciones → Agrupar residuos** eliges la sede y el material, marcas 
 
 [Trabajando para un cliente](#trabajando-para-un-cliente), la barra de lo marcado tiene además **Agrupar y pedir transporte**. Con un solo residuo marcado no agrupa: solo pide el transporte.
 
-1. Entra al material (o usa **Sin agrupar**), **mantén presionado** un residuo y marca los demás.
-2. Toca **Agrupar y pedir transporte** y elige la **fecha de recolección** (hoy por defecto).
+1. Entra al material (o usa **Sin agrupar**), **mantén presionado** un residuo y marca los demás. La barra de abajo muestra cuántos marcaste y sus kilos:
+
+![Barra de lo marcado con Agrupar y pedir transporte](img/app-agrupar-pedir-barra.png ':size=280')
+
+2. Toca **Agrupar y pedir transporte** y elige la **fecha de recolección** (hoy por defecto):
+
+![Elegir la fecha de recolección y Pedir transporte](img/app-agrupar-pedir-fecha.png ':size=280')
+
 3. Toca **Pedir transporte**. Al terminar ves el número de la solicitud, si se creó o se amplió, y los kilos por punto.
 
 Cada vez pides un material; si pides otro para la misma fecha, entra en la misma solicitud. Sin señal queda **por enviar** y el resumen sale cuando se envía; si no se acepta, la encuentras en [Capturas no aceptadas](#capturas-no-aceptadas). La regla completa está en [Solicitudes](solicitudes.md#pedir-transporte-para-un-cliente).
