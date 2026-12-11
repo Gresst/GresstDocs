@@ -270,6 +270,8 @@ Una vez firmado, pasas a la lista de paradas.
 
 ## Paradas de la operación
 
+![Paradas de una ruta de transporte](img/app-transporte-paradas.png ':size=280')
+
 Cada tarjeta de parada muestra el tercero/instalación, la dirección y un resumen de los residuos a recoger o entregar. Desde esta pantalla puedes:
 
 - Tocar una parada para ver sus residuos.
@@ -285,6 +287,8 @@ Una parada que no se resuelve a tiempo la cierra el sistema al terminar el día 
 
 ## Residuos de una parada
 
+![Residuos de una parada](img/app-transporte-residuos.png ':size=280')
+
 Cada línea de residuo se puede confirmar rápido (cantidades + botones Cancelar/Editar/Confirmar) o, si hace falta más detalle, abre una pantalla de recepción donde puedes:
 
 - Editar la **cantidad** (conteo, peso o volumen — el peso se calcula automáticamente según el tipo de residuo).
@@ -292,11 +296,15 @@ Cada línea de residuo se puede confirmar rápido (cantidades + botones Cancelar
 - **Tomar fotos** (cámara o galería, con límite de cantidad y tamaño).
 - **Confirmar** o **Rechazar** el residuo.
 
+![Captura de un residuo: embalaje, cantidad, peso, volumen y foto](img/app-transporte-residuo-detalle.png ':size=280')
+
 También puedes agregar un **residuo no planeado** con el botón "+": es un residuo que recoges en esa parada, y eliges a dónde lo llevas. En una parada donde solo entregas no se agregan residuos. Al terminar con todos los residuos de la parada, el botón del pie de pantalla cambia entre **"Rechazar parada"** y **"Finalizar parada"** (este último abre la pantalla de aprobación: firmante, identificación, rol, firma y, opcionalmente, métricas del vehículo).
 
 ---
 
 ## Mapa y ruta
+
+![Mapa de la ruta con sus paradas](img/app-transporte-mapa.webp ':size=280')
 
 El mapa muestra cada parada como un pin (con color según su estado) y la ruta calculada desde tu ubicación actual hasta las paradas pendientes. Tocar un pin abre los residuos de esa parada; también puedes agregar una parada no planeada desde aquí.
 
