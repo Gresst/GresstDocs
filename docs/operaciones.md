@@ -61,15 +61,15 @@ Con **"App"** se indica que el conductor o el personal de planta también la cap
 
 ### Cómo se agrupan en el WebApp
 
-El menú de Operaciones las agrupa por lo que haces con el residuo:
+El menú de Operaciones las separa con líneas en tres grupos:
 
-| Verbo | Operaciones |
-|-------|-------------|
-| **Recoger y transportar** | Recolección · Transporte · Retorno |
-| **Recibir** | Recepción |
-| **Transformar** | Procesamiento · Tratamiento · Segregación · Consolidación · Refinación · Digestión |
-| **Guardar** | Acopio · Ajuste |
-| **Dar salida** | Transferencia · Donación · Aprovechamiento · Disposición · Confinamiento |
+| Grupo | Opciones |
+|-------|----------|
+| Mover y recibir | Recolección · Transporte · Retorno · Recepción |
+| Transformar y guardar | Transformar (Procesamiento · Tratamiento · Segregación · Consolidación · Refinación · Digestión) · Acopio · Ajuste |
+| Dar salida | Transferencia · Donación · Aprovechamiento · Disposición · Confinamiento |
+
+El menú no muestra el nombre de los grupos.
 
 **Transformar** es una sola opción: ves en una lista los trabajos de transformación, filtras por tipo y creas uno nuevo eligiendo el tipo y el residuo. Desde **Residuos**, el menú *¿Qué hago con esto?* lleva a la operación que corresponde a un residuo concreto.
 
