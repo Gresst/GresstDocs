@@ -81,6 +81,10 @@ El botón del centro abre una hoja con un botón por cada cosa que puedes empeza
 - **Registrar generación**.
 - **Registrar recepción sin programar**, de lo que llega sin estar programado, si tu cuenta lo permite.
 
+La recepción sin programar abre un formulario con el cliente (generador), el punto de recepción, el punto de recolección, el transportador, el vehículo, la fecha en que ocurrió (hoy o un día anterior, nunca futura) y el tipo de residuo:
+
+![Formulario Registrar recepción directa](img/app-recepcion-sin-programar.png ':size=280')
+
 Tratar, clasificar, transferir o disponer se ejecuta en la App cuando está programado; se programa en la web. Para entregar o disponer residuos sueltos, márcalos en **Residuos**.
 
 Si solo puedes hacer una de estas cosas, el botón lleva su nombre y la abre directamente. Si puedes varias, dice **Nuevo** y las ofrece en una lista. La pantalla se abre sobre donde estabas, y al volver regresas al mismo lugar.
