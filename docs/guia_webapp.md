@@ -85,6 +85,8 @@ Si atiendes sedes de clientes, a la izquierda del encabezado aparece **Trabajand
 
 Si abres un enlace a una sección que no aparece, ves *Esta sección es de Mi empresa* con **Ir a Mi empresa**. Lo que haces trabajando para un cliente queda a su nombre.
 
+**Sedes de otra empresa.** Una sede que no es de tu empresa ni del cliente para el que trabajas se lee con el nombre de la suya, *Bodega 1 · Alimentos HHH*, en las listas para elegir sede, en las grillas, en Solicitudes y en la historia del residuo; en el selector de área también la encuentras escribiendo el nombre de la empresa. Donde la empresa ya está a la vista, en otra columna o porque la elegiste antes, la sede va sola.
+
 En la historia del residuo (**Reportes → Trazabilidad** o *Ver historia*), la columna **Usuario** dice quién hizo cada acción y para quién: *Juan Pérez, para Alimentos HHH*.
 
 Lo que elijas se recuerda en ese navegador. La dirección de la página lleva el cliente: si la copias y la compartes, se abre trabajando para ese cliente; si quien la abre no atiende a ese cliente, entra en **Mi empresa** con el aviso *No tienes acceso a ese cliente*. Si todas tus sedes son de un mismo cliente, entras trabajando para él y no hay nada que elegir. Si no atiendes sedes de clientes, no hay selector.
