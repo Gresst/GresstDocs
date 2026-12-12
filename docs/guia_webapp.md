@@ -196,7 +196,7 @@ Guardar y dar salida se hacen **de a un residuo**, desde el menú de su fila, ig
 
 | Desde el menú de la fila | Regla |
 |---|---|
-| **Guardar** (mover a un acopio) | El destino es un acopio de tu cuenta, distinto de la sede del residuo |
+| **Guardar** (mover a un acopio) | El destino es un acopio de tu cuenta, distinto de la sede del residuo. Si la sede del residuo tiene elegido [dónde acopia](catalogos.md#sedes-que-generan), solo se ofrecen esos acopios |
 | **Transferencia** · **Donación** | Un receptor |
 | **Aprovechamiento** · **Disposición** · **Confinamiento** | Una planta de destino que haga esa operación |
 
@@ -399,7 +399,7 @@ Catálogos con búsqueda, grilla y alta/edición.
 - **Tratamientos:** los tratamientos que ofrece tu cuenta, agrupados por operación (aprovechamiento, disposición, confinamiento, procesamiento).
 
   ![Catálogo de Tratamientos agrupado por operación](img/webapp-tratamiento.png)
-- **Instalaciones:** nombre, instalación padre, dirección, contactos, capacidades (**Genera**, recolectar, almacenar, disponer, entregar, recibir, tratar) y activo. En la ficha de una sede con **Genera** el administrador fija hasta 6 tipos de residuo frecuentes para el registro rápido. Ver [Catálogos](catalogos.md#capacidades).
+- **Instalaciones:** nombre, instalación padre, dirección, contactos, capacidades (**Genera**, recolectar, almacenar, disponer, entregar, recibir, tratar), **Acopia en** (en una sede que genera, en qué acopios se guarda lo que genera) y activo. En la ficha de una sede con **Genera** el administrador fija hasta 6 tipos de residuo frecuentes para el registro rápido. Ver [Catálogos](catalogos.md#capacidades).
 
   ![Catálogo de Instalaciones con sus capacidades y pestañas Activos y Eliminados](img/webapp-instalaciones.png)
 - **Vehículos:** la placa identifica al vehículo. Los vehículos de tu cuenta tienen un **Responsable**, un empleado de la cuenta (opcional): si el usuario de ese empleado no puede ejecutar rutas, el formulario avisa que no verá las rutas del vehículo en la App, y si el empleado no tiene usuario, avisa que no podrá verlas. Los datos técnicos los administra la cuenta propietaria verificada; cada cuenta administra su uso y su depósito. Ver [Vehículos](catalogos.md#vehículos).

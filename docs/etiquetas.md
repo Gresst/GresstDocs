@@ -52,7 +52,7 @@ El QR contiene únicamente los 9 caracteres del código, así que en la App tamb
 En la App, el ícono de QR del encabezado, **Nuevo → Leer QR** o **Leer QR de la sede** en la pantalla de registro abren la cámara. Si el sticker está dañado o no hay permiso de cámara, escribe el código.
 
 1. Gresst muestra **de qué sede** es. Si solo registras pacas, entras directo al registro; si además puedes registrar residuos o ver el inventario de la sede, toca **Registrar pacas** ([qué ofrece cada QR](guia_app.md#leer-un-qr)).
-2. Las pacas se reciben en tu **acopio**: la sede que tienes elegida si es de acopio; si no, la App te pide elegir una.
+2. Las pacas se reciben en un **acopio**. Si la sede del QR tiene elegido [dónde acopia](catalogos.md#sedes-que-generan), solo se ofrecen esos acopios (el habitual primero) y, con uno solo, no se pregunta. Si no tiene ninguno elegido: la sede que tienes elegida si es de acopio; si no, la App te pide elegir una.
 3. Por cada paca eliges sus **materiales** (hasta 20) y anotas el **peso** de cada uno. Las unidades son 1 si no escribes otra cosa; el volumen, las fotos y las notas son opcionales.
 4. La **fecha de generación** es el día de la lectura. Puedes ponerla hasta 30 días antes, nunca en el futuro.
 5. **Guardar paca** y sigue con la siguiente de la misma sede.
@@ -71,6 +71,9 @@ No necesitas tener asignada la sede del QR: el código demuestra la procedencia.
 | **Es de otro registro** (un vehículo, un empleado…) | La App dice qué es y no registra nada |
 | **Es de una sede sin Genera** | La paca no se acepta al enviarla; la encuentras en [Capturas no aceptadas](guia_app.md#capturas-no-aceptadas) |
 | **Es del mismo acopio** donde estás recibiendo | Elige otro acopio o lee otro QR |
+| **Acopia solo en acopios que no son tuyos** | La App dice en cuáles acopia («Este punto se acopia en…») y no ofrece registrar. Pide que te asignen uno de ellos |
+| **Ya no tiene ningún acopio válido** | La App dice que el punto no puede acopiar ahora y no registra. Pide que revisen **Acopia en** de la sede |
+| **Se registró en un acopio que la sede no permite** (por ejemplo, desde una App sin actualizar) | No se acepta al enviarla; la encuentras en [Capturas no aceptadas](guia_app.md#capturas-no-aceptadas) |
 
 ### Sin señal
 

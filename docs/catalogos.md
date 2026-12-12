@@ -62,6 +62,13 @@ Cada instalación declara qué se puede hacer en ella. Las operaciones solo ofre
 
 Para registrar generación en una sede, la sede tiene que ser de tu cuenta y tener activa la capacidad **Genera**. El administrador la activa o desactiva en la ficha de la sede; las sedes que ya tenían **Acopio** empiezan con **Genera** activa. Con **Genera** (con o sin **Acopio**), las pacas que llevan el [QR de la sede](etiquetas.md) se pueden registrar a su nombre. El filtro **Genera** de Instalaciones muestra solo las sedes que generan. Registrar en una sede sin **Genera**, o que no es de la cuenta, se rechaza sin registrar nada.
 
+**Dónde acopia lo que genera.** En la ficha de una sede con **Genera**, el campo **Acopia en** permite elegir en qué acopios de la misma cuenta (o del mismo cliente) se guarda lo que esa sede genera, y cuál es el **habitual**. En la ficha de un acopio, **Acopian aquí** muestra, solo para consultar, las sedes que lo tienen elegido.
+
+- **Sin elegir ninguno**, la sede puede acopiar en cualquier acopio del mismo dueño, como siempre.
+- **Eligiendo uno o varios**, solo esos se ofrecen al registrar pacas y al mover residuos desde esa sede; el habitual sale primero. Con un solo acopio permitido, no se pregunta.
+- Si un acopio elegido se desactiva o deja de acopiar, deja de servir. Si ya no queda ninguno válido, la sede no puede acopiar hasta que se corrija: Gresst lo avisa y no registra nada.
+- Al mover residuos de varias sedes a la vez, solo se ofrecen los acopios que sirven a todas; si no hay ninguno en común, la pantalla lo dice y conviene mover por sede.
+
 **Tipos fijados por sede.** En la ficha de una sede con **Genera**, el administrador puede fijar hasta **6 tipos de residuo**. Son los primeros atajos que ve quien registra en la App y en el WebApp; después aparecen los que la sede más registró en los últimos 90 días, hasta completar 6.
 
 ### Sedes de cada usuario

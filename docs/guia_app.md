@@ -245,7 +245,7 @@ La hoja de un residuo, con todas sus acciones (el botón de cada una aparece sol
 
 ![Hoja de un residuo con sus acciones](img/app-residuo-acciones.png ':size=280')
 
-**Mover a un acopio** lleva el residuo a otra de tus sedes que acopia, en un solo paso: eliges el **acopio destino**, ajustas **lo que se mueve** (unidades, peso y volumen vienen con el saldo y los puedes bajar) y agregas notas si quieres:
+**Mover a un acopio** lleva el residuo a otra de tus sedes que acopia, en un solo paso: eliges el **acopio destino** (si la sede del residuo tiene elegido [dónde acopia](catalogos.md#sedes-que-generan), solo ves esos, el habitual primero; si ninguno está disponible, la pantalla lo dice), ajustas **lo que se mueve** (unidades, peso y volumen vienen con el saldo y los puedes bajar) y agregas notas si quieres:
 
 ![Mover a un acopio: acopio destino y cantidades](img/app-residuo-mover-acopio.png ':size=280')
 
