@@ -216,6 +216,10 @@ Al subir el archivo ves la **vista previa**: cuántas filas son válidas y cuán
 
 ![Vista previa del archivo: filas válidas y filas con errores](img/webapp-registrar-residuos-vista-previa.png ':size=320')
 
+Con **Solo con errores** marcada, la tabla muestra únicamente las filas que fallan (aquí, la 3 y la 4), para corregirlas en el archivo y volver a subirlo:
+
+![Vista previa con solo las filas con errores](img/webapp-registrar-residuos-solo-errores.png ':size=320')
+
 Desplazando la tabla a la derecha ves el peso, el volumen y el **estado** de cada fila: **Válida**, o el motivo del error (por ejemplo, «No se encontró la sede» o «La fecha no es válida o es futura»). **Registrar N filas válidas** guarda solo las buenas; **Elegir otro archivo** vuelve a empezar:
 
 ![Estado de cada fila de la vista previa](img/webapp-registrar-residuos-vista-previa-estado.png ':size=320')
