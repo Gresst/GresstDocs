@@ -95,6 +95,10 @@ A la izquierda hay una columna de **secciones**; al elegir una se abren sus opci
 
 Si solo tienes acceso a Inicio, la columna de secciones no se muestra. Puedes dejar el menú abierto junto al contenido con el botón de anclar, o dejar que se abra y se cierre al elegir una opción.
 
+![Menú: columna de secciones y las opciones de Operaciones](img/webapp-menu.png ':size=240')
+
+En la imagen, la sección **Operaciones** abierta: solo ves las operaciones que tu cuenta tiene habilitadas y que tu rol puede usar. El ícono de anclar, arriba a la derecha del título, deja el menú fijo junto al contenido.
+
 ### Buscar por código
 
 En el encabezado, **Buscar por código** recibe el texto de un [código QR](catalogos.md#código-qr-de-un-registro) y te lleva al registro: la ficha del tercero o del empleado, o el formulario sobre la lista de su catálogo. Si el código está anulado ves el motivo; si no es de tu cuenta, *Código no reconocido*; y si no tienes permiso para ver ese registro, solo de qué tipo es.
