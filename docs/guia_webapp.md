@@ -212,6 +212,14 @@ Y **Desde un archivo**, con la descarga de la plantilla CSV (máx. 5 MB y 5.000 
 
 ![Registrar residuos desde un archivo](img/webapp-registrar-residuos-archivo.png ':size=320')
 
+Al subir el archivo ves la **vista previa**: cuántas filas son válidas y cuántas tienen errores, con la fila, la sede, el residuo, la fecha y la cantidad de cada una (aquí, un ejemplo de tres filas). Marca **Solo con errores** para ver únicamente las que fallan:
+
+![Vista previa del archivo: filas válidas y filas con errores](img/webapp-registrar-residuos-vista-previa.png ':size=320')
+
+Desplazando la tabla a la derecha ves el peso, el volumen y el **estado** de cada fila: **Válida**, o el motivo del error (por ejemplo, «No se encontró la sede» o «La fecha no es válida o es futura»). **Registrar N filas válidas** guarda solo las buenas; **Elegir otro archivo** vuelve a empezar:
+
+![Estado de cada fila de la vista previa](img/webapp-registrar-residuos-vista-previa-estado.png ':size=320')
+
 La fecha nunca puede ser futura. En Inicio, un registro **programado para hoy** abre Residuos con el panel ya puesto en su sede.
 
 El **QR de cada sede** se crea e imprime en **Configuración → Instalaciones** y las pacas se registran leyéndolo desde la [App](guia_app.md#leer-un-qr). En **Residuos** y en la consolidación ves el **origen por punto** de cada residuo. El recorrido completo está en [QR de sedes y pacas](etiquetas.md).
