@@ -59,6 +59,8 @@ En **Cuenta → Parámetros → Asistentes de IA**, marca *Permitir que los usua
 3. Pulsa **Conectar**. Claude abre Gresst en el navegador.
 4. Inicia sesión en Gresst como siempre (clave, verificación en dos pasos o acceso de tu empresa).
 5. Gresst te muestra la pantalla **Conectar Claude a Gresst**: la cuenta, tu usuario y lo que le permitirás hacer. Puedes **desmarcar** permisos (por ejemplo, dejarlo solo en consulta). **Permitir** vuelve a Claude; **Cancelar** no conecta nada.
+
+   ![Pantalla Conectar Claude a Gresst: cuenta, usuario y permisos](img/mcp-consentimiento.png ':size=420')
 6. En una conversación nueva, activa el conector de Gresst desde el menú de herramientas y pregunta.
 
 ### En ChatGPT
