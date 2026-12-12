@@ -32,12 +32,18 @@ Si tienes varias sedes asignadas, eliges la sede en el encabezado de Residuos, N
 
 Si atiendes sedes de clientes, el selector del encabezado empieza por **Trabajando para**: **Mi empresa** o uno de tus **Clientes que operas**, cada uno con su número de sedes. Después eliges la sede de esa empresa. En Inicio el selector muestra solo la empresa.
 
+![Selector Trabajando para: Mi empresa y los clientes que operas, con su número de sedes](img/app-trabajando-para.png ':size=280')
+
 - **Mi empresa:** tus sedes y tus vehículos. Las sedes de tus clientes no aparecen. Si ninguno de tus roles vale para tu empresa, no aparece: entras trabajando para un cliente (el recordado o el primero), y si es uno solo queda fijo.
 - **Un cliente:** la App muestra solo lo de ese cliente, y en todas las pantallas una franja dice *Trabajando para* y su nombre, con **Volver a Mi empresa**. Las pestañas son **Inicio** (sus sedes y sus kilos), **Residuos** (lo que hay en sus sedes; con lo marcado, **Agrupar** y **Agrupar y pedir transporte**), **Nuevo** solo si tiene un acopio (leer el QR y registrar pacas) y **Más** (tu perfil, sincronización, ajustes y cerrar sesión). Operaciones, Red y Configuración son de tu empresa.
+
+![Trabajando para un cliente: franja con Volver a Mi empresa y las pestañas del cliente](img/app-trabajando-para-cliente.png ':size=280')
 
 Cada empresa recuerda su última sede, y el teléfono recuerda para quién trabajabas. Lo que capturas sin señal se envía a nombre de la empresa para la que trabajabas al capturarlo, aunque después cambies. Leer el QR de una sede también te cambia de empresa ([Leer un QR](#leer-un-qr)). Si todas tus sedes son de un mismo cliente, la App entra trabajando para él y no hay nada que elegir.
 
 **Sedes de otra empresa.** Cuando eliges una sede que no es de tu empresa ni del cliente para el que trabajas, y en las sedes de Inicio, ves debajo de su nombre el de la empresa a la que pertenece.
+
+![Lista de sedes: la empresa aparece bajo el nombre de las sedes de otra empresa](img/app-sedes-otra-empresa.png ':size=280')
 
 A la derecha está el ícono de QR, que abre el [lector](#leer-un-qr) desde cualquier pestaña, y **Actividad**, con el número de cosas que esperan por ti: capturas por enviar y capturas no aceptadas (ver [Actividad](#actividad)). Dentro de cualquier pantalla, el encabezado muestra además cómo volver.
 
