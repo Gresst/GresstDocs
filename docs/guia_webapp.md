@@ -59,6 +59,22 @@ Así una persona puede, por ejemplo, ver y registrar residuos de un cliente sin 
 - **Qué hace este usuario:** una tarjeta, solo de lectura, que dice en palabras cada rol con su *para quién*, las operaciones que ejecuta, planea y supervisa, dónde trabaja (*Todas las sedes de la cuenta*, *Ninguna: solo rutas* o la lista de sus sedes) y los vehículos que tiene a cargo. Para el propietario o un administrador dice que puede hacerlo todo.
 - **Sedes del usuario:** solo aparece si sus roles trabajan en sedes, y solo ofrece las sedes que esos roles usan, cada una con la capacidad por la que aparece (por ejemplo *Recepción, Tratamiento*). Sin sedes asignadas, ve todas las que sus roles usan. Si sus roles son solo de rutas, en lugar del campo una línea lo explica: *Los roles de este usuario no trabajan en sedes*.
 
+### Verificación en dos pasos
+
+En **Perfil → Seguridad** puedes proteger tu ingreso con un código de 6 dígitos que cambia cada 30 segundos, además de la clave. Es opcional. Ahí mismo cambias tu clave y ves los asistentes conectados (ver [Asistentes de IA](guia_asistentes.md)).
+
+![Perfil → Seguridad: autenticación en dos pasos](img/webapp-seguridad.png ':size=420')
+
+Al pulsar **Activar** aparece un código QR:
+
+1. Instala una app autenticadora en tu teléfono (Google Authenticator, Microsoft Authenticator, Authy o 1Password) si aún no tienes una.
+2. Agrega una cuenta nueva y escanea el QR. Si no puedes escanearlo, escribe en la app la **clave manual** que aparece debajo.
+3. Escribe en **Código** los 6 dígitos que muestra la app y pulsa **Confirmar**. **Cancelar** deja todo como estaba.
+
+![Activar la verificación en dos pasos: código QR, clave manual y campo de código](img/webapp-dos-pasos-activar.png ':size=420')
+
+El código lo genera tu app autenticadora; no llega por SMS ni por correo. Al confirmar, Gresst muestra unos **códigos de respaldo**, **una sola vez**: guárdalos en un lugar seguro. Desde ese momento, al entrar, Gresst te pide el código después de la clave. Para desactivarla, el mismo bloque pide tu clave y un código vigente. La App también lo ofrece en [Perfil](guia_app.md#perfil-y-autenticación-en-dos-pasos).
+
 ---
 
 ## El menú
