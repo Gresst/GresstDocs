@@ -89,7 +89,7 @@ El botón del centro abre una hoja con un botón por cada cosa que puedes empeza
 - **Registrar generación**.
 - **Registrar recepción sin programar**, de lo que llega sin estar programado, si tu cuenta lo permite.
 
-La recepción sin programar abre un formulario con el cliente (generador), el punto de recepción, el punto de recolección, el transportador, el vehículo, la fecha en que ocurrió (hoy o un día anterior, nunca futura) y el tipo de residuo:
+La recepción sin programar abre un formulario con el cliente, el punto de recepción, el punto de recolección, el transportador, el vehículo, la fecha en que ocurrió (hoy o un día anterior, nunca futura) y el tipo de residuo:
 
 ![Formulario Registrar recepción directa](img/app-recepcion-sin-programar.png ':size=280')
 
